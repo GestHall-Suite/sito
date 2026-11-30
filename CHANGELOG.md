@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-11-30
 
+- Changelog: voce 4.18.0 (versamenti a cifra).
 - Changelog: voce 4.17.1 (chiusure che seguono la cassa).
 
 ## 2026-11-27

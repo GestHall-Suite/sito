@@ -2,6 +2,43 @@
  "updated": "2026-11-30",
  "releases": [
   {
+   "version": "4.18.0",
+   "date": "2026-11-30",
+   "title": "Versamenti a cifra",
+   "summary": "Oltre al versamento per giornate si può registrare una cifra decisa a parte, con una nota, e prendere i contanti sia dalla cassaforte sia dal cassetto.",
+   "highlights": [
+    "Versamento a cifra con nota",
+    "Contanti presi da cassaforte e cassetto insieme",
+    "Pillola «A cifra» nei versamenti"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Versamenti → «+ Versamento a cifra»: un importo deciso a parte (ad esempio chiesto dal titolare) con modo e nota, senza scegliere le giornate; scala dall'«Ancora da versare».",
+      "«Presi da» ha anche «Tutti e due»: prima tutta la cassaforte, il resto dal cassetto, anche sulla distinta."
+     ]
+    }
+   ],
+   "en": {
+    "title": "Fixed-amount deposits",
+    "highlights": [
+     "Fixed-amount deposit with a note",
+     "Cash taken from safe and drawer together",
+     "«Fixed amount» pill in deposits"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Deposits → «+ Fixed-amount deposit»: an amount decided separately (for example requested by the owner) with method and note, without choosing the days; it is deducted from «Still to deposit».",
+       "«Taken from» also has «Both»: first the whole safe, the rest from the drawer, also on the deposit slip."
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.17.1",
    "date": "2026-11-30",
    "title": "Chiusure che seguono la cassa",
