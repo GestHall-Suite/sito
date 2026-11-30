@@ -1,6 +1,43 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-30",
  "releases": [
+  {
+   "version": "4.17.1",
+   "date": "2026-11-30",
+   "title": "Chiusure che seguono la cassa",
+   "summary": "Le chiusure delle sale che tengono il conto del contante si leggono sempre dal cassetto e dalla cassaforte, senza il «non versato» dei giorni precedenti.",
+   "highlights": [
+    "Chiusure lette dal cassetto e dalla cassaforte",
+    "Niente più «non versato» ricostruito",
+    "Avviso sulla data di partenza del conto del contante"
+   ],
+   "groups": [
+    {
+     "title": "Correzioni",
+     "items": [
+      "Con il conto del contante acceso le chiusure, anche quelle vecchie, partono dalla cassa precedente (cassetto e cassaforte) e non mostrano più il «non versato dei giorni precedenti».",
+      "Impostazioni → Fondo cassa avvisa se ci sono movimenti della cassaforte prima del giorno di partenza scelto."
+     ]
+    }
+   ],
+   "en": {
+    "title": "Closings that follow the cash",
+    "highlights": [
+     "Closings read from the drawer and the safe",
+     "No more rebuilt «not deposited» amount",
+     "Warning on the start date of cash tracking"
+    ],
+    "groups": [
+     {
+      "title": "Fixes",
+      "items": [
+       "With cash tracking on, closings, including old ones, start from the previous cash (drawer and safe) and no longer show «not deposited from previous days».",
+       "Settings → Cash float warns when there are safe movements before the chosen start date."
+      ]
+     }
+    ]
+   }
+  },
   {
    "version": "4.17.0",
    "date": "2026-11-27",

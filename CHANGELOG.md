@@ -2,6 +2,10 @@
 
 Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/changelog.json`).
 
+## 2026-11-30
+
+- Changelog: voce 4.17.1 (chiusure che seguono la cassa).
+
 ## 2026-11-27
 
 - Changelog: voce 4.17.0 (Chiusure in una tabella, presenze disattivabili).
