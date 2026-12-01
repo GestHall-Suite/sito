@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-01
 
+- Changelog: voce 4.18.2 (campo nascosto con il fondo che segue il cassetto).
 - Changelog: voce 4.18.1 (fondo cassa salvato giusto).
 
 ## 2026-11-30

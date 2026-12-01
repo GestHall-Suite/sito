@@ -2,6 +2,37 @@
  "updated": "2026-12-01",
  "releases": [
   {
+   "version": "4.18.2",
+   "date": "2026-12-01",
+   "title": "Un campo in meno con il fondo che segue il cassetto",
+   "summary": "Con «Il fondo segue il cassetto» il campo «Altro contante nel cassetto» del giornaliero non compare più finché è a zero.",
+   "highlights": [
+    "Giornaliero più semplice con il fondo che segue il cassetto"
+   ],
+   "groups": [
+    {
+     "title": "Migliorie",
+     "items": [
+      "Giornaliero: con «Il fondo segue il cassetto» il campo «Altro contante nel cassetto» si nasconde quando è a zero, perché tutto il contante è già nel fondo."
+     ]
+    }
+   ],
+   "en": {
+    "title": "One field less when the float follows the drawer",
+    "highlights": [
+     "Simpler daily sheet when the float follows the drawer"
+    ],
+    "groups": [
+     {
+      "title": "Improvements",
+      "items": [
+       "Daily sheet: with «The float follows the drawer» the «Other cash in the drawer» field is hidden while it is zero, because all the cash is already in the float."
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.18.1",
    "date": "2026-12-01",
    "title": "Fondo cassa salvato giusto",
