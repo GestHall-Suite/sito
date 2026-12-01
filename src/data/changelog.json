@@ -2,6 +2,37 @@
  "updated": "2026-12-01",
  "releases": [
   {
+   "version": "4.18.3",
+   "date": "2026-12-01",
+   "title": "Cassetto di apertura bloccato per gli operatori",
+   "summary": "Con «Il fondo segue il cassetto» il cassetto di apertura del giornaliero lo scrive la chiusura del giorno prima: gli operatori non possono più cambiarlo, il responsabile sì.",
+   "highlights": [
+    "Cassetto di apertura in sola lettura per gli operatori"
+   ],
+   "groups": [
+    {
+     "title": "Correzioni",
+     "items": [
+      "Giornaliero: con «Il fondo segue il cassetto» il cassetto di apertura è in sola lettura per gli operatori; il responsabile può correggerlo."
+     ]
+    }
+   ],
+   "en": {
+    "title": "Opening drawer locked for operators",
+    "highlights": [
+     "Opening drawer read-only for operators"
+    ],
+    "groups": [
+     {
+      "title": "Fixes",
+      "items": [
+       "Daily sheet: with «The float follows the drawer» the opening drawer is read-only for operators; the manager can correct it."
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.18.2",
    "date": "2026-12-01",
    "title": "Un campo in meno con il fondo che segue il cassetto",
