@@ -2,6 +2,10 @@
 
 Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/changelog.json`).
 
+## 2026-12-01
+
+- Changelog: voce 4.18.1 (fondo cassa salvato giusto).
+
 ## 2026-11-30
 
 - Changelog: voce 4.18.0 (versamenti a cifra).
