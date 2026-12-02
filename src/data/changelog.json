@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "releases": [
+  {
+   "version": "4.18.4",
+   "date": "2026-12-02",
+   "title": "Versamenti su una riga nel riepilogo",
+   "summary": "Nel riepilogo di chiusura un versamento preso in parte dalla cassaforte e in parte dal cassetto è una riga sola, con la nota scritta nel versamento; le uscite dalla cassaforte nel modello Excel BNRD si chiamano «Uscita generale».",
+   "highlights": [
+    "Versamento su una riga con la sua nota",
+    "Uscite dalla cassaforte come «Uscita generale»"
+   ],
+   "groups": [
+    {
+     "title": "Correzioni",
+     "items": [
+      "Riepilogo di chiusura: un versamento da cassaforte e cassetto è una riga sola con la nota del versamento",
+      "Excel BNRD: le uscite dalla cassaforte sono «Uscita generale» e non più «Sovvenzioni per precassa»"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Deposits on one line in the summary",
+    "highlights": [
+     "Deposit on one line with its note",
+     "Safe withdrawals as «General expense»"
+    ],
+    "groups": [
+     {
+      "title": "Fixes",
+      "items": [
+       "Closing summary: a deposit taken from both safe and drawer is one line with the deposit's note",
+       "BNRD Excel: safe withdrawals are «General expense» instead of «Pre-cash subsidies»"
+      ]
+     }
+    ]
+   }
+  },
   {
    "version": "4.18.3",
    "date": "2026-12-01",

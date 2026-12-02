@@ -2,6 +2,10 @@
 
 Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/changelog.json`).
 
+## 2026-12-02
+
+- Changelog: voce 4.18.4 (versamenti su una riga nel riepilogo).
+
 ## 2026-12-01
 
 - Changelog: voce 4.18.3 (cassetto di apertura bloccato per gli operatori).
