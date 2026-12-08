@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-08",
  "releases": [
+  {
+   "version": "4.18.5",
+   "date": "2026-12-08",
+   "title": "Report Cassa Bar come il foglio della sala",
+   "summary": "Nel riepilogo «Excel BNRD» le vendite del bar non battute in contanti si chiamano «F.cassa» e il POS del bar è una riga sola.",
+   "highlights": [
+    "Vendite non battute in contanti come «F.cassa»",
+    "POS del bar su una riga"
+   ],
+   "groups": [
+    {
+     "title": "Modifiche",
+     "items": [
+      "Excel BNRD, Report Cassa Bar: «Vendite non battute contanti» diventa «F.cassa» e il POS è tutto in «Vendite con POS»"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Bar cash report like the sala sheet",
+    "highlights": [
+     "Cash sales not rung up as «F.cassa»",
+     "Bar card payments on one line"
+    ],
+    "groups": [
+     {
+      "title": "Changes",
+      "items": [
+       "BNRD Excel, bar cash report: «Cash sales not rung up» becomes «F.cassa» and all card payments are in «Card sales»"
+      ]
+     }
+    ]
+   }
+  },
   {
    "version": "4.18.4",
    "date": "2026-12-02",

@@ -2,6 +2,10 @@
 
 Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/changelog.json`).
 
+## 2026-12-08
+
+- Changelog: voce 4.18.5 (Report Cassa Bar come il foglio della sala).
+
 ## 2026-12-02
 
 - Changelog: voce 4.18.4 (versamenti su una riga nel riepilogo).
