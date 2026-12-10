@@ -332,7 +332,7 @@
  "Legale": "Legal",
  "Licenze automatiche": "Automatic licences",
  "Licenze in scadenza nei prossimi giorni, sale silenziose da troppo tempo, installazioni ancora da aggiornare: lo vedi prima che te lo dica il cliente.": "Licences expiring in the next few days, halls silent for too long, installations still to update: you see it before the customer tells you.",
- "Lo Spritz scala 6 cl di Aperol e 9 cl di Prosecco, il Gin Tonic 4 cl di gin e una tonica: dosi in ml, cl, oz, g o pezzi. Fornitore e marca restano sul carico, l'articolo non cambia. Scorta minima e avviso automatico.": "A Spritz deducts 6 cl of Aperol and 9 cl of Prosecco, a Gin and Tonic 4 cl of gin and one tonic: doses in ml, cl, oz, g or pieces. Supplier and brand stay on the delivery, the item does not change. Minimum stock and automatic alert.",
+ "Lo Spritz scala 6 cl di Aperol e 9 cl di Prosecco, il Gin Tonic 4 cl di gin e una tonica: dosi in ml, cl, oz, g o pezzi. Fornitore e marca restano sul carico, l'articolo non cambia; nelle ricette si può scrivere il tipo («Vodka») e si consuma la bottiglia che hai. Scorta minima e avviso automatico.": "A Spritz deducts 6 cl of Aperol and 9 cl of Prosecco, a Gin and Tonic 4 cl of gin and one tonic: doses in ml, cl, oz, g or pieces. Supplier and brand stay on the delivery, the item does not change; recipes can name a type («Vodka») and use the bottle you have. Minimum stock and automatic alert.",
  "Logo e colori della sala": "The hall's logo and colours",
  "Macchine": "Machines",
  "Magazzino e report": "Stock and reports",
@@ -806,5 +806,5 @@
  ": un solo pulsante nella dashboard, nei Turni e nel giornaliero; apre la cassa giusta e conta le ore effettive di ognuno.": ": one button in the dashboard, Shifts and the daily sheet; it opens the right till and counts everyone's actual hours.",
  "Le mie ore": "My hours",
  "Menu stampabile e online": "Printable and online menu",
- "Un menu A4 leggibile con il tuo logo in tre stili, generato dal listino e scaricabile in PDF. Un QR porta i clienti al menu online, che si aggiorna da solo con prezzi e prodotti. Le ricette del bar si stampano su A4.": "A readable A4 menu with your logo in three styles, generated from the price list and downloadable as a PDF. A QR code takes customers to the online menu, which updates itself with prices and products. Bar recipes print on A4."
+ "Un menu A4 leggibile con il tuo logo in tre stili, generato dal listino e scaricabile in PDF. Un QR porta i clienti al menu online, che si aggiorna da solo con prezzi e prodotti. Le ricette del bar si stampano su A4, tutte o per sezione del menu.": "A readable A4 menu with your logo in three styles, generated from the price list and downloadable as a PDF. A QR code takes customers to the online menu, which updates itself with prices and products. Bar recipes print on A4, all of them or by menu section."
 }

@@ -2,6 +2,59 @@
  "updated": "2026-12-10",
  "releases": [
   {
+   "version": "4.21.0",
+   "date": "2026-12-10",
+   "title": "Ricette per tipo, drink senza marca e menu con il logo",
+   "summary": "Nelle ricette del bar si scrive il tipo di ingrediente («Vodka») invece della marca: un drink resta uno solo anche cambiando bottiglia. Le ricette si stampano anche per sezione del menu, il menu online mostra il logo con i suoi colori e le misure si vedono solo se lo chiedi.",
+   "highlights": [
+    "Ricette con il tipo, non la marca",
+    "Un drink solo per ogni ricetta",
+    "Ricette da stampare per sezione",
+    "Menu online con il logo della sala"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Bar: negli ingredienti delle ricette si sceglie un tipo («Vodka», «Rum») al posto della marca; al banco si consuma la bottiglia di quel tipo in magazzino, prima della stessa categoria del drink (Banco o Premium)",
+      "Bar: le ricette sono divise per sezione del menu e ogni sezione si stampa da sola; shot lisci e bibite non compaiono"
+     ]
+    },
+    {
+     "title": "Modifiche",
+     "items": [
+      "Menu online: in alto il logo della sala e colori presi dal logo",
+      "Menu del bar: con «Mostra il contenuto» spento non si vedono nemmeno le misure nelle descrizioni (30 ml, al bicchiere 50 ml)"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Recipes by type, drinks without brands and menu with the logo",
+    "highlights": [
+     "Recipes with the type, not the brand",
+     "One drink for each recipe",
+     "Recipes printed by menu section",
+     "Online menu with the venue's logo"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Bar: recipe ingredients can be a type («Vodka», «Rum») instead of a brand; at the counter a bottle of that type in stock is used, first of the drink's own category (Banco or Premium)",
+       "Bar: recipes are grouped by menu section and each section can be printed on its own; straight shots and soft drinks are left out"
+      ]
+     },
+     {
+      "title": "Changes",
+      "items": [
+       "Online menu: the venue's logo at the top and colours taken from the logo",
+       "Bar menu: with «Show the content» off, sizes in descriptions (30 ml, by the glass 50 ml) are hidden too"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.20.0",
    "date": "2026-12-10",
    "title": "Menu del bar leggibile, menu online con QR e ricette",

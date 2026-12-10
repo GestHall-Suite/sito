@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-10
 
+- Changelog: voce 4.21.0 (ricette per tipo, drink senza marca, menu online con il logo). Pagina Bar e clienti: ricette per tipo e per sezione.
 - Changelog: voce 4.20.0 (menu del bar leggibile, menu online con QR, ricette). Pagina Bar e clienti: menu stampabile e online, ricette.
 
 ## 2026-12-08
