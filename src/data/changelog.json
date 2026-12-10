@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-10",
  "releases": [
+  {
+   "version": "4.19.0",
+   "date": "2026-12-10",
+   "title": "Modelli di turno, Chiusure più chiare e bar senza quantità",
+   "summary": "Gli orari dei turni diventano «Modelli di turno», le Chiusure mostrano ogni giornata come una scheda con i documenti per l'email ben spiegati, il bar si può usare senza contare giacenze e scorte, e la mappa 3D della sala ruota nei due sensi con le ombre.",
+   "highlights": [
+    "Modelli di turno al posto degli orari",
+    "Chiusure a schede con i documenti spiegati",
+    "Bar senza giacenze, se preferisci",
+    "Mappa 3D più leggibile"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Bar: interruttore «Conta le quantità» nel Magazzino e nei Moduli; spento, niente giacenze, scorte e proposte d'ordine"
+     ]
+    },
+    {
+     "title": "Modifiche",
+     "items": [
+      "Turni: «Orari» si chiama «Modelli di turno»: prima si creano i modelli, poi si sceglie in quali periodi usarli",
+      "Chiusure: ogni giornata da chiudere è una scheda sempre aperta, con «Documenti per l'email» in fondo; le giornate chiuse stanno sotto in una tabella a parte",
+      "Dashboard: il riquadro Turni scorre un pannello alla volta, senza barra di scorrimento",
+      "Mappa 3D: rotazione nei due sensi con animazione, ombre a terra, macchine mai coperte dalle pareti dietro",
+      "Menu: «AWP» diventa «Refill AWP»"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Shift templates, clearer closings and a bar without stock",
+    "highlights": [
+     "Shift templates instead of schedules",
+     "Closings as cards with clear documents",
+     "Bar without stock, if you prefer",
+     "Easier-to-read 3D map"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Bar: «Count quantities» switch in Stock and in Modules; when off, no stock, minimum levels or order suggestions"
+      ]
+     },
+     {
+      "title": "Changes",
+      "items": [
+       "Shifts: «Schedules» is now «Shift templates»: create the templates first, then choose the periods they apply to",
+       "Closings: every day to close is an always-open card with «Documents for the email» at the bottom; closed days are in a separate table below",
+       "Dashboard: the Shifts tile scrolls one panel at a time, with no scrollbar",
+       "3D map: animated rotation both ways, floor shadows, machines never hidden by walls behind them",
+       "Menu: «AWP» becomes «AWP refill»"
+      ]
+     }
+    ]
+   }
+  },
   {
    "version": "4.18.5",
    "date": "2026-12-08",
