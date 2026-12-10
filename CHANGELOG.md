@@ -2,6 +2,10 @@
 
 Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/changelog.json`).
 
+## 2026-12-10
+
+- Changelog: voce 4.20.0 (menu del bar leggibile, menu online con QR, ricette). Pagina Bar e clienti: menu stampabile e online, ricette.
+
 ## 2026-12-08
 
 - Changelog: voce 4.18.5 (Report Cassa Bar come il foglio della sala).

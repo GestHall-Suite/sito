@@ -2,6 +2,55 @@
  "updated": "2026-12-10",
  "releases": [
   {
+   "version": "4.20.0",
+   "date": "2026-12-10",
+   "title": "Menu del bar leggibile, menu online con QR e ricette",
+   "summary": "Il menu del bar stampato ha caratteri più grandi e resta su un foglio A4, un QR porta i clienti a un menu online che si aggiorna da solo con prezzi e prodotti, e le ricette del bar si stampano tutte, alcune o una alla volta.",
+   "highlights": [
+    "Menu del bar più leggibile",
+    "Menu online con QR sempre aggiornato",
+    "Ricette da stampare"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Bar: menu online per il telefono dei clienti, aperto da un QR stampato sul menu o scaricato come immagine; prezzi e prodotti si aggiornano da soli",
+      "Bar: ricette da stampare su A4, tutte, quelle cercate o una sola in grande"
+     ]
+    },
+    {
+     "title": "Modifiche",
+     "items": [
+      "Menu del bar: testo più grande in tutte le impaginazioni (mai sotto gli 11 px), sempre su un foglio A4"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Readable bar menu, online menu with QR code and recipes",
+    "highlights": [
+     "Easier-to-read bar menu",
+     "Always up-to-date online menu with QR code",
+     "Printable recipes"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Bar: online menu for customers' phones, opened from a QR code printed on the menu or downloaded as an image; prices and products update by themselves",
+       "Bar: printable A4 recipes, all of them, the ones you searched or a single one in large print"
+      ]
+     },
+     {
+      "title": "Changes",
+      "items": [
+       "Bar menu: larger text in every layout (never below 11 px), always on one A4 sheet"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.19.0",
    "date": "2026-12-10",
    "title": "Modelli di turno, Chiusure più chiare e bar senza quantità",
