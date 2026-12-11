@@ -2,6 +2,61 @@
  "updated": "2026-12-11",
  "releases": [
   {
+   "version": "4.23.0",
+   "date": "2026-12-11",
+   "title": "Menu del bar: nuovi stili e impaginazioni",
+   "summary": "Il menu del bar ha quattro stili nuovi e due impaginazioni nuove, e il menu online sul telefono dei clienti prende lo stesso stile. Il logo con lo sfondo bianco non si vede più come un riquadro.",
+   "highlights": [
+    "Stili Bistrot, Lavagna, Kraft e Minimal",
+    "Impaginazioni «Riquadri» e «Centrato»",
+    "Il menu online segue lo stile scelto",
+    "Logo senza lo sfondo bianco"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Menu del bar: stili Bistrot (fascia del colore in testa), Lavagna, Kraft e Minimal",
+      "Menu del bar: impaginazione «Riquadri», ogni sezione in un riquadro con il titolo a fascia",
+      "Menu del bar: impaginazione «Centrato», nome e prezzo al centro come la carta di un ristorante",
+      "Menu online: fondo, caratteri e titoli dello stile scelto per il menu stampato"
+     ]
+    },
+    {
+     "title": "Correzioni",
+     "items": [
+      "Menu del bar e menu online: il logo con lo sfondo bianco viene ripulito e non si vede più come un riquadro sugli stili colorati"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Bar menu: new styles and layouts",
+    "highlights": [
+     "Bistro, Chalkboard, Kraft and Minimal styles",
+     "«Boxes» and «Centred» layouts",
+     "The online menu follows the chosen style",
+     "Logo without the white background"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Bar menu: Bistro (coloured band at the top), Chalkboard, Kraft and Minimal styles",
+       "Bar menu: «Boxes» layout, each section in a box with a banded title",
+       "Bar menu: «Centred» layout, name and price centred like a restaurant menu",
+       "Online menu: background, fonts and titles of the style chosen for the printed menu"
+      ]
+     },
+     {
+      "title": "Fixes",
+      "items": [
+       "Bar menu and online menu: a logo with a white background is cleaned up and no longer shows as a box on coloured styles"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.22.0",
    "date": "2026-12-11",
    "title": "Menu del bar più pulito e veloce",
