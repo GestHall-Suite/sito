@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "releases": [
+  {
+   "version": "4.22.0",
+   "date": "2026-12-11",
+   "title": "Menu del bar più pulito e veloce",
+   "summary": "Il menu del bar ha una nuova impaginazione che unisce elenco e listino, non mostra più le cose offerte e nella sezione Shot scrive solo il nome. La pagina del menu si apre e si aggiorna senza attese.",
+   "highlights": [
+    "Nuova impaginazione «Elenco con varianti»",
+    "Niente cose offerte nel menu",
+    "Shot senza la parola «Shot»",
+    "Pagina del menu molto più veloce"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Menu del bar: impaginazione «Elenco con varianti», con le righe dell'elenco e sotto lo shot e le varianti («shot 3 · premium 8»)"
+     ]
+    },
+    {
+     "title": "Modifiche",
+     "items": [
+      "Menu del bar e menu online: i prodotti offerti (prezzo 0) non compaiono più",
+      "Menu del bar: nella sezione Shot i nomi si leggono senza «Shot» davanti"
+     ]
+    },
+    {
+     "title": "Correzioni",
+     "items": [
+      "Menu del bar: la pagina non è più lenta né a scatti mentre si cambiano le impostazioni"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Cleaner, faster bar menu",
+    "highlights": [
+     "New «List with variants» layout",
+     "No free items in the menu",
+     "Shots without the word «Shot»",
+     "Much faster menu page"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Bar menu: «List with variants» layout, with the list rows and the shot and variants underneath («shot 3 · premium 8»)"
+      ]
+     },
+     {
+      "title": "Changes",
+      "items": [
+       "Bar menu and online menu: free items (price 0) are no longer shown",
+       "Bar menu: in the Shot section names are shown without «Shot» in front"
+      ]
+     },
+     {
+      "title": "Fixes",
+      "items": [
+       "Bar menu: the page is no longer slow or jerky while changing the settings"
+      ]
+     }
+    ]
+   }
+  },
   {
    "version": "4.21.0",
    "date": "2026-12-10",
