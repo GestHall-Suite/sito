@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-11
 
+- Changelog: voce 4.23.0 (nuovi stili e impaginazioni del menu del bar, menu online nello stesso stile).
 - Changelog: voce 4.22.0 (menu del bar con elenco e varianti, senza offerte, pagina veloce).
 
 ## 2026-12-10
