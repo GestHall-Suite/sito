@@ -2,6 +2,10 @@
 
 Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/changelog.json`).
 
+## 2026-12-18
+
+- Changelog: voce 4.23.1 (il sollecito delle assistenze manda di nuovo l'email al tecnico).
+
 ## 2026-12-11
 
 - Changelog: voce 4.23.0 (nuovi stili e impaginazioni del menu del bar, menu online nello stesso stile).
