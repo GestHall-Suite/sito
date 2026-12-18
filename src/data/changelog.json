@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-18",
  "releases": [
+  {
+   "version": "4.23.1",
+   "date": "2026-12-18",
+   "title": "Assistenze: il sollecito arriva al tecnico",
+   "summary": "Il sollecito di un'assistenza manda di nuovo l'email al tecnico, con il testo scritto e i dati del guasto.",
+   "highlights": [
+    "Il sollecito manda di nuovo l'email all'assistenza",
+    "Nell'email il testo del sollecito, la data di apertura e il numero del ticket"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Assistenze: «Sollecito» invia di nuovo l'email all'indirizzo dell'assistenza, con il testo del sollecito in evidenza, la data di apertura e il numero del ticket"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Support: reminders reach the technician",
+    "highlights": [
+     "A reminder emails support again",
+     "The email has the reminder text, the opening date and the ticket number"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Support: «Reminder» emails the support address again, with the reminder text highlighted, the opening date and the ticket number"
+      ]
+     }
+    ]
+   }
+  },
   {
    "version": "4.23.0",
    "date": "2026-12-11",
