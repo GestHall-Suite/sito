@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-18
 
+- Changelog: voce 4.23.2 (pagina del ticket e solleciti delle assistenze).
 - Changelog: voce 4.23.1 (il sollecito delle assistenze manda di nuovo l'email al tecnico).
 
 ## 2026-12-11

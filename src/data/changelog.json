@@ -2,6 +2,45 @@
  "updated": "2026-12-18",
  "releases": [
   {
+   "version": "4.23.2",
+   "date": "2026-12-18",
+   "title": "Assistenze: pagina del ticket e solleciti",
+   "summary": "Elenco delle assistenze e pagina del ticket più chiari, con i solleciti inviati sempre in vista.",
+   "highlights": [
+    "Pagina del ticket rifatta: guasto, dettagli e cronologia",
+    "Nell'elenco quanti solleciti e quando l'ultimo",
+    "Ogni sollecito dice se l'email è partita"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Assistenze: nuova colonna «Solleciti» nell'elenco, con quanti ne sono stati fatti e quando l'ultimo",
+      "Pagina del ticket rifatta: guasto con da quanti giorni la macchina è ferma, dettagli a lato, cronologia con un'icona per tipo e scrittura di note o solleciti",
+      "Nella cronologia ogni sollecito mostra «Email inviata all'assistenza»"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Support: ticket page and reminders",
+    "highlights": [
+     "Ticket page redesigned: fault, details and history",
+     "The list shows how many reminders and when the last one",
+     "Each reminder says whether the email went out"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Support: new «Reminders» column in the list, with how many were sent and when the last one",
+       "Ticket page redesigned: fault with how many days the machine has been down, details on the side, history with an icon per type and writing notes or reminders",
+       "In the history each reminder shows «Email sent to support»"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.23.1",
    "date": "2026-12-18",
    "title": "Assistenze: il sollecito arriva al tecnico",
