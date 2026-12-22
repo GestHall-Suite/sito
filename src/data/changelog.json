@@ -2,6 +2,43 @@
  "updated": "2026-12-22",
  "releases": [
   {
+   "version": "4.28.0",
+   "date": "2026-12-22",
+   "title": "Ricette da stampare a scelta",
+   "summary": "Nel ricettario del bar si spuntano le ricette che servono e si stampano solo quelle.",
+   "highlights": [
+    "Scegliete voi le ricette del bar da stampare",
+    "La scelta resta anche mentre cercate altre ricette"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Bar → Menu → Ricette: una casella su ogni ricetta e il pulsante «Stampa» con il numero di quelle scelte",
+      "La scelta resta anche cambiando ricerca o filtro; «Togli la scelta» riparte da zero",
+      "Senza spunte si stampa come prima: tutte, una sezione del menu o una sola ricetta"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Choose which recipes to print",
+    "highlights": [
+     "Choose which bar recipes to print",
+     "Your choice stays while you search for other recipes"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Bar → Menu → Recipes: a checkbox on every recipe and a “Print” button with the number chosen",
+       "Your choice stays when you change the search or filter; “Clear selection” starts over",
+       "With nothing ticked, printing works as before: all recipes, one menu section or a single recipe"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.27.0",
    "date": "2026-12-22",
    "title": "Versamenti a importo",

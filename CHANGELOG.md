@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-22
 
+- Changelog: voce 4.28.0 (ricette da stampare a scelta). Pagina Bar e clienti: stampa delle ricette scelte.
 - Changelog: voce 4.27.0 (versamenti a importo). Pagina Cassa e turni e guida: versamenti con contanti di sala e bar.
 - Changelog: voce 4.26.0 (Banco come una cassa e cassa giornaliera rifinita). Pagine Bar e clienti e Cassa e turni, guida e schermate del Banco e del giornaliero.
 - Changelog: voce 4.25.0 (chiusure a step). Pagina Cassa e turni e guida: chiusure a step ed email con il PDF allegato.
