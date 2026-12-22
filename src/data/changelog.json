@@ -2,6 +2,39 @@
  "updated": "2026-12-22",
  "releases": [
   {
+   "version": "4.28.1",
+   "date": "2026-12-22",
+   "title": "Contanti della sala completi nei Versamenti",
+   "summary": "Nella pagina Versamenti i contanti della sala comprendono cassaforte e tutto il cassetto, come nella cassa giornaliera.",
+   "highlights": [
+    "Versamenti: contanti della sala con cassaforte e cassetto",
+    "Lo stesso totale della cassa giornaliera"
+   ],
+   "groups": [
+    {
+     "title": "Correzioni",
+     "items": [
+      "Versamenti e dashboard: «Contanti sala» conta tutti i soldi presenti, cassaforte e cassetto con il fondo cassa"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Full venue cash in Deposits",
+    "highlights": [
+     "Deposits: venue cash with safe and drawer",
+     "The same total as the daily cash register"
+    ],
+    "groups": [
+     {
+      "title": "Fixes",
+      "items": [
+       "Deposits and dashboard: “Room cash” counts all the money present, safe and drawer including the float"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.28.0",
    "date": "2026-12-22",
    "title": "Ricette da stampare a scelta",
