@@ -4,7 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-22
 
-- Changelog: voce 4.24.0 (email della sala e nuova grafica).
+- Changelog: voci 4.24.0 (email della sala e nuova grafica) e 4.24.1 (firma HTML e ritocchi della grafica).
 - Email della sala nel piano Pro: pagina Sala e personale, inclusi e confronto dei piani, traduzioni.
 
 ## 2026-12-18

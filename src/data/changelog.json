@@ -2,6 +2,67 @@
  "updated": "2026-12-22",
  "releases": [
   {
+   "version": "4.24.1",
+   "date": "2026-12-22",
+   "title": "Firma HTML e ritocchi della grafica",
+   "summary": "La firma dell'email può essere in HTML e la nuova grafica è più pulita nella barra laterale e nei Versamenti.",
+   "highlights": [
+    "Firma dell'email anche in HTML",
+    "Chat nel gruppo Sala del menu",
+    "Barra laterale più pulita, anche chiusa",
+    "Versamenti a tutta larghezza"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Firma dell'email della sala in testo o in HTML, con l'anteprima sotto il messaggio e «Aggiungi la firma»",
+      "Il messaggio a cui si risponde o che si inoltra è in «Messaggio originale»"
+     ]
+    },
+    {
+     "title": "Migliorie",
+     "items": [
+      "Chat nel gruppo Sala del menu",
+      "Contatori del menu nel colore del tema, a destra della voce",
+      "Voce attiva della barra laterale a pillola, senza riflessi",
+      "Barra laterale chiusa più ordinata: icone centrate, in fondo spazio usato, profilo e personalizzazione",
+      "Versamenti a tutta larghezza",
+      "Sul computer un'email letta si chiude con ✕ o Esc"
+     ]
+    }
+   ],
+   "en": {
+    "title": "HTML signature and design touch-ups",
+    "highlights": [
+     "Email signature in HTML too",
+     "Chat in the Venue menu group",
+     "Cleaner sidebar, also when collapsed",
+     "Deposits at full width"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Venue email signature as text or HTML, with a preview under the message and «Add signature»",
+       "The message you reply to or forward is under «Original message»"
+      ]
+     },
+     {
+      "title": "Improvements",
+      "items": [
+       "Chat in the Venue group of the menu",
+       "Menu counters in the theme colour, to the right of the item",
+       "Active sidebar item as a pill, without reflections",
+       "Tidier collapsed sidebar: centred icons, storage, profile and customisation at the bottom",
+       "Deposits page at full width",
+       "On the computer a read email closes with ✕ or Esc"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.24.0",
    "date": "2026-12-22",
    "title": "Email della sala e nuova grafica",
