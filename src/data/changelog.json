@@ -2,6 +2,43 @@
  "updated": "2026-12-22",
  "releases": [
   {
+   "version": "4.29.0",
+   "date": "2026-12-22",
+   "title": "Procedimento nelle ricette del bar",
+   "summary": "Ogni ricetta del bar dice anche come si prepara il drink, in una riga, a schermo e in stampa.",
+   "highlights": [
+    "Ricette del bar con il procedimento in breve",
+    "I drink più comuni hanno già il testo, che potete cambiare"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Bar → Menu → Ricette: sotto gli ingredienti una riga su come si prepara il drink, anche nella stampa",
+      "I drink più comuni hanno già il procedimento; per cambiarlo o scriverne uno vostro: Magazzino → Modifica prodotto → «Procedimento»",
+      "Magazzino da Excel: nuova colonna «Procedimento» nel modello; lasciata vuota non cambia niente"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Preparation steps in bar recipes",
+    "highlights": [
+     "Bar recipes with a short preparation method",
+     "The most common drinks already have the text, and you can change it"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Bar → Menu → Recipes: a line under the ingredients on how to make the drink, in print too",
+       "The most common drinks already have a method; to change it or write your own: Stock → Edit product → “Method”",
+       "Stock from Excel: new “Procedimento” column in the template; left empty, nothing changes"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.28.1",
    "date": "2026-12-22",
    "title": "Contanti della sala completi nei Versamenti",
