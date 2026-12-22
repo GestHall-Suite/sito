@@ -2,6 +2,65 @@
  "updated": "2026-12-22",
  "releases": [
   {
+   "version": "4.27.0",
+   "date": "2026-12-22",
+   "title": "Versamenti a importo",
+   "summary": "Si versa una cifra, non più una giornata: la pagina Versamenti mostra i contanti di sala e bar che si possono versare e quanto si è versato, con un solo pulsante.",
+   "highlights": [
+    "Versamenti a importo, non più a giornata",
+    "Contanti di sala e bar sempre in vista",
+    "Un solo pulsante «Nuovo versamento»",
+    "Versamento a giornata ancora disponibile a scelta"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Versamenti: in alto i contanti della sala, i contanti del bar, quanto si è versato nel mese e quanto è in attesa di conferma",
+      "«Nuovo versamento»: scegliete sala o bar, scrivete l'importo e, se serve, banconote, firma e ricevuta",
+      "I contanti del bar comprendono cassaforte e cassetto: il versamento esce prima dalla cassaforte, poi dal cassetto",
+      "Chi preferisce versare le giornate chiuse lo sceglie in Impostazioni → Versamenti → Come si versa"
+     ]
+    },
+    {
+     "title": "Migliorie",
+     "items": [
+      "Elenchi dei versamenti con più spazio, più facili da leggere",
+      "Quello che esce dal cassetto del bar si vede nel Banco, nel report e nel riepilogo di chiusura",
+      "I versamenti già registrati restano al loro posto"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Deposits by amount",
+    "highlights": [
+     "Deposits by amount, no longer by day",
+     "Venue and bar cash always in view",
+     "A single “New deposit” button",
+     "Deposits by day still available as an option"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Deposits: at the top the venue's cash, the bar's cash, what was deposited this month and what is awaiting confirmation",
+       "“New deposit”: choose venue or bar, enter the amount and, if needed, notes and coins, signature and receipt",
+       "The bar's cash includes safe and drawer: a deposit comes out of the safe first, then the drawer",
+       "If you prefer to deposit closed days, choose it in Settings → Deposits → How you deposit"
+      ]
+     },
+     {
+      "title": "Improvements",
+      "items": [
+       "Deposit lists have more room and are easier to read",
+       "Cash taken from the bar drawer shows at the Counter, in the report and in the closing summary",
+       "Deposits already recorded stay where they are"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.26.0",
    "date": "2026-12-22",
    "title": "Banco come una cassa",
