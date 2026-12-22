@@ -2,6 +2,11 @@
 
 Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/changelog.json`).
 
+## 2026-12-22
+
+- Changelog: voce 4.24.0 (email della sala e nuova grafica).
+- Email della sala nel piano Pro: pagina Sala e personale, inclusi e confronto dei piani, traduzioni.
+
 ## 2026-12-18
 
 - Changelog: voce 4.23.2 (pagina del ticket e solleciti delle assistenze).

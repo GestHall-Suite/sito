@@ -1,6 +1,63 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "releases": [
+  {
+   "version": "4.24.0",
+   "date": "2026-12-22",
+   "title": "Email della sala e nuova grafica",
+   "summary": "La casella email della sala dentro l'app e una grafica nuova in tutte le pagine, pensata per telefono e tablet.",
+   "highlights": [
+    "Email della sala dentro l'app, anche dal telefono",
+    "Nuova grafica in tutte le pagine",
+    "Elenchi come una casella di posta su tablet e telefono",
+    "Menu riordinato: Sala, Macchine, Statistiche"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Email della sala (piano Pro): collegate la casella (Gmail, Aruba, PEC, Libero, iCloud o il vostro server) e leggete, rispondete, inoltrate e allegate file dall'app; le non lette compaiono nel menu",
+      "Sul telefono l'email funziona come un'app di posta: cartelle a scomparsa, gesti sulle righe, lettura e scrittura a schermo intero",
+      "L'email è un modulo: si può spegnere da Impostazioni → Moduli"
+     ]
+    },
+    {
+     "title": "Migliorie",
+     "items": [
+      "Nuova grafica in tutta l'app sullo stile dell'email: titoli grandi, ricerca a pillola, elenchi come una casella di posta su tablet e telefono, moduli a schermo intero sul telefono",
+      "Cassa, Turni, Macchine, Bar e Statistiche rifatti: riepiloghi più leggibili sul telefono, scelta del giorno, della settimana e dell'anno a pillola",
+      "Menu riordinato: Dashboard in cima, poi Sala (Cassa, Chiusure, Versamenti, Email, Turni, Documenti, Contatti), Macchine e Statistiche"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Venue email and new design",
+    "highlights": [
+     "Venue email inside the app, on the phone too",
+     "New design on every page",
+     "Lists like a mailbox on tablet and phone",
+     "Reorganised menu: Venue, Machines, Statistics"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Venue email (Pro plan): connect the mailbox (Gmail, Aruba, PEC, Libero, iCloud or your own server) and read, reply, forward and attach files from the app; unread messages show in the menu",
+       "On the phone the email works like a mail app: slide-out folders, swipe gestures, full-screen reading and writing",
+       "Email is a module: it can be turned off in Settings → Modules"
+      ]
+     },
+     {
+      "title": "Improvements",
+      "items": [
+       "New design across the app in the style of the email: large titles, pill search, lists like a mailbox on tablet and phone, full-screen forms on the phone",
+       "Cash, Shifts, Machines, Bar and Statistics redesigned: clearer summaries on the phone, pill-shaped day, week and year pickers",
+       "Reorganised menu: Dashboard at the top, then Venue (Cash, Closings, Deposits, Email, Shifts, Documents, Contacts), Machines and Statistics"
+      ]
+     }
+    ]
+   }
+  },
   {
    "version": "4.23.2",
    "date": "2026-12-18",
