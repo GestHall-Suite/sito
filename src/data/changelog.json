@@ -2,6 +2,65 @@
  "updated": "2026-12-22",
  "releases": [
   {
+   "version": "4.26.0",
+   "date": "2026-12-22",
+   "title": "Banco come una cassa",
+   "summary": "Il Banco del bar lavora come un registratore di cassa, con importi scritti a mano e documento sempre in vista; la cassa giornaliera è più ordinata e gli scassettamenti si chiudono fornitore per fornitore.",
+   "highlights": [
+    "Banco del bar come un registratore di cassa",
+    "Importi scritti a mano con il tastierino",
+    "Un solo riquadro «Birra» al posto delle marche",
+    "Fornitori VLT richiudibili nella cassa giornaliera"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Banco: sul tablet il conto resta sempre a destra, con righe, documento, totale e pulsanti Contanti, POS e Offri",
+      "Pulsante «Importo»: scrivi una cifra senza scegliere un prodotto",
+      "Scontrino, senza scontrino e fattura si scelgono con un tocco; il prezzo si cambia toccandolo nel conto",
+      "Nella cassa giornaliera ogni fornitore degli scassettamenti si apre e si chiude da solo, con il totale sempre visibile"
+     ]
+    },
+    {
+     "title": "Migliorie",
+     "items": [
+      "Al banco i prodotti hanno nomi generali: marche con lo stesso nome, prezzo e formato sono un riquadro solo e il magazzino scala quella con più scorta",
+      "Cassa giornaliera più leggibile, con numeri più grandi e righe più ariose",
+      "Sul telefono la testata della cassa occupa molto meno spazio mentre scorri"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Bar counter like a cash register",
+    "highlights": [
+     "Bar counter like a cash register",
+     "Amounts typed by hand on the keypad",
+     "One “Beer” tile instead of the brands",
+     "Collapsible VLT suppliers in daily cash"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Counter: on a tablet the bill always stays on the right, with lines, document, total and the Cash, Card and Offer buttons",
+       "“Amount” button: type a figure without choosing a product",
+       "Receipt, no receipt and invoice are one tap away; tap a price in the bill to change it",
+       "In daily cash each supplier in the VLT collections opens and closes on its own, with the total always visible"
+      ]
+     },
+     {
+      "title": "Improvements",
+      "items": [
+       "Products at the counter have general names: brands with the same name, price and size share one tile and stock is taken from the one with the most left",
+       "Daily cash is easier to read, with larger numbers and roomier rows",
+       "On the phone the daily cash header takes up much less space while you scroll"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.25.0",
    "date": "2026-12-22",
    "title": "Chiusure a step",

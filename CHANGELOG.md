@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-22
 
+- Changelog: voce 4.26.0 (Banco come una cassa e cassa giornaliera rifinita). Pagine Bar e clienti e Cassa e turni, guida e schermate del Banco e del giornaliero.
 - Changelog: voce 4.25.0 (chiusure a step). Pagina Cassa e turni e guida: chiusure a step ed email con il PDF allegato.
 - Changelog: voci 4.24.0 (email della sala e nuova grafica) e 4.24.1 (firma HTML e ritocchi della grafica).
 - Email della sala nel piano Pro: pagina Sala e personale, inclusi e confronto dei piani, traduzioni.
