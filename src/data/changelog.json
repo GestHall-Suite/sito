@@ -2,6 +2,63 @@
  "updated": "2026-12-22",
  "releases": [
   {
+   "version": "4.25.0",
+   "date": "2026-12-22",
+   "title": "Chiusure a step",
+   "summary": "La giornata si può chiudere un passo alla volta, con l'anteprima del PDF prima dell'invio e le pagine sempre in ordine.",
+   "highlights": [
+    "Chiusure guidate, un passo alla volta",
+    "Anteprima del PDF prima di inviare",
+    "Pagine del PDF sempre in ordine",
+    "Oggetto e testo dell'email scritti da voi"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Chiusure a step, da accendere in Impostazioni → Cassa giornaliera → Riepilogo di chiusura: controllo del giornaliero, file di ogni piattaforma, bar e fatture, ricevute SumUp, anteprima del PDF e invio",
+      "I file caricati restano salvati anche se vi fermate a metà",
+      "Oggetto e testo dell'email di chiusura personalizzabili, con data, sala e operatore inseriti da soli"
+     ]
+    },
+    {
+     "title": "Migliorie",
+     "items": [
+      "Il PDF della chiusura ha sempre lo stesso ordine: riepilogo, piattaforme, bar, SumUp, fatture. Senza gli step conta il nome dei file",
+      "Il riepilogo arriva sempre in PDF allegato, leggibile anche dal telefono",
+      "Fino a 30 documenti per giornata"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Step-by-step closing",
+    "highlights": [
+     "Guided closing, one step at a time",
+     "PDF preview before sending",
+     "PDF pages always in order",
+     "Your own email subject and text"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Step-by-step closing, to turn on in Settings → Daily cash → Closing summary: daily cash check, files of each platform, bar and invoices, SumUp receipts, PDF preview and sending",
+       "Uploaded files stay saved even if you stop halfway",
+       "Customisable subject and text of the closing email, with date, venue and operator filled in automatically"
+      ]
+     },
+     {
+      "title": "Improvements",
+      "items": [
+       "The closing PDF always has the same order: summary, platforms, bar, SumUp, invoices. Without steps the file names decide",
+       "The summary always arrives as a PDF attachment, readable on the phone too",
+       "Up to 30 documents per day"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.24.1",
    "date": "2026-12-22",
    "title": "Firma HTML e ritocchi della grafica",
