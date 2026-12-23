@@ -2,6 +2,73 @@
  "updated": "2026-12-23",
  "releases": [
   {
+   "version": "4.32.0",
+   "date": "2026-12-23",
+   "title": "Le azioni nella barra in basso",
+   "summary": "Sul telefono un tasto accanto alla barra in basso raccoglie le azioni di ogni pagina, sotto il pollice: niente più tre puntini in alto.",
+   "highlights": [
+    "Telefono: le azioni di ogni pagina in un tasto accanto alla barra in basso",
+    "Cinque voci sempre con il nome, profilo e notifiche in alto a destra",
+    "In Cassa il tasto diventa «Salva» quando ci sono modifiche"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Telefono: il tasto tondo accanto alla barra fa subito l'azione della pagina o apre il menu con tutte le azioni; dove non ce ne sono è «Cerca»",
+      "Tenendo premuta una voce della barra si aprono le sue scorciatoie",
+      "Il numero su Turni segnala i propri turni nuovi o cambiati, quello sul Menu le email da leggere"
+     ]
+    },
+    {
+     "title": "Migliorie",
+     "items": [
+      "La barra si stringe scorrendo e sparisce mentre si scrive; ogni sezione si riapre dov'era e toccando la voce attiva si torna in cima",
+      "Chiusure a step ed editor dei documenti a tutto schermo, senza barra",
+      "Android: il tasto indietro chiude il Menu e il foglio del profilo senza cambiare pagina"
+     ]
+    },
+    {
+     "title": "Correzioni",
+     "items": [
+      "Turni sul telefono: la pagina scorre da sola fino al giorno di oggi"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Actions in the bottom bar",
+    "highlights": [
+     "Phone: each page's actions in a button next to the bottom bar",
+     "Five items, always with their name; profile and notifications at the top right",
+     "In the cash register the button becomes “Save” when there are changes"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Phone: the round button next to the bar runs the page's action straight away or opens a menu with all of them; where there are none it is “Search”",
+       "Press and hold a bar item to open its shortcuts",
+       "The number on Shifts flags your new or changed shifts, the one on Menu your unread email"
+      ]
+     },
+     {
+      "title": "Improvements",
+      "items": [
+       "The bar shrinks as you scroll and disappears while you type; each section reopens where you left it, and tapping the active item takes you back to the top",
+       "Step-by-step closing and the document editor use the full screen, without the bar",
+       "Android: the back button closes the Menu and the profile sheet without changing page"
+      ]
+     },
+     {
+      "title": "Fixes",
+      "items": [
+       "Shifts on the phone: the page scrolls to today by itself"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.31.0",
    "date": "2026-12-23",
    "title": "Lo stile dell'Email in tutta l'app",

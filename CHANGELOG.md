@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-23
 
+- Changelog: voce 4.32.0 (le azioni nella barra in basso). Pagina Sala e personale e guida: sul telefono il profilo è in alto a destra.
 - Changelog: voce 4.31.0 (lo stile dell'Email in tutta l'app).
 - Changelog: voce 4.30.0 (pannelli laterali e sezioni a blocchi).
 - Changelog: voce 4.29.1 (Paloma tra le ricette del bar).
