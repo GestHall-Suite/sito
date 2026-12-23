@@ -2,6 +2,73 @@
  "updated": "2026-12-23",
  "releases": [
   {
+   "version": "4.30.0",
+   "date": "2026-12-23",
+   "title": "Pannelli laterali e sezioni a blocchi",
+   "summary": "Dettagli, documenti e moduli si aprono sempre nello stesso pannello a destra, senza lasciare la pagina; il passaggio tra le sezioni è più fluido e i testi si leggono meglio.",
+   "highlights": [
+    "Dettagli, PDF, foto e moduli in un solo pannello a destra",
+    "Cambio di sezione con i riquadri che si allargano e si restringono",
+    "Testi più leggibili su pannelli, fogli e copertine"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Da computer e tablet ticket, giornate della cassa, macchine, distinte e altri dettagli si aprono a destra: si passa al precedente o al successivo e si torna all'elenco con Esc",
+      "PDF e foto si vedono dentro l'app, senza un'altra scheda del browser; sul telefono a schermo intero",
+      "Cambiando sezione i riquadri si spostano e cambiano misura fino al posto nuovo; con «Animazioni ridotte» il movimento è spento"
+     ]
+    },
+    {
+     "title": "Migliorie",
+     "items": [
+      "Il pulsante premuto mostra subito che sta inviando",
+      "La pagina sotto pannelli, finestre e fogli si attenua, e il testo su copertine e foto ha più contrasto"
+     ]
+    },
+    {
+     "title": "Correzioni",
+     "items": [
+      "Telefono: il pannello «Personalizza» del giornaliero non finisce più sotto la barra dell'app",
+      "Tema scuro: tolti alcuni sfondi rimasti bianchi"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Side panels and block transitions",
+    "highlights": [
+     "Details, PDFs, photos and forms in one panel on the right",
+     "Sections change with boxes that grow and shrink",
+     "Easier to read text on panels, sheets and covers"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "On computers and tablets, tickets, cash register days, machines, deposit slips and other details open on the right: move to the previous or next one and go back to the list with Esc",
+       "PDFs and photos open inside the app, without another browser tab; full screen on the phone",
+       "When you change section the boxes move and resize into their new place; “Reduced animations” turns the movement off"
+      ]
+     },
+     {
+      "title": "Improvements",
+      "items": [
+       "The button you press shows right away that it is sending",
+       "The page behind panels, windows and sheets is dimmed, and text on covers and photos has more contrast"
+      ]
+     },
+     {
+      "title": "Fixes",
+      "items": [
+       "Phone: the daily cash register “Customise” panel no longer ends up under the app bar",
+       "Dark theme: some backgrounds that stayed white are fixed"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.29.1",
    "date": "2026-12-23",
    "title": "Paloma tra le ricette del bar",
