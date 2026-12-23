@@ -2,6 +2,73 @@
  "updated": "2026-12-23",
  "releases": [
   {
+   "version": "4.31.0",
+   "date": "2026-12-23",
+   "title": "Lo stile dell'Email in tutta l'app",
+   "summary": "Sul telefono ogni sezione si usa come un'app nativa, con le azioni a portata di pollice e i gesti sulle righe; computer e tablet hanno la stessa grafica, più pulita.",
+   "highlights": [
+    "Telefono: azioni in un'icona, nel menu «⋯» o in una barra in basso",
+    "Gesti sulle righe: a sinistra le azioni, a destra la chiamata",
+    "Computer: titoli grandi, niente bordi, azioni raccolte nel menu «⋯»"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Telefono: le azioni di ogni pagina stanno in un'icona accanto al titolo, nel menu «⋯» o in una barra in basso",
+      "Telefono: negli elenchi si scorre una riga verso sinistra per le azioni e verso destra per chiamare",
+      "App installata su iPhone: tirando giù la pagina si aggiorna"
+     ]
+    },
+    {
+     "title": "Migliorie",
+     "items": [
+      "Computer e tablet: titolo grande sulla pagina, pulsanti a pillola, campi e schede senza bordi, guida e notifiche sempre in alto a destra",
+      "Telefono: l'elenco delle macchine ha una riga per macchina, che si apre per modificarla; le assistenze si leggono come la posta"
+     ]
+    },
+    {
+     "title": "Correzioni",
+     "items": [
+      "La notifica con «Annulla» dopo un'eliminazione si legge sempre",
+      "Importi tagliati nel Bet/Win sul telefono e nel riepilogo settimanale sul computer"
+     ]
+    }
+   ],
+   "en": {
+    "title": "The Email look across the whole app",
+    "highlights": [
+     "Phone: actions in an icon, in the “⋯” menu or in a bar at the bottom",
+     "Swipe a row: left for its actions, right to call",
+     "Computer: large titles, no borders, actions gathered in the “⋯” menu"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Phone: each page keeps its actions in an icon next to the title, in the “⋯” menu or in a bar at the bottom",
+       "Phone: in lists, swipe a row left for its actions and right to call",
+       "App installed on iPhone: pull the page down to refresh it"
+      ]
+     },
+     {
+      "title": "Improvements",
+      "items": [
+       "Computers and tablets: large title on the page, pill-shaped buttons, fields and tabs without borders, help and notifications always at the top right",
+       "Phone: the machine list has one row per machine, which opens for editing; support tickets read like email"
+      ]
+     },
+     {
+      "title": "Fixes",
+      "items": [
+       "The notification with “Undo” after a deletion is always readable",
+       "Amounts cut off in Bet/Win on the phone and in the weekly report on the computer"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.30.0",
    "date": "2026-12-23",
    "title": "Pannelli laterali e sezioni a blocchi",
