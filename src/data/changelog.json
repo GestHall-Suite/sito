@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "releases": [
+  {
+   "version": "4.29.1",
+   "date": "2026-12-23",
+   "title": "Paloma tra le ricette del bar",
+   "summary": "Il Paloma si aggiunge ai drink con il procedimento già scritto.",
+   "highlights": [
+    "Paloma: il procedimento è già scritto",
+    "Si può cambiare da Magazzino, come per gli altri drink"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Bar → Menu → Ricette: il Paloma ha già il procedimento, a schermo e in stampa; basta averlo tra i prodotti del bar con la sua ricetta"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Paloma in the bar recipes",
+    "highlights": [
+     "Paloma: the method is already written",
+     "You can change it from Stock, like the other drinks"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Bar → Menu → Recipes: the Paloma already has its method, on screen and in print; just have it among the bar products with its recipe"
+      ]
+     }
+    ]
+   }
+  },
   {
    "version": "4.29.0",
    "date": "2026-12-22",

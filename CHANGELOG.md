@@ -2,6 +2,10 @@
 
 Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/changelog.json`).
 
+## 2026-12-23
+
+- Changelog: voce 4.29.1 (Paloma tra le ricette del bar).
+
 ## 2026-12-22
 
 - Changelog: voce 4.29.0 (procedimento nelle ricette del bar). Pagina Bar e clienti e guida: procedimento in breve.
