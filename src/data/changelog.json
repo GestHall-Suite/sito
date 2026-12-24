@@ -2,6 +2,57 @@
  "updated": "2026-12-24",
  "releases": [
   {
+   "version": "4.35.0",
+   "date": "2026-12-24",
+   "title": "Cassa, Turni e Dashboard più semplici",
+   "summary": "Le tre pagine che usi ogni giorno sono più corte e leggere, sul telefono e sul computer: in vista ciò che serve adesso, il resto con un tocco. I conti non cambiano.",
+   "highlights": [
+    "Dashboard più corta: i riquadri principali subito, gli altri con «Mostra altri»",
+    "Cassa: esito e totali in alto, Entrate e Uscite con la freccia",
+    "Turni: un solo riquadro in cima con «Inizia turno»"
+   ],
+   "groups": [
+    {
+     "title": "Migliorie",
+     "items": [
+      "Dashboard: ogni numero compare una volta sola e gli indicatori stanno in un unico riquadro; chi l'ha personalizzata tiene il proprio ordine",
+      "Cassa: «Inizia turno» e note del turno insieme, campi più puliti; l'app ricorda se tieni aperti Entrate e Uscite",
+      "Turni: il prossimo turno e i turni da coprire compaiono in cima solo quando ci sono"
+     ]
+    },
+    {
+     "title": "Correzioni",
+     "items": [
+      "Sul telefono la pagina Turni si apre dall'alto e non è più larga dello schermo"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Simpler Cash desk, Shifts and Dashboard",
+    "highlights": [
+     "Shorter Dashboard: the main widgets first, the others with “Show more”",
+     "Cash desk: result and totals at the top, money in and out behind the arrow",
+     "Shifts: a single box at the top with “Start shift”"
+    ],
+    "groups": [
+     {
+      "title": "Improvements",
+      "items": [
+       "Dashboard: each figure appears only once and the key figures share one box; if you customised it, your order stays",
+       "Cash desk: “Start shift” and the shift notes together, cleaner fields; the app remembers whether you keep money in and out open",
+       "Shifts: your next shift and the shifts to cover appear at the top only when there are any"
+      ]
+     },
+     {
+      "title": "Fixes",
+      "items": [
+       "On the phone the Shifts page opens at the top and is no longer wider than the screen"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.34.0",
    "date": "2026-12-24",
    "title": "Quadra saluta e reagisce",

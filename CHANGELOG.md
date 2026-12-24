@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-24
 
+- Changelog: voce 4.35.0 (Cassa, Turni e Dashboard più semplici). Guida: Entrate e Uscite dietro la freccia nella cassa, «Mostra altri riquadri» nella dashboard. Schermate di dashboard, cassa, turni e tasto Azioni rifatte (computer e telefono).
 - Changelog: voci 4.34.0 (Quadra saluta e reagisce) e 4.33.0 (Quadra, l'assistente della sala). Home, confronto dei piani e guida: Quadra risponde anche sui numeri della sala, con la schermata della chat; dashboard chiara e scura rifatte con il nuovo volto.
 - Corretto: dopo una pubblicazione alcune pagine restavano quelle di prima per la cache del server; ora le pagine non vengono più tenute in cache (`public/.htaccess`) e ogni pubblicazione la svuota (`pubblica.yml`).
 - Sito allineato alla suite 4.32: home, pagine del prodotto, sicurezza, inclusi e confronto dei piani riscritti con le funzioni attuali (chiusure guidate, cassaforte, versamenti confermati, email, mappa, menu online con QR, ricette, report semplificati, pannello laterale, tasto delle azioni sul telefono). Prezzi invariati.
