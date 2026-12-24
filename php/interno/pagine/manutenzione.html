@@ -225,12 +225,12 @@ p code, li code, td code, .step-desc code { overflow-wrap:anywhere }
 <div class="section-hero">
   <div class="sh-eyebrow">Documentazione interna</div>
   <h1 class="sh-h1">Aggiornamenti, backup e manutenzione</h1>
-  <p class="sh-sub">Come nasce una versione, come arriva alle sale, come si installa da sola, come vengono salvati i dati e dove finisce ogni file. Aggiornata alla suite 3.11 (rilasci da GitHub dalla 3.8.1, riparazione dei file dalla 3.9).</p>
+  <p class="sh-sub">Come nasce una versione, come arriva alle sale, come si installa da sola, come vengono salvati i dati e dove finisce ogni file. Aggiornata alla suite 4.37.</p>
   <div class="sh-chips">
-    <span class="sh-chip">Suite 3.11</span>
+    <span class="sh-chip">Suite 4.37</span>
     <span class="sh-chip">GitHub Releases → Hub</span>
     <span class="sh-chip">Nessun cron, nessun FTP</span>
-    <span class="sh-chip">Ottobre 2026</span>
+    <span class="sh-chip">Dicembre 2026</span>
   </div>
 </div>
 
@@ -241,14 +241,14 @@ p code, li code, td code, .step-desc code { overflow-wrap:anywhere }
 <pre><code>REPOSITORY su GitHub
   1. si alza GH_VERSION e si scrive il CHANGELOG, si unisce su main
   2. GitHub Actions (rilascio.yml) vede una versione senza release:
-     test → controlli → pacchetto → tag v3.8.1 → GitHub Release
-     con gesthall-suite-3.8.1.zip + .sha256 e le note del CHANGELOG
+     test → controlli → pacchetto → tag v4.37.0 → GitHub Release
+     con gesthall-suite-4.37.0.zip + .sha256 e le note del CHANGELOG
               │  ogni 10 minuti (o «Sincronizza ora»), con il token GitHub
               ▼
 HUB  hub.gesthallsuite.it  (Rilasci)
   3. legge le release e le propone alle sale (Ritira per nasconderne una)
-              ▲  ① una volta al giorno: "sono la sala X, ho la 3.8.0"
-              │  ② risposta: "licenza ok, c'è la 3.8.1, impronta abc…"
+              ▲  ① una volta al giorno: "sono la sala X, ho la 4.36.0"
+              │  ② risposta: "licenza ok, c'è la 4.37.0, impronta abc…"
               │  ③ al clic su Aggiorna ora: l'hub scarica da GitHub e inoltra
 SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
   4. backup database → download → controllo impronte → copia dei file vecchi
@@ -261,9 +261,9 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
   <div class="sec-h2"><span class="sec-num">02</span> Pubblicare una versione</div>
   <p class="sec-lead">Tutto parte da un push su <code>main</code>: si fa in una sessione di sviluppo (con Claude) o dal proprio computer.</p>
   <div class="steps">
-    <div class="step"><div class="step-num">1</div><div class="step-content"><div class="step-title">Versione e changelog</div><div class="step-desc">In <code>includes/lib.php</code> e <code>includes/novita.php</code> si aggiorna <code>GH_VERSION</code> (es. <code>3.8.2</code>); in <code>docs/CHANGELOG.md</code> si apre la sezione <code>## [3.8.2]</code> (diventa la nota della release); il testo per i clienti va nel <code>changelog.json</code> del sito. <strong>GH_VERSION si alza solo quando la versione è pronta</strong>: è quello che fa partire il rilascio.</div></div></div>
+    <div class="step"><div class="step-num">1</div><div class="step-content"><div class="step-title">Versione e changelog</div><div class="step-desc">In <code>includes/lib.php</code> e <code>includes/novita.php</code> si aggiorna <code>GH_VERSION</code> (es. <code>4.38.0</code>); in <code>docs/CHANGELOG.md</code> si apre la sezione <code>## [4.38.0]</code> (diventa la nota della release); il testo per i clienti va nel <code>changelog.json</code> del sito. <strong>GH_VERSION si alza solo quando la versione è pronta</strong>: è quello che fa partire il rilascio.</div></div></div>
     <div class="step"><div class="step-num">2</div><div class="step-content"><div class="step-title">Unione su <code>main</code></div><div class="step-desc">Al push GitHub Actions esegue due workflow: <strong>Controlli</strong> (sintassi, file sotto 30 KB, versione coerente, test) e <strong>Rilascio</strong>, che controlla se per <code>GH_VERSION</code> esiste già una release.</div></div></div>
-    <div class="step"><div class="step-num">3</div><div class="step-content"><div class="step-title">Rilascio automatico</div><div class="step-desc">Se la release non esiste: test con un database di prova, <code>tools/pacchetto.php</code> (controlli, manifest <code>install/file_attesi.json</code> con dimensione e impronta di ogni file, zip e file <code>.sha256</code>), creazione del tag <code>v3.8.2</code> e della GitHub Release con i due allegati e le note dal CHANGELOG. Dura 1-2 minuti; si segue in GitHub → Actions → Rilascio.</div></div></div>
+    <div class="step"><div class="step-num">3</div><div class="step-content"><div class="step-title">Rilascio automatico</div><div class="step-desc">Se la release non esiste: test con un database di prova, <code>tools/pacchetto.php</code> (controlli, manifest <code>install/file_attesi.json</code> con dimensione e impronta di ogni file, zip e file <code>.sha256</code>), creazione del tag <code>v4.38.0</code> e della GitHub Release con i due allegati e le note dal CHANGELOG. Dura 1-2 minuti; si segue in GitHub → Actions → Rilascio.</div></div></div>
   </div>
   <p>In alternativa il rilascio parte con un tag <code>vX.Y.Z</code> uguale a <code>GH_VERSION</code> o a mano da Actions → Rilascio → <em>Run workflow</em>. Se i test o i controlli falliscono la release non viene creata.</p>
   <div class="callout warn"><span class="callout-ico">⚠️</span><p>Il pacchetto non contiene mai <code>install/config.php</code> (credenziali del database della sala) né il <code>.htaccess</code> principale. Il manifest <code>install/file_attesi.json</code> non è nel repository: esiste solo nel pacchetto e sui server. <code>php tools/pacchetto.php</code> crea lo stesso zip in locale (cartella <code>dist/</code>), utile per prova o per un'installazione a mano.</p></div>
@@ -288,7 +288,7 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
   <p class="sec-lead">Con il controllo della licenza che esisteva già, al quale ora la suite aggiunge la propria versione.</p>
   <div class="steps">
     <div class="step"><div class="step-num">1</div><div class="step-content"><div class="step-title">Quando parte</div><div class="step-desc">Al massimo una volta ogni 24 ore, quando un <strong>responsabile</strong> apre una pagina dell'app (non i ghost login), oppure subito con <strong>Controlla ora</strong> nella pagina Aggiornamenti. Non serve nessuna operazione pianificata sul server.</div></div></div>
-    <div class="step"><div class="step-num">2</div><div class="step-content"><div class="step-title">La richiesta</div><div class="step-desc"><code>GET {hub}/api/license.php?key=CHIAVE_INSTALLAZIONE&amp;v=3.8.0</code> (timeout 3 secondi: se l'hub non risponde la sala lavora normalmente). La chiave è quella inserita in Impostazioni → Piano e licenza.</div></div></div>
+    <div class="step"><div class="step-num">2</div><div class="step-content"><div class="step-title">La richiesta</div><div class="step-desc"><code>GET {hub}/api/license.php?key=CHIAVE_INSTALLAZIONE&amp;v=4.36.0</code> (timeout 3 secondi: se l'hub non risponde la sala lavora normalmente). La chiave è quella inserita in Impostazioni → Piano e licenza.</div></div></div>
     <div class="step"><div class="step-num">3</div><div class="step-content"><div class="step-title">L'hub risponde</div><div class="step-desc">Aggiorna <code>installazioni.versione</code> e <code>ultimo_contatto</code>, poi restituisce piano, scadenza e — se esiste un rilascio pubblicato più recente di <code>v</code> — il campo <code>aggiornamento</code>: versione, SHA-256, dimensione, note, data.</div></div></div>
     <div class="step"><div class="step-num">4</div><div class="step-content"><div class="step-title">La suite lo ricorda</div><div class="step-desc">Salva queste informazioni in <code>impostazioni_testi.aggiornamento_cache</code> e la pagina Aggiornamenti mostra «Disponibile la versione …» con le note.</div></div></div>
   </div>
@@ -303,9 +303,9 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
     <tr><th>#</th><th>Passo</th><th>Dettaglio</th></tr>
     <tr><td>1</td><td>Requisiti</td><td>Estensione PHP zip, possibilità di scaricare (cURL), cartelle dell'app scrivibili. Se manca qualcosa la pagina lo spiega e non procede.</td></tr>
     <tr><td>2</td><td>Backup del database</td><td>Copia completa, tipo «Prima dell'aggiornamento» (vedi sezione Backup).</td></tr>
-    <tr><td>3</td><td>Download</td><td><code>{hub}/api/aggiornamento.php?key=…&amp;v=3.8.1</code>: l'hub verifica chiave e licenza, legge l'allegato dalla GitHub Release e lo inoltra → <code>account/uploads/aggiornamenti/download_3.8.1.zip</code>. Se lo SHA-256 non coincide con quello della release, il file viene cancellato e ci si ferma.</td></tr>
+    <tr><td>3</td><td>Download</td><td><code>{hub}/api/aggiornamento.php?key=…&amp;v=4.37.0</code>: l'hub verifica chiave e licenza, legge l'allegato dalla GitHub Release e lo inoltra → <code>account/uploads/aggiornamenti/download_4.37.0.zip</code>. Se lo SHA-256 non coincide con quello della release, il file viene cancellato e ci si ferma.</td></tr>
     <tr><td>4</td><td>Verifica del contenuto</td><td>Per ogni file del manifest: presente nello zip, stessa dimensione, stessa impronta SHA-1, percorso ammesso (mai <code>config.php</code>, <code>.htaccess</code> principale, <code>account/uploads/</code>, niente <code>..</code>).</td></tr>
-    <tr><td>5</td><td>Copia di sicurezza</td><td>I file che stanno per cambiare vengono messi in <code>account/uploads/aggiornamenti/precedente_3.8.0_AAAAMMGG_HHMMSS.zip</code>, con l'elenco dei file nuovi (da cancellare in caso di ritorno).</td></tr>
+    <tr><td>5</td><td>Copia di sicurezza</td><td>I file che stanno per cambiare vengono messi in <code>account/uploads/aggiornamenti/precedente_4.36.0_AAAAMMGG_HHMMSS.zip</code>, con l'elenco dei file nuovi (da cancellare in caso di ritorno).</td></tr>
     <tr><td>6</td><td>Scrittura</td><td>Solo i file diversi: ognuno scritto in <code>nomefile.gh-tmp</code> e poi rinominato, così nessuno resta mai a metà. Un blocco impedisce due aggiornamenti contemporanei.</td></tr>
     <tr><td>7</td><td>Controllo finale</td><td>Tutti i file confrontati di nuovo con il manifest; cache di PHP svuotata; operazione registrata nell'audit con versione, numero di file, backup e copia.</td></tr>
   </table></div>
@@ -329,7 +329,7 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
     <li>L'app si collega al proprio database con le credenziali di <code>install/config.php</code> (le stesse che usa sempre).</li>
     <li>Legge l'elenco delle tabelle (<code>SHOW FULL TABLES</code>) e, per ognuna, la struttura (<code>SHOW CREATE TABLE</code>) e tutte le righe (<code>SELECT *</code>, lette una alla volta per non riempire la memoria).</li>
     <li>Scrive un file SQL compresso: per ogni tabella <code>DROP TABLE IF EXISTS</code>, <code>CREATE TABLE …</code> e le righe in blocchi di <code>INSERT</code> (massimo 200 righe o 1 MB per istruzione). <strong>Ogni istruzione occupa una sola riga</strong>: è il formato che rende possibile il ripristino affidabile.</li>
-    <li>Prima riga fissa (<code>-- GestHall Suite 3.8.0 — backup del database …</code>) e ultima riga fissa (<code>-- fine backup</code>): servono a riconoscere un file completo. Il file si scrive come <code>.tmp</code> e prende il nome definitivo solo alla fine.</li>
+    <li>Prima riga fissa (<code>-- GestHall Suite 4.37.0 — backup del database …</code>) e ultima riga fissa (<code>-- fine backup</code>): servono a riconoscere un file completo. Il file si scrive come <code>.tmp</code> e prende il nome definitivo solo alla fine.</li>
   </ol>
   <div class="sec-h3">Quando</div>
   <div class="tbl-wrap"><table>
@@ -386,9 +386,9 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
 <div class="section" id="sicurezza">
   <div class="sec-h2"><span class="sec-num">09</span> Accesso, avvisi ed export</div>
   <div class="sec-h3">Blocco dei tentativi</div>
-  <p>5 errori dallo stesso IP in 15 minuti bloccano quell'IP; 10 errori sullo stesso nome utente, da qualsiasi IP, bloccano l'utente per 15 minuti. Tabella <code>login_attempts</code> (colonna <code>username</code> aggiunta in 3.8).</p>
+  <p>5 errori dallo stesso IP in 15 minuti bloccano quell'IP; 10 errori sullo stesso nome utente, da qualsiasi IP, bloccano l'utente per 15 minuti. Tabella <code>login_attempts</code>.</p>
   <div class="sec-h3">Verifica in due passaggi</div>
-  <p>Impostazioni → Sistema (<code>login_2fa</code>). Per responsabili e revisori con email: dopo la password l'utente resta fuori finché non inserisce il codice di 6 cifre ricevuto via email (10 minuti, 5 tentativi, «Invia un nuovo codice» dopo 60 secondi). «Non chiederlo più su questo dispositivo» crea un cookie <code>gh_dev</code> valido 30 giorni (tabella <code>login_dispositivi</code>). All'attivazione vengono revocati i «Resta connesso» di responsabili e revisori; «Dimentica i dispositivi» annulla tutti i dispositivi attendibili. Il ghost login dall'hub non chiede il codice: è la via d'uscita se le email non funzionano.</p>
+  <p>Obbligatoria per responsabili e amministratori con un'app di autenticazione: codice di 6 cifre ogni 30 secondi e 10 codici di riserva monouso. Senza app si può attivare il codice via email (Impostazioni → Sicurezza). Telefono perso: Utenti → ⋯ → «Azzera verifica in due passaggi». L'accesso remoto dall'hub non chiede il codice: è la via d'uscita.</p>
   <div class="sec-h3">Avvisi automatici</div>
   <p>Ai responsabili della sala, nella campanella e via push: scostamento di cassa oltre soglia al salvataggio di un turno (<code>avviso_scostamento</code>, 20 €), prodotto del bar alla scorta minima (<code>avviso_scorta_bar</code>), ticket aperto oltre <code>avviso_ticket_giorni</code> giorni (3, controllato al massimo ogni 6 ore durante la navigazione). Ogni evento parte una volta sola (tabella <code>avvisi_inviati</code>); ogni responsabile può disattivarli da Il mio spazio → Notifiche.</p>
   <div class="sec-h3">Pulizia automatica</div>
@@ -402,7 +402,7 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
 <!-- 10. MANUALE -->
 <div class="section" id="manuale">
   <div class="sec-h2"><span class="sec-num">10</span> Aggiornare a mano (File Manager)</div>
-  <p class="sec-lead">Serve per la prima installazione della 3.8 (che porta il sistema di aggiornamento) o se l'app non si apre.</p>
+  <p class="sec-lead">Serve se l'app non si apre o senza chiave d'installazione.</p>
   <div class="steps">
     <div class="step"><div class="step-num">1</div><div class="step-content"><div class="step-title">Carica lo zip intero</div><div class="step-desc">SiteGround → Site Tools → File Manager → cartella dell'app (quella con <code>index.php</code>, <code>account/</code>, <code>includes/</code>) → Carica <code>gesthall-suite-x.y.z.zip</code>. Meglio dell'FTP: un solo file, nessun troncamento.</div></div></div>
     <div class="step"><div class="step-num">2</div><div class="step-content"><div class="step-title">Estrai</div><div class="step-desc">Clic destro sullo zip → Extract → stessa cartella, sovrascrivendo. Poi elimina lo zip.</div></div></div>
@@ -438,7 +438,7 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
     <tr><td>«File non scrivibile dall'app»</td><td>Permessi della cartella</td><td>File Manager → permessi 755 cartelle / 644 file, oppure aggiorna a mano</td></tr>
     <tr><td>Dopo l'aggiornamento qualcosa non va</td><td>—</td><td>Aggiornamenti → Versioni precedenti → Ripristina; per i dati, Backup «Prima dell'aggiornamento»</td></tr>
     <tr><td>Nessun backup automatico</td><td>Nessun responsabile ha aperto l'app, o backup disattivato</td><td>Impostazioni → Backup: controlla l'interruttore, crea un backup manuale</td></tr>
-    <tr><td>Codice di accesso non arriva</td><td>Email del server non configurate o in spam</td><td>Imposta il mittente in Impostazioni → Sistema → Email; entra con ghost login e disattiva la verifica finché non funzionano</td></tr>
+    <tr><td>Codice via email non arriva</td><td>Email del server non configurate o in spam</td><td>Imposta il mittente in Impostazioni → Sistema → Email; entra con ghost login e disattiva la verifica finché non funzionano</td></tr>
     <tr><td>Verifica file segnala file mancanti o diversi</td><td>Caricamento incompleto o file modificati a mano</td><td>«Ripara automaticamente»; senza chiave collegata, Installa da un file con lo zip della stessa versione</td></tr>
     <tr><td>La sala non salva più nulla (403, banner «sola lettura»)</td><td>Licenza o prova scaduta</td><td>Hub: nuova scadenza (o «Attiva abbonamento»); poi in Piano e licenza «Verifica ora»</td></tr>
     <tr><td>Errore 500 dopo un caricamento</td><td>File arrivato incompleto</td><td><code>tools/diagnosi.php</code> indica file e riga; ricarica quel file o usa Installa da un file</td></tr>

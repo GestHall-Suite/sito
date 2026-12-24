@@ -1,6 +1,6 @@
 # GestHall Suite — Sito
 
-Sito di presentazione e vendita di GestHall Suite (`gesthallsuite.it`). **Astro 7**, output statico; un solo file PHP per il modulo contatti. Tono, pubblico e principi in [PRODUCT.md](PRODUCT.md).
+Sito di presentazione e vendita di GestHall Suite (`gesthallsuite.it`). **Astro 7**, output statico, con PHP solo per contatti, area clienti, area riservata e demo. Tono, pubblico e principi in [PRODUCT.md](PRODUCT.md).
 
 ## Sviluppo
 
@@ -29,11 +29,11 @@ src/
 │   ├── Shot.astro           Schermata del computer in cornice del browser (public/img/prodotto/*.webp)
 │   ├── Phone.astro          Schermata del telefono in cornice
 │   ├── PricingCards.astro   Schede dei piani con selettore mensile/annuale
-│   └── Cta.astro            Fascia finale «Richiedi una demo»
+│   └── Cta.astro            Fascia finale «Prova la demo»
 ├── data/
 │   ├── piani.ts             Prezzi, contenuto dei piani, tabella di confronto, inclusi — FONTE UNICA dei prezzi
 │   ├── aree.ts              Le 5 aree del prodotto (menu, panoramica, pagine) e le icone
-│   └── changelog.json       Novità per versione — fonte di /changelog, /changelog.json e Risorse
+│   └── changelog.json       Novità per tappa — fonte di /changelog, /changelog.json e Risorse
 └── pages/
     ├── index.astro          Home
     ├── prodotto/            index (panoramica), cassa-e-turni, report, sala, bar-e-clienti, multi-sala
@@ -41,6 +41,7 @@ src/
     ├── prezzi.astro         Piani, inclusi, confronto, domande frequenti
     ├── rivenditori.astro    Programma rivenditori e pannello
     ├── contatti.astro       Modulo demo/contatti (?motivo=demo|info|rivenditore|assistenza, &piano=)
+    ├── demo.astro           Demo temporanea di 60 minuti (server in php/demo/)
     ├── docs.astro           Risorse: guida, novità, area clienti, area riservata
     ├── changelog.astro      Novità per versione
     ├── changelog.json.ts    Feed letto dalla suite (riquadro Novità)
@@ -56,7 +57,7 @@ php/interno/                 Area riservata, caricata a parte in /interno/ (NON 
 ├── index.php                Accesso (password + codice dell'app di autenticazione), sessione, elenco pagine
 ├── config.esempio.php       Da copiare in config.php sul server (hash della password, segreto TOTP)
 ├── .htaccess                Nega l'accesso diretto a pagine/, dati/, config.php e ai file .html
-└── pagine/                  indice, stato, docs (tecnica), manutenzione, vendita, business-plan
+└── pagine/                  indice, docs (tecnica), manutenzione, vendita, business-plan, spazio
 php/demo/                    Demo temporanee demo123456.gesthallsuite.it, pubblicate in /demo-server/ (istruzioni nel suo README)
 ```
 
@@ -114,4 +115,4 @@ L'area clienti è compresa nel build (`dist/cliente/index.php`: il link firmato 
 
 ## Regola operativa
 
-Vedi [CLAUDE.md](CLAUDE.md): novità del prodotto in `changelog.json`, funzioni nuove o cambiate nelle pagine `prodotto/*` (e `piani.ts` se cambia un piano), modifiche al sito in `CHANGELOG.md`, `npm run build` senza errori.
+Vedi [AGENTS.md](AGENTS.md): novità del prodotto in `changelog.json`, funzioni nuove o cambiate nelle pagine `prodotto/*` (e `piani.ts` se cambia un piano), modifiche al sito in `CHANGELOG.md`, `npm run build` senza errori.
