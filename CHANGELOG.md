@@ -5,6 +5,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 ## 2026-12-24
 
 - **Demo temporanee**: pagina `/demo` (modulo, informativa e consenso facoltativo al ricontatto) e server delle demo in `php/demo/`: `demo123456.gesthallsuite.it` pronta in pochi secondi, bloccata dopo 60 minuti e cancellata con tutti i dati. I pulsanti del sito portano ancora ai contatti finché `DEMO_ONLINE` in `src/data/piani.ts` è `false`. Aggiornate privacy e pagine interne.
+- Telefono: nuova barra in basso (Menu con la foto, Quadra, azione principale sopra la barra) in home e guida; tutte le schermate del telefono rifatte, `m-menu` al posto di `m-azioni`.
 - Changelog: voce 4.35.1 (la cassaforte non va più sotto zero). Guida: cosa succede se la cassaforte del bar non basta.
 - Changelog: voce 4.35.0 (Cassa, Turni e Dashboard più semplici). Guida: Entrate e Uscite dietro la freccia nella cassa, «Mostra altri riquadri» nella dashboard. Schermate di dashboard, cassa, turni e tasto Azioni rifatte (computer e telefono).
 - Changelog: voci 4.34.0 (Quadra saluta e reagisce) e 4.33.0 (Quadra, l'assistente della sala). Home, confronto dei piani e guida: Quadra risponde anche sui numeri della sala, con la schermata della chat; dashboard chiara e scura rifatte con il nuovo volto.
