@@ -18,3 +18,10 @@
   RedirectMatch 301 ^/funzionalita/white-label/?$ /rivenditori/
   RedirectMatch 301 ^/funzionalita/sicurezza-aggiornamenti/?$ /sicurezza/
 </IfModule>
+
+# Pagine sempre aggiornate: la cache di SiteGround teneva online la versione di prima dopo una pubblicazione
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|json)$">
+    Header set Cache-Control "private, no-cache"
+  </FilesMatch>
+</IfModule>

@@ -98,7 +98,7 @@ export const confronto: Gruppo[] = [
     { voce: 'Web Radio e SONOS', v: [false, false, true, true] },
   ]},
   { titolo: 'Sistema', righe: [
-    { voce: 'Quadra, l\'assistente che spiega come si usa la suite', v: [true, true, true, true] },
+    { voce: 'Quadra, l\'assistente: numeri della sala e aiuto sull\'app', v: [true, true, true, true] },
     { voce: 'App installabile su telefono, anche offline', v: [true, true, true, true] },
     { voce: 'Backup settimanale e aggiornamenti con un clic', v: [true, true, true, true] },
     { voce: 'Spazio per documenti, foto e allegati (sul nostro hosting)', v: ['2 GB', '5 GB', '10 GB', '10 GB per sala'] },

@@ -4,6 +4,8 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-24
 
+- Changelog: voci 4.34.0 (Quadra saluta e reagisce) e 4.33.0 (Quadra, l'assistente della sala). Home, confronto dei piani e guida: Quadra risponde anche sui numeri della sala, con la schermata della chat.
+- Corretto: dopo una pubblicazione alcune pagine restavano quelle di prima per la cache del server; ora le pagine non vengono più tenute in cache (`public/.htaccess`).
 - Sito allineato alla suite 4.32: home, pagine del prodotto, sicurezza, inclusi e confronto dei piani riscritti con le funzioni attuali (chiusure guidate, cassaforte, versamenti confermati, email, mappa, menu online con QR, ricette, report semplificati, pannello laterale, tasto delle azioni sul telefono). Prezzi invariati.
 - Aspetto: la grafica della suite anche sul sito (pulsanti e menu a pillola, riquadri senza bordi, icone tonde), chiaro e scuro.
 - Schermate dal computer rifatte con la 4.32 e nuove: chiusure, versamenti, email, mappa, menu e ricette del bar, pannello laterale, tema scuro. Quelle del telefono hanno la nuova testata dell'app; in home anche il tasto delle azioni.

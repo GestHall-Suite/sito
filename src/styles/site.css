@@ -294,6 +294,4 @@ a.card:hover { box-shadow: var(--sh-2) }
 }
 .ilink { color: var(--accent-ink); font-weight: 700; text-decoration: underline; text-underline-offset: 3px }
 
-.fig-widget { margin: 0 auto; max-width: 320px; }
 .stage-c { padding: 40px; display: grid; place-items: center }
-.fig-widget img { display: block; width: 100%; height: auto; border-radius: var(--r-l); box-shadow: var(--sh-3); }
