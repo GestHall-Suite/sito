@@ -5,7 +5,7 @@ import Phone from '../components/Phone.astro';
 import Cta from '../components/Cta.astro';
 import PricingCards from '../components/PricingCards.astro';
 import { aree, ICONE } from '../data/aree';
-import { PROVA_GIORNI } from '../data/piani';
+import { PROVA_GIORNI, DEMO } from '../data/piani';
 ---
 <Layout>
 
@@ -18,7 +18,7 @@ import { PROVA_GIORNI } from '../data/piani';
       <h1>La cassa della sala, chiusa in pochi minuti. E i conti tornano.</h1>
       <p class="lead">GestHall Suite segue ogni turno: scassettamenti, ticket, bancomat e contanti. Dice subito se la cassa è in quadra, guida la chiusura della sera e ti dà i numeri veri della sala, anche dal telefono.</p>
       <div class="actions">
-        <a href="/contatti?motivo=demo" class="btn btn-primary btn-lg">Richiedi una demo</a>
+        <a href={DEMO.url} class="btn btn-primary btn-lg">{DEMO.testo}</a>
         <a href="/prodotto" class="btn btn-outline-light btn-lg">Guarda il prodotto</a>
       </div>
       <ul class="hero-trust">

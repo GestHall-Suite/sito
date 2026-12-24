@@ -248,7 +248,7 @@ p code, li code, td code, .step-desc code { overflow-wrap:anywhere }
 <div class="section" id="percorso">
   <div class="sec-h2"><span class="sec-num">01</span> Il percorso del cliente</div>
   <p class="sec-lead">Quattro fasi, ognuna con un posto preciso nei nostri strumenti. La licenza (hub) è l'unica cosa che decide cosa può fare l'app: qualunque metodo di pagamento scegliamo, alla fine si traduce in «aggiorno la scadenza nell'hub».</p>
-<pre><code>DEMO (demo.gesthallsuite.it)            nessun contratto, dati di esempio, 14 giorni
+<pre><code>DEMO (gesthallsuite.it/demo)            nessun contratto, dati di esempio, 60 minuti
   │  «mi piace, provo con la mia sala»
   ▼
 PROVA (hub: «Prova 14 giorni»)          installazione vera, dati veri, gratis, nessun pagamento
@@ -261,7 +261,7 @@ SCADUTO   prova: subito sola lettura · abbonamento: 15 giorni di tolleranza, po
           i dati non si cancellano mai da soli: si esportano, poi disdetta</code></pre>
   <div class="tbl-wrap"><table>
     <tr><th>Fase</th><th>Dove si gestisce</th><th>Cosa vede il cliente</th></tr>
-    <tr><td>Demo</td><td>Server demo (<code>tools/demo/cli.php</code>)</td><td>Banner «Demo con dati di esempio, disponibile fino al …» con «Attiva la tua sala»</td></tr>
+    <tr><td>Demo</td><td>Hub → Demo</td><td>Banner «Demo con dati di esempio: alle … si cancella da sola» con «Attiva la tua sala»</td></tr>
     <tr><td>Prova</td><td>Hub → Nuova installazione (casella «Prova 14 giorni») o scheda installazione</td><td>Banner «Prova gratuita: termina tra N giorni» per il responsabile</td></tr>
     <tr><td>Abbonamento</td><td>Hub → scheda installazione → piano, scadenza</td><td>Niente, fino a 15 giorni dalla scadenza (promemoria)</td></tr>
     <tr><td>Scaduto</td><td>Hub: nuova scadenza per riattivare</td><td>Sola lettura, banner fisso; consultazione ed export restano</td></tr>
@@ -271,28 +271,17 @@ SCADUTO   prova: subito sola lettura · abbonamento: 15 giorni di tolleranza, po
 <!-- 2. DEMO -->
 <div class="section" id="demo">
   <div class="sec-h2"><span class="sec-num">02</span> Demo online</div>
-  <p class="sec-lead">Una sala finta ma realistica, creata in 2 secondi, su <code>&lt;codice&gt;.demo.gesthallsuite.it</code>. Serve a far vedere il prodotto prima di parlarne; non è la prova.</p>
+  <p class="sec-lead">Una sala finta ma realistica, creata in pochi secondi dalla pagina <a href="/demo">/demo</a> del sito su <code>demo123456.gesthallsuite.it</code>. Serve a far vedere il prodotto prima di parlarne; non è la prova.</p>
   <div class="sec-h3">Come è fatta</div>
   <ul class="plain">
-    <li>Piccola VPS dedicata (2 vCPU, 4 GB, 5-8 €/mese), separata da hosting dei clienti, hub e sito.</li>
-    <li>Ogni demo ha un database con un utente MySQL proprio e una cartella che condivide i file del «modello» (pochi KB). 120 giorni di cassa, turni, bar, clienti, chat; tre accessi: <code>titolare</code>, <code>operatore</code>, <code>contabile</code>, con una password generata.</li>
-    <li>Dura 14 giorni, poi un cron la cancella. Massimo 40 demo attive, 3 al giorno per indirizzo IP.</li>
-    <li>Nella demo email e comandi di sistema sono disattivati e gli aggiornamenti dell'app sono bloccati.</li>
+    <li>Sta sullo stesso spazio SiteGround del sito: un sottodominio jolly, una cartella per demo che condivide i file dell'ultimo rilascio e un database preso da un gruppo creato una volta. Quanti sono i database, tante sono le demo contemporanee.</li>
+    <li>120 giorni di cassa, turni, bar, clienti, chat; tre accessi: <code>titolare</code>, <code>operatore</code>, <code>contabile</code>, con una password generata e mandata per email.</li>
+    <li>Dopo 60 minuti si blocca. Se la pagina è ancora aperta si cancella subito, altrimenti alla demo successiva o al passaggio del cron, ogni 30 minuti (il minimo di SiteGround). Massimo 3 al giorno per indirizzo IP e per email.</li>
+    <li>Nella demo email, posta, notifiche push e aggiornamenti dell'app sono spenti.</li>
   </ul>
-  <div class="sec-h3">Mettere online il server (una volta)</div>
-  <div class="steps">
-    <div class="step"><div class="step-num">1</div><div class="step-content"><div class="step-title">DNS</div><div class="step-desc">Record A per <code>demo.gesthallsuite.it</code> e <code>*.demo.gesthallsuite.it</code> verso l'IP della VPS.</div></div></div>
-    <div class="step"><div class="step-num">2</div><div class="step-content"><div class="step-title">Installazione</div><div class="step-desc">Sulla VPS (Ubuntu 24.04, come root): <code>bash installa-server.sh &lt;indirizzo del repository&gt;</code>. Installa nginx, PHP, MariaDB, il cron di pulizia; stampa la password MySQL.</div></div></div>
-    <div class="step"><div class="step-num">3</div><div class="step-content"><div class="step-title">Configurazione</div><div class="step-desc"><code>tools/demo/config.php</code> (da <code>config.esempio.php</code>): password MySQL, <code>segreto</code> casuale, mittente email con dominio autorizzato.</div></div></div>
-    <div class="step"><div class="step-num">4</div><div class="step-content"><div class="step-title">Certificato jolly</div><div class="step-desc">certbot con verifica DNS (con Cloudflare il rinnovo è automatico). Passi esatti in <code>tools/demo/README.md</code>.</div></div></div>
-    <div class="step"><div class="step-num">5</div><div class="step-content"><div class="step-title">Modello e prova</div><div class="step-desc"><code>php cli.php aggiorna-modello</code>, poi aprire <code>https://demo.gesthallsuite.it</code> e creare una demo. Sul sito, impostare l'indirizzo «Prova subito».</div></div></div>
-  </div>
-  <div class="sec-h3">Uso quotidiano</div>
-<pre><code>php cli.php crea "Sala Rossi" cliente@esempio.it 1   # demo preparata per un appuntamento
-php cli.php elenca                                  # chi ha una demo e quando scade
-php cli.php proroga &lt;codice&gt; 7                      # più tempo a chi sta valutando
-php cli.php aggiorna-modello                        # dopo ogni rilascio della suite</code></pre>
-  <div class="callout info"><span class="callout-ico">📇</span><p><code>elenca</code> è anche la lista dei contatti caldi: chi ha creato una demo lasciando l'email va richiamato entro 2-3 giorni. I dati del modulo (nome sala, città, email, IP) si cancellano con la demo; l'informativa del sito lo dice.</p></div>
+  <div class="sec-h3">Metterla online (una volta)</div>
+  <p>I passaggi sono in <code>php/demo/README.md</code> del repository del sito; Hub → Demo → «Controlla» dice cosa manca.</p>
+  <div class="callout info"><span class="callout-ico">📇</span><p>Hub → <strong>Demo</strong>: demo attive, contatti da richiamare (solo chi ha dato il consenso) con note ed esito. I contatti restano 24 mesi con il consenso, 30 giorni senza.</p></div>
 </div>
 
 <!-- 3. PROVA -->
@@ -414,7 +403,7 @@ php cli.php aggiorna-modello                        # dopo ogni rilascio della s
     <tr><td>La sala (il cliente)</td><td><strong>Titolare</strong> dei dati di operatori e clienti</td><td>Informa operatori e clienti, decide cosa inserire e per quanto tenerlo</td></tr>
     <tr><td>GestHall</td><td><strong>Responsabile</strong> (art. 28) quando ospita l'app o vi accede per assistenza (accesso ghost dall'hub)</td><td>DPA firmato, istruzioni del titolare, riservatezza, sicurezza, avviso in caso di violazione, cancellazione a fine contratto, registro dei trattamenti come responsabile (art. 30.2)</td></tr>
     <tr><td>GestHall</td><td><strong>Titolare</strong> dei dati commerciali: contatti, clienti, fatture, licenze nell'hub, richieste demo</td><td>Informativa del sito (<a href="/privacy">/privacy</a>), registro dei trattamenti come titolare</td></tr>
-    <tr><td>Hosting, email, DNS, server demo</td><td><strong>Sub-responsabili</strong></td><td>Elenco nel DPA (es. SiteGround per hosting e posta, provider della VPS demo, Cloudflare se usato per il DNS); GitHub non riceve dati delle sale</td></tr>
+    <tr><td>Hosting, email, DNS, server demo</td><td><strong>Sub-responsabili</strong></td><td>Elenco nel DPA (es. SiteGround per hosting e posta, Cloudflare se usato per il DNS); GitHub non riceve dati delle sale</td></tr>
   </table></div>
   <div class="sec-h3">Il DPA deve contenere</div>
   <ul class="plain">
@@ -449,7 +438,8 @@ php cli.php aggiorna-modello                        # dopo ogni rilascio della s
     <tr><td>Notifiche lette, avvisi inviati</td><td>180 giorni</td><td>Pulizia automatica giornaliera</td></tr>
     <tr><td>Backup del database</td><td>Gli ultimi N (predefinito 8)</td><td>Impostazioni → Sistema → Backup</td></tr>
     <tr><td>Cassa, turni, buste paga, clienti</td><td>Decide la sala (obblighi fiscali e di lavoro)</td><td>Nessuna cancellazione automatica</td></tr>
-    <tr><td>Demo</td><td>14 giorni (più eventuali proroghe)</td><td>Cron del server demo: database, file e riga del registro</td></tr>
+    <tr><td>Demo</td><td>60 minuti</td><td>Da sola: database, file e sessioni</td></tr>
+    <tr><td>Contatti delle demo</td><td>24 mesi con il consenso al ricontatto, altrimenti 30 giorni</td><td>Hub → Demo, automatica</td></tr>
     <tr><td>Contatti dal sito</td><td>24 mesi dall'ultimo contatto</td><td>Casella email: pulizia manuale una volta l'anno</td></tr>
     <tr><td>Contratti e fatture</td><td>10 anni</td><td>Archivio PDF + conservazione sostitutiva delle fatture elettroniche</td></tr>
   </table></div>
@@ -481,7 +471,7 @@ php cli.php aggiorna-modello                        # dopo ogni rilascio della s
     <tr><td>Contratto rivenditore</td><td>Avvocato</td><td><span class="badge todo">da fare</span></td></tr>
     <tr><td>Metodo di pagamento e strumento di fatturazione</td><td>Noi + commercialista</td><td><span class="badge todo">da decidere</span></td></tr>
     <tr><td>Integrazione pagamenti nell'hub</td><td>Sviluppo</td><td><span class="badge todo">dopo la scelta</span></td></tr>
-    <tr><td>Server demo online + «Prova subito» sul sito</td><td>Noi</td><td><span class="badge wip">pronto da installare</span></td></tr>
+    <tr><td>Demo online («Prova la demo» sul sito)</td><td>Noi</td><td><span class="badge wip">da configurare su SiteGround</span></td></tr>
     <tr><td>Informativa del sito aggiornata per la demo</td><td>—</td><td><span class="badge done">fatto</span></td></tr>
     <tr><td>Prova 14 giorni, promemoria, sola lettura</td><td>—</td><td><span class="badge done">fatto</span></td></tr>
   </table></div>
@@ -491,12 +481,11 @@ php cli.php aggiorna-modello                        # dopo ogni rilascio della s
 <div class="section" id="calendario">
   <div class="sec-h2"><span class="sec-num">14</span> Routine</div>
 <pre><code>OGNI GIORNO      Hub → dashboard: prove in scadenza, licenze scadute, richieste piano
-                 demo create con email → richiamare entro 2-3 giorni
+                 Hub → Demo: contatti da richiamare entro 2-3 giorni
 OGNI SETTIMANA   incassi della settimana → fatture → nuove scadenze nell'hub
                  sale in tolleranza → sollecito
 OGNI MESE        sale in sola lettura da oltre 30 giorni → risoluzione scritta
-                 server demo: «elenca», spazio disco, aggiornamenti di sistema
-A OGNI RILASCIO  server demo: aggiorna-modello (vedi Aggiornamenti e backup)
+                 Hub → Demo → Controlla
 OGNI ANNO        rilettura di Termini, DPA e informative; pulizia contatti oltre 24 mesi;
                  verifica sub-responsabili; prova di ripristino di un backup</code></pre>
 </div>

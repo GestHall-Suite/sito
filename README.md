@@ -57,6 +57,7 @@ php/interno/                 Area riservata, caricata a parte in /interno/ (NON 
 ├── config.esempio.php       Da copiare in config.php sul server (hash della password, segreto TOTP)
 ├── .htaccess                Nega l'accesso diretto a pagine/, dati/, config.php e ai file .html
 └── pagine/                  indice, stato, docs (tecnica), manutenzione, vendita, business-plan
+php/demo/                    Demo temporanee demo123456.gesthallsuite.it, pubblicate in /demo-server/ (istruzioni nel suo README)
 ```
 
 ## Area riservata (`/interno/`)

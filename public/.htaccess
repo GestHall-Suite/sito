@@ -1,3 +1,14 @@
+# Demo temporanee: demo123456.gesthallsuite.it → la sua cartella (php/demo, pubblicata in /demo-server/)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^demo(\d{6})\.gesthallsuite\.it$ [NC]
+  RewriteCond %{DOCUMENT_ROOT}/demo-server/istanze/%1/$1 -d
+  RewriteRule ^(?!demo-server/)(.*[^/])$ /$1/ [R=302,L]
+  RewriteCond %{REQUEST_URI} !^/demo-server/
+  RewriteCond %{HTTP_HOST} ^demo(\d{6})\.gesthallsuite\.it$ [NC]
+  RewriteRule ^(.*)$ /demo-server/istanze/%1/$1 [L]
+</IfModule>
+
 # Vecchi indirizzi «funzionalità» → nuove pagine prodotto (301 permanenti)
 <IfModule mod_alias.c>
   RedirectMatch 301 ^/funzionalita/?$ /prodotto/
