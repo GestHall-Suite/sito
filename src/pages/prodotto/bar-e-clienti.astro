@@ -4,23 +4,22 @@ import Shot from '../../components/Shot.astro';
 import Phone from '../../components/Phone.astro';
 import { ICONE } from '../../data/aree';
 ---
-<AreaLayout slug="bar-e-clienti" piano="Piano Pro e superiori" alt="Il banco del bar con prodotti, ordine, pagamento e documento" description="Bar della sala giochi: vendite al banco, magazzino con scorte, omaggi, menu stampabile, chiusura del registratore telematico e report. Anagrafica clienti con prestiti e rientri.">
+<AreaLayout slug="bar-e-clienti" piano="Piano Pro e superiori" alt="Il banco del bar: prodotti a riquadri a sinistra, conto con documento, Contanti e POS a destra" description="Bar della sala giochi: banco come un registratore di cassa, ricette e magazzino, spese e ordini ai fornitori, menu da stampare e online con QR, report. Anagrafica clienti con prestiti.">
 
 <section class="section">
   <div class="container">
     <div class="split reveal">
       <div>
         <span class="eyebrow">Banco</span>
-        <h2>Una vendita in due tocchi, anche nell'ora di punta.</h2>
-        <p class="lead">Pensato per il tablet al banco: tocchi i prodotti o scrivi un importo, il conto si compone a destra e un tocco su Contanti o POS registra la vendita. Le offerte ai clienti hanno il loro pulsante e il loro conteggio, separato dal venduto.</p>
+        <h2>Funziona come una cassa. Perché lo è.</h2>
+        <p class="lead">Pensato per il tablet al banco: tocchi i prodotti o scrivi un importo sul tastierino, il conto resta fermo a destra e un tocco su Contanti o POS registra la vendita.</p>
         <ul class="checks">
-          <li><strong>Magazzino da Excel</strong>: scarichi il modello, lo compili e lo ricarichi con anteprima e backup prima di salvare.</li>
-          <li><strong>Prodotti per sezione</strong> del menu, con i più usati in cima e la ricerca per nome.</li>
-          <li><strong>A chi</strong>: il cliente servito o offerto, scelto tra gli abituali o scritto a mano, con una nota.</li>
+          <li><strong>Riquadri grandi</strong>: famiglia, tipo, prodotto. I più usati sono in cima e la ricerca trova anche per marca.</li>
+          <li><strong>Nomi semplici</strong>: al banco c'è «Birra», non dieci marche. Quale bottiglia scalare lo sa il magazzino.</li>
           <li><strong>Scontrino, senza scontrino o fattura</strong> sempre in vista, da scegliere con un tocco.</li>
-          <li><strong>Prezzo cambiato al banco</strong> solo per quella vendita, o salvato a listino dal responsabile.</li>
-          <li><strong>Chiusura RT</strong>: il totale del registratore confrontato con lo scontrinato.</li>
-          <li><strong>Uscita di cassa</strong>: il ghiaccio o il latte pagati con i contanti del bar, con la foto dello scontrino; escono da soli dai contanti da versare.</li>
+          <li><strong>Offerte ai clienti</strong>: un pulsante a parte, con il nome di chi le riceve e un conteggio separato dal venduto.</li>
+          <li><strong>Prezzo cambiato al volo</strong>, solo per quella vendita o salvato a listino dal responsabile.</li>
+          <li><strong>Uscita di cassa</strong>: il ghiaccio o il latte pagati con i contanti del bar, con la foto dello scontrino.</li>
         </ul>
       </div>
       <div class="center-phone"><Phone src="m-bar" alt="Il banco del bar su telefono" /></div>
@@ -30,37 +29,55 @@ import { ICONE } from '../../data/aree';
 
 <section class="section section-alt">
   <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Magazzino e report</span>
-      <h2>Sai cosa hai, cosa manca e quanto ci guadagni.</h2>
-      <p>La giacenza si calcola dai movimenti: carichi, vendite, omaggi, scarti e rettifiche. Nessun numero da aggiornare a mano. Ciò che compri resta separato da ciò che vendi: ogni drink ha la sua ricetta.</p>
+    <div class="split rev reveal">
+      <div>
+        <span class="eyebrow">Menu</span>
+        <h2>Il menu si scrive da solo, su carta e sul telefono.</h2>
+        <p class="lead">Prodotti e prezzi arrivano dal listino. Scegli impaginazione, stile e colore, e hai un foglio A4 con il tuo logo da stampare o scaricare in PDF.</p>
+        <ul class="checks">
+          <li><strong>Sei impaginazioni</strong>: elenco, elenco con varianti, fasce di prezzo, listino, riquadri, centrato. Su una pagina o fronte e retro.</li>
+          <li><strong>Sette stili</strong>: classico, moderno, scuro, bistrot, lavagna, kraft e minimal.</li>
+          <li><strong>Menu online con QR</strong>: i clienti lo aprono dal telefono, nello stesso stile, e cambia da solo quando cambi un prezzo.</li>
+        </ul>
+      </div>
+      <Shot src="bar-menu" alt="La pagina del menu del bar con le impaginazioni a sinistra e il foglio A4 a destra" />
     </div>
-    <div class="grid g3">
-      <div class="card reveal"><div class="icon" set:html={ICONE.bar}></div><h3>Ricette e scorte</h3><p>Lo Spritz scala 6 cl di Aperol e 9 cl di Prosecco, il Gin Tonic 4 cl di gin e una tonica: dosi in ml, cl, oz, g o pezzi. Fornitore e marca restano sul carico, l'articolo non cambia; nelle ricette si può scrivere il tipo («Vodka») e si consuma la bottiglia che hai. Scorta minima e avviso automatico.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.report}></div><h3>Margine reale</h3><p>Costo di ogni porzione dagli ingredienti, quindi venduto, costo del venduto e margine veri; omaggi e scarti valorizzati al costo, contanti e POS. Per giorno e per prodotto.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.doc}></div><h3>Menu stampabile e online</h3><p>Un menu A4 leggibile con il tuo logo in tre stili, generato dal listino e scaricabile in PDF. Un QR porta i clienti al menu online, che si aggiorna da solo con prezzi e prodotti. Le ricette del bar, con ingredienti e procedimento in breve, si stampano su A4: tutte, per sezione del menu o solo quelle che scegli.</p></div>
+    <div class="split reveal">
+      <div>
+        <span class="eyebrow">Ricette</span>
+        <h2>Lo stesso Negroni, chiunque sia al banco.</h2>
+        <p class="lead">Ogni drink ha dosi e procedimento in breve; per i più comuni il testo è già scritto. Stampi tutte le ricette, una sezione o solo quelle che spunti.</p>
+        <ul class="checks">
+          <li><strong>Le dosi scalano il magazzino</strong>: lo Spritz consuma l'Aperol e il Prosecco che servono, in ml, cl, oz, g o pezzi.</li>
+          <li><strong>Ingredienti per tipo</strong>: scrivi «Vodka» e si consuma la bottiglia che hai in magazzino, di qualunque marca.</li>
+        </ul>
+      </div>
+      <Shot src="bar-ricette" alt="Le ricette del bar con ingredienti, procedimento e pulsanti per stamparle" />
     </div>
-    <div class="reveal" style="margin-top:40px"><Shot src="bar-report" alt="Report del bar del mese con venduto, scontrinato, margine e dettaglio per prodotto" /></div>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Spese, fornitori e ordini</span>
-      <h2>Quello che entra e quello che esce, nello stesso posto.</h2>
-      <p>Al banco, dal tablet, si segnano vendite e uscite di cassa; dal computer si tengono fatture, fornitori e ordini. Il conto del periodo dice quanto resta davvero.</p>
+      <span class="eyebrow">Magazzino, spese e ordini</span>
+      <h2>Sai cosa hai, cosa manca e quanto ci guadagni.</h2>
+      <p>La giacenza si calcola da carichi, vendite, offerte, scarti e inventario. Se contare le quantità non ti serve, si spegne e restano vendite e prezzi.</p>
     </div>
     <div class="grid g3">
-      <div class="card reveal"><div class="icon" set:html={ICONE.doc}></div><h3>Spese e fatture</h3><p>Ogni spesa con categoria, fornitore, numero e foto o PDF del documento. Pagata in contanti, con carta, con bonifico o da pagare entro una scadenza: le fatture aperte restano in evidenza finché non le segni pagate.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.bar}></div><h3>Ordini ai fornitori</h3><p>L'ordine parte dagli articoli scesi sotto la scorta minima, e chi lavora al banco può scriverne uno anche per ciò che non è in magazzino. Il gestore del bar, il responsabile o un operatore a cui lo affidi, lo manda per email o WhatsApp e, quando arriva la merce, controlla le quantità: entrano in magazzino e la fattura finisce tra le spese.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.report}></div><h3>Conto del periodo</h3><p>Venduto, costo del venduto, omaggi e scarti, spese per categoria: il risultato del bar mese per mese. La merce pesa quando si vende, non quando si paga la fattura.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.bar}></div><h3>Magazzino</h3><p>Scorta minima con avviso automatico, carichi con fornitore e marca. Si parte da un modello Excel, con anteprima e backup prima di salvare.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.ticket}></div><h3>Ordini ai fornitori</h3><p>L'ordine parte dagli articoli sotto scorta e si manda per email o WhatsApp. Quando arriva la merce controlli le quantità: entrano in magazzino e la fattura finisce tra le spese.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.doc}></div><h3>Spese e fatture</h3><p>Categoria, fornitore, scadenza e foto o PDF del documento. Pagate in contanti, con carta, con bonifico o con la carta personale da rimborsare: quelle aperte restano in evidenza.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.cassa}></div><h3>Cassa del bar</h3><p>Il cassetto si conta dal banco e la chiusura lo riporta. Il totale del registratore si calcola dallo scontrinato: scrivi solo la differenza, se c'è.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.report}></div><h3>Guadagno vero</h3><p>Venduto, costo di ogni porzione, offerte, scarti e spese: il risultato del periodo, con venduto e offerto per ogni famiglia di prodotti.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.utenti}></div><h3>Un gestore per il bar</h3><p>Affidi il bar a un operatore: gestisce ordini, spese, magazzino e menu senza diventare responsabile della sala.</p></div>
     </div>
+    <div class="reveal" style="margin-top:40px"><Shot src="bar-report" alt="Report del bar del mese con entrate, uscite, incassato e contanti nel cassetto" /></div>
     <p class="reveal" style="margin-top:24px">Gestisci solo un bar? Con l'opzione <strong>Solo bar</strong> spariscono macchine e cassa della sala e all'accesso si apre il banco.</p>
   </div>
 </section>
 
-<section class="section">
+<section class="section section-alt">
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Clienti</span>
@@ -69,7 +86,7 @@ import { ICONE } from '../../data/aree';
     </div>
     <div class="grid g2">
       <div class="card reveal"><div class="icon" set:html={ICONE.utenti}></div><h3>Anagrafica</h3><p>Nome, contatti, data di nascita e note, ricerca rapida. Con la pistola leggi il codice fiscale dalla tessera sanitaria e la scheda si compila da sola. Il cliente creato in anagrafica è subito disponibile per prestiti e bar.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.euro}></div><h3>Prestiti</h3><p>Ogni prestito e ogni restituzione con data, quantità e operatore, tra le uscite e le entrate del giornaliero. Il saldo «dare» di ciascun cliente è sempre aggiornato.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.euro}></div><h3>Prestiti</h3><p>Ogni prestito e ogni restituzione con data, importo e operatore, tra le uscite e le entrate della cassa. Il saldo «dare» di ciascun cliente è sempre aggiornato.</p></div>
     </div>
   </div>
 </section>

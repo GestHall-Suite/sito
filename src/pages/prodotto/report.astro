@@ -4,7 +4,7 @@ import Shot from '../../components/Shot.astro';
 import Phone from '../../components/Phone.astro';
 import { ICONE } from '../../data/aree';
 ---
-<AreaLayout slug="report" alt="Riepilogo mensile: cassa per giorno, incasso per piattaforma e sintesi della cassa" description="Report per sale giochi: dashboard in tempo reale, settimanale, mensile, annuale, confronto tra periodi, storico per macchina, Bet/Win, borderò ed export Excel per il commercialista.">
+<AreaLayout slug="report" alt="Riepilogo mensile: cassa per giorno, incasso per piattaforma e sintesi della cassa" description="Report per sale giochi: dashboard che si aggiorna da sola, settimanale, mensile, annuale, confronto tra periodi, storico per macchina, Bet/Win, borderò ed export Excel per il commercialista.">
 
 <section class="section">
   <div class="container">
@@ -12,17 +12,16 @@ import { ICONE } from '../../data/aree';
       <div>
         <span class="eyebrow">Dashboard</span>
         <h2>Come sta andando oggi, senza telefonare in sala.</h2>
-        <p class="lead">Incasso VLT e versamento del giorno, totale del mese, confronto con ieri e con il mese precedente, ultime giornate. I dati si aggiornano da soli ogni 30 secondi.</p>
+        <p class="lead">Incasso VLT e versamento del giorno, totale del mese e andamento degli ultimi giorni, con il confronto sul periodo prima. I dati si aggiornano da soli.</p>
         <ul class="checks">
-          <li><strong>Personalizzabile</strong>: ognuno sceglie quali riquadri vedere, in che ordine e di che misura.</li>
+          <li><strong>Da guardare</strong>: giornate da chiudere, versamenti da confermare, assistenze ferme, turni scoperti, scorte del bar. Un tocco e sei al posto giusto.</li>
           <li><strong>Per ruolo</strong>: il revisore vede i versamenti da confermare, l'operatore i suoi turni.</li>
-          <li><strong>Riquadri a tema</strong>: quelli dello stesso argomento (turni, versamenti) stanno insieme e si sfogliano, o si separano con un tocco.</li>
-          <li><strong>Da guardare</strong>: giornate da chiudere, versamenti da confermare, assistenze ferme, turni scoperti.</li>
-          <li><strong>Quadra</strong>: l'assistente con le domande pensate per il tuo ruolo, direttamente nella dashboard.</li>
+          <li><strong>Su misura</strong>: ognuno sceglie quali riquadri vedere, in che ordine e di che misura.</li>
+          <li><strong>Attività recente e carico dei turni</strong>: chi ha fatto cosa e quante ore ha ciascuno nel mese.</li>
         </ul>
       </div>
       <div class="duo">
-        <Shot src="dashboard" alt="Dashboard con incasso del giorno, del mese e grafici" />
+        <Shot src="dashboard" alt="Dashboard con incasso del giorno, del mese, cose da guardare e attività recente" />
         <div class="duo-phone"><Phone src="m-dashboard" alt="Dashboard su telefono" /></div>
       </div>
     </div>
@@ -37,10 +36,10 @@ import { ICONE } from '../../data/aree';
       <p>L'incasso è quello degli scassettamenti effettivi del turno di chiusura: lo stesso numero nella dashboard, nel mensile, nell'export e nel confronto. Il dichiarato dei fornitori vive nella sua sezione.</p>
     </div>
     <div class="grid g3">
-      <div class="card reveal"><div class="icon" set:html={ICONE.report}></div><h3>Settimanale, mensile, annuale</h3><p>Cassa per giorno, incasso per piattaforma con quota e media giornaliera, ticket, bancomat e versamenti. Filtrabile per operatore.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.cassa}></div><h3>Storico per macchina</h3><p>Ogni VLT e AWP ha la sua scheda: incasso degli ultimi 12 mesi, media, refill e ticket di assistenza. Ci arrivi anche dal QR sulla macchina.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.report}></div><h3>Settimanale, mensile, annuale</h3><p>Si aprono semplici: incasso VLT, ticket pagati e differenza. La vista completa aggiunge pagamenti, versamenti e contanti, e spiega ogni colonna. Filtrabili per operatore.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.cassa}></div><h3>Storico per macchina</h3><p>Ogni VLT e AWP ha la sua scheda: incasso degli ultimi 12 mesi, media, refill e ticket di assistenza.</p></div>
       <div class="card reveal"><div class="icon" set:html={ICONE.aggiorna}></div><h3>Confronto tra periodi · Pro</h3><p>Due intervalli a scelta, cinque metriche a confronto con la variazione percentuale e il grafico sovrapposto.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.doc}></div><h3>Bet/Win dei fornitori</h3><p>Giocato e pagato dichiarati per settimana contabile, inseriti a mano o importati dal file Excel del concessionario.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.occhio}></div><h3>Bet/Win e verifica VLT</h3><p>Giocato e pagato dichiarati dai fornitori per settimana contabile, a mano o dal file Excel del concessionario, e il confronto con quanto si è versato.</p></div>
       <div class="card reveal"><div class="icon" set:html={ICONE.doc}></div><h3>Archivio borderò</h3><p>I PDF dei borderò per fornitore e periodo, con numero e importo, consultabili da responsabile e revisore.</p></div>
       <div class="card reveal"><div class="icon" set:html={ICONE.euro}></div><h3>Per il commercialista</h3><p>Un file Excel con riepilogo, incassi giorno per giorno, versamenti confermati e bar. Un mese o un intervallo fino a un anno.</p></div>
     </div>
@@ -53,10 +52,10 @@ import { ICONE } from '../../data/aree';
       <div>
         <span class="eyebrow">Export</span>
         <h2>Esci dal gestionale quando vuoi, con i tuoi dati.</h2>
-        <p class="lead">Ogni report si esporta in CSV o in Excel e si stampa in formato pulito. I dati sono tuoi: stanno nel database della tua sala e ne fai il backup quando vuoi.</p>
+        <p class="lead">I report si esportano in CSV e si stampano, completi o semplificati; il mese anche in Excel. I dati sono tuoi: stanno nel database della tua sala e ne fai il backup quando vuoi.</p>
         <p><a href="/sicurezza" class="link">Dove stanno i dati e come sono protetti <span aria-hidden="true">→</span></a></p>
       </div>
-      <Shot src="bar-report" alt="Report del bar con venduto, scontrinato, margine e dettaglio per giornata e prodotto" />
+      <Shot src="bar-report" alt="Report del bar del mese con entrate, uscite, incassato e contanti nel cassetto" />
     </div>
   </div>
 </section>

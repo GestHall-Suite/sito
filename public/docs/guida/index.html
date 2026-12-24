@@ -3,33 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GestHall Suite · Guida Utente</title>
-  <meta name="description" content="Guida utente completa di GestHall Suite: cassa giornaliera, turni, dashboard, report, chat, macchine e altro.">
+  <title>GestHall Suite · Guida all'uso</title>
+  <meta name="description" content="Guida utente di GestHall Suite: cassa, chiusure, versamenti, turni, email, bar, report e impostazioni.">
   <style>
 :root {
   --teal: #00c391;
-  --teal-dk: #008f6a;
-  --teal-dim: rgba(0,195,145,0.10);
+  --teal-dk: #00704f;
+  --teal-dim: rgba(0,195,145,0.12);
   --teal-dim2: rgba(0,195,145,0.18);
-  --bg: #f5f7f6;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface2: #f0f4f2;
-  --border: #dde8e3;
-  --text: #0c1c17;
-  --muted: #506b5f;
-  --faint: #8eaaa0;
-  --code-bg: #f0f4f2;
-  --code-text: #1a3d30;
+  --surface2: #f4f5f7;
+  --border: #e8eaee;
+  --text: #0f172a;
+  --muted: #55607a;
+  --faint: #6b7488;
+  --code-bg: #f4f5f7;
+  --code-text: #0f172a;
   --sidebar-w: 248px;
-  --r: 8px;
+  --r: 14px;
 }
-@media (prefers-color-scheme: dark) { :root {
-  --bg: #0b1410; --surface: #111a16; --surface2: #162119;
-  --border: #1e3028; --text: #ddf0e8; --muted: #6aaa8e;
-  --faint: #2f4d40; --code-bg: #0d1f18; --code-text: #7fd8b0;
-}}
-:root[data-theme="dark"]  { --bg:#0b1410;--surface:#111a16;--surface2:#162119;--border:#1e3028;--text:#ddf0e8;--muted:#6aaa8e;--faint:#2f4d40;--code-bg:#0d1f18;--code-text:#7fd8b0; }
-:root[data-theme="light"] { --bg:#f5f7f6;--surface:#ffffff;--surface2:#f0f4f2;--border:#dde8e3;--text:#0c1c17;--muted:#506b5f;--faint:#8eaaa0;--code-bg:#f0f4f2;--code-text:#1a3d30; }
+@media (prefers-color-scheme: dark) { :root { --teal-dk:#5fe0b9;--bg:#0b111d;--surface:#0b111d;--surface2:#161e2e;--border:#1f2939;--text:#e8edf5;--muted:#a3aec2;--faint:#8591a8;--code-bg:#161e2e;--code-text:#e8edf5; }}
+:root[data-theme="dark"]  { --teal-dk:#5fe0b9;--bg:#0b111d;--surface:#0b111d;--surface2:#161e2e;--border:#1f2939;--text:#e8edf5;--muted:#a3aec2;--faint:#8591a8;--code-bg:#161e2e;--code-text:#e8edf5; }
+:root[data-theme="light"] { --teal-dk:#00704f;--bg:#ffffff;--surface:#ffffff;--surface2:#f4f5f7;--border:#e8eaee;--text:#0f172a;--muted:#55607a;--faint:#6b7488;--code-bg:#f4f5f7;--code-text:#0f172a; }
 
 *,*::before,*::after { box-sizing:border-box;margin:0;padding:0 }
 html { scroll-behavior:smooth; scroll-padding-top:68px }
@@ -40,7 +36,7 @@ a:hover { text-decoration:underline }
 /* ── TOPBAR ── */
 .topbar {
   position:fixed;top:0;left:0;right:0;z-index:40;height:52px;
-  background:var(--surface);border-bottom:1px solid var(--border);
+  background:var(--surface);
   display:flex;align-items:center;gap:12px;padding:0 20px;
 }
 .tb-home { display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--text);font-weight:700;font-size:15px;letter-spacing:-.01em }
@@ -48,11 +44,12 @@ a:hover { text-decoration:underline }
 .tb-sep { color:var(--border);font-size:18px;font-weight:300 }
 .tb-title { font-size:14px;font-weight:500;color:var(--muted) }
 .tb-spacer { flex:1 }
-.tb-badge { font-size:11px;background:var(--teal-dim);color:var(--teal-dk);border:1px solid var(--teal-dim2);border-radius:20px;padding:2px 10px;font-weight:600 }
-.theme-btn { width:32px;height:32px;border-radius:6px;border:1px solid var(--border);background:var(--surface2);cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--muted);transition:background .15s }
+.tb-badge { font-size:11px;background:var(--teal-dim);color:var(--teal-dk);border-radius:20px;padding:4px 12px;font-weight:600 }
+.theme-btn { width:36px;height:36px;border-radius:50%;border:0;background:var(--surface2);cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--muted);transition:background .15s }
 .theme-btn:hover { background:var(--teal-dim) }
-.ham-btn { display:none;width:32px;height:32px;border-radius:6px;border:1px solid var(--border);background:var(--surface2);cursor:pointer;align-items:center;justify-content:center;color:var(--muted) }
-@media(max-width:800px) { .ham-btn { display:flex } }
+.ham-btn { display:none;width:36px;height:36px;border-radius:50%;border:0;background:var(--surface2);cursor:pointer;align-items:center;justify-content:center;color:var(--muted) }
+@media(max-width:800px) { .ham-btn { display:flex } .tb-badge { display:none } }
+.tb-home,.tb-title { white-space:nowrap }
 
 /* ── LAYOUT ── */
 .layout { display:flex;padding-top:52px;min-height:100vh }
@@ -61,21 +58,20 @@ a:hover { text-decoration:underline }
 .sidebar {
   width:var(--sidebar-w);flex-shrink:0;
   position:fixed;top:52px;bottom:0;overflow-y:auto;
-  background:var(--surface);border-right:1px solid var(--border);
+  background:var(--surface);
   padding:20px 0 40px;z-index:30;transition:transform .22s ease;
 }
 .sidebar::-webkit-scrollbar { width:4px }
 .sidebar::-webkit-scrollbar-thumb { background:var(--border);border-radius:4px }
 .sb-group { padding:0 12px;margin-bottom:6px }
-.sb-label { font-size:10.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);padding:10px 8px 4px;display:block }
+.sb-label { font-size:12px;font-weight:400;color:var(--faint);padding:10px 12px 4px;display:block }
 .sb-link {
-  display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:6px;
-  font-size:13px;text-decoration:none;color:var(--muted);
+  display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;
+  font-size:14px;text-decoration:none;color:var(--muted);
   transition:background .12s,color .12s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
 .sb-link:hover { background:var(--teal-dim);color:var(--text) }
-.sb-link.active { background:var(--teal-dim2);color:var(--teal-dk);font-weight:600 }
-.sb-num { font-size:11px;font-weight:700;opacity:.55;flex-shrink:0;width:18px }
+.sb-link.active { background:var(--teal-dim);color:var(--teal-dk);font-weight:600 }
 @media(max-width:800px) { .sidebar { transform:translateX(-100%) } .sidebar.open { transform:none } }
 
 /* ── OVERLAY ── */
@@ -88,62 +84,54 @@ a:hover { text-decoration:underline }
 
 /* ── HERO ── */
 .hero {
-  background:linear-gradient(135deg,var(--teal) 0%,var(--teal-dk) 100%);
+  background:#0b3b33;
   color:#fff;padding:clamp(40px,7vw,72px) clamp(20px,5vw,56px);
 }
-.hero-eye { font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.72;margin-bottom:10px }
 .hero-h1 { font-size:clamp(24px,4vw,38px);font-weight:800;letter-spacing:-.02em;margin-bottom:10px;text-wrap:balance }
 .hero-sub { font-size:clamp(14px,2vw,15px);opacity:.82;max-width:540px;line-height:1.7;margin-bottom:20px }
 .hero-chips { display:flex;gap:8px;flex-wrap:wrap }
-.hero-chip { background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:3px 11px;font-size:12px;font-weight:500 }
+.hero-chip { background:rgba(255,255,255,.14);border-radius:20px;padding:4px 12px;font-size:13px }
 
 /* ── SECTIONS ── */
-.section { max-width:800px;margin:0 auto;padding:48px clamp(16px,4vw,48px) 20px;border-bottom:1px solid var(--border) }
-.section:last-child { border-bottom:none }
+.section { max-width:800px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 24px }
 
-.sec-h2 { font-size:clamp(19px,2.8vw,24px);font-weight:800;letter-spacing:-.02em;margin-bottom:6px;display:flex;align-items:center;gap:10px }
-.sec-num { font-size:11px;font-weight:700;background:var(--teal-dim);color:var(--teal-dk);border-radius:5px;padding:2px 8px;letter-spacing:.02em;flex-shrink:0 }
-.sec-lead { font-size:15px;color:var(--muted);margin-bottom:24px;line-height:1.7 }
-.sec-h3 { font-size:15px;font-weight:700;margin:24px 0 8px;letter-spacing:-.01em }
+.sec-h2 { font-size:clamp(24px,3vw,30px);font-weight:700;letter-spacing:-.02em;margin-bottom:6px;display:flex;align-items:center;gap:10px }
+.sec-lead { font-size:17px;color:var(--muted);margin-bottom:24px;line-height:1.7 }
+.sec-h3 { font-size:17px;font-weight:700;margin:32px 0 8px;letter-spacing:-.01em }
 
-p { margin-bottom:12px;font-size:14.5px;line-height:1.7 }
+p, li { margin-bottom:12px;font-size:15px;line-height:1.7 }
+ul { margin:12px 0;padding-left:20px }
+li { margin-bottom:8px }
+li::marker { color:var(--teal) }
 p:last-child { margin-bottom:0 }
 
 /* ── ROLES TABLE ── */
-.tbl-wrap { overflow-x:auto;margin:12px 0;border-radius:var(--r);border:1px solid var(--border) }
-table { width:100%;border-collapse:collapse;font-size:13.5px }
-th { background:var(--surface2);font-weight:600;padding:9px 14px;text-align:left;color:var(--muted);font-size:11px;letter-spacing:.04em;text-transform:uppercase;border-bottom:1px solid var(--border) }
-td { padding:9px 14px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.55 }
+.tbl-wrap { overflow-x:auto;margin:12px 0;border-radius:var(--r);background:var(--surface2);padding:4px 8px }
+table { width:100%;border-collapse:collapse;font-size:14px }
+th { font-weight:400;padding:10px 12px;text-align:left;color:var(--faint);font-size:12px;border-bottom:1px solid var(--border) }
+td { padding:12px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.55 }
 tr:last-child td { border-bottom:none }
-tr:hover td { background:var(--teal-dim) }
 
 /* ── STEPS ── */
 .steps { display:flex;flex-direction:column;gap:0;margin:12px 0 }
 .step { display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--border) }
 .step:last-child { border-bottom:none }
-.step-n { width:26px;height:26px;border-radius:50%;background:var(--teal);color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px }
-.step-t { font-weight:700;font-size:13.5px;margin-bottom:3px }
-.step-d { font-size:13px;color:var(--muted);line-height:1.55 }
+.step-n { width:26px;height:26px;border-radius:50%;background:var(--teal-dim);color:var(--teal-dk);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px }
+.step-t { font-weight:700;font-size:15px;margin-bottom:3px }
+.step-d { font-size:15px;color:var(--muted);line-height:1.55 }
 
 /* ── CODE ── */
-code { font-family:"SF Mono","Fira Code",monospace;font-size:.84em;background:var(--code-bg);color:var(--code-text);padding:2px 6px;border-radius:4px;border:1px solid var(--border) }
-pre { background:var(--code-bg);border:1px solid var(--border);border-radius:var(--r);padding:14px 16px;overflow-x:auto;margin:12px 0 }
+code { font-family:"SF Mono","Fira Code",monospace;font-size:.84em;background:var(--code-bg);color:var(--code-text);padding:2px 6px;border-radius:6px }
+pre { background:var(--code-bg);border-radius:var(--r);padding:14px 16px;overflow-x:auto;margin:12px 0 }
 pre code { background:none;border:none;padding:0;font-size:13px;line-height:1.6 }
 
 /* ── CALLOUT ── */
 .callout { border-radius:var(--r);padding:12px 15px;margin:14px 0;font-size:13.5px;line-height:1.6;display:flex;gap:10px;align-items:flex-start }
-.callout.info  { background:var(--teal-dim);border:1px solid var(--teal-dim2) }
-.callout.warn  { background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.22) }
-.callout-ico { font-size:15px;flex-shrink:0;line-height:1.4 }
+.callout.info  { background:var(--teal-dim) }
 .callout p { margin:0 }
 
-/* ── TAGS ── */
-.tags { display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 }
-.tag { font-size:12px;font-weight:500;padding:3px 10px;border-radius:5px;background:var(--surface2);color:var(--muted);border:1px solid var(--border) }
-.tag.t { background:var(--teal-dim);color:var(--teal-dk);border-color:var(--teal-dim2) }
-
 /* ── FOOTER ── */
-.doc-footer { text-align:center;padding:40px 20px;color:var(--faint);font-size:12px;border-top:1px solid var(--border) }
+.doc-footer { text-align:center;padding:40px 20px;color:var(--faint);font-size:12px }
 .doc-footer a { color:var(--teal-dk) }
   </style>
   <script>
@@ -162,9 +150,9 @@ pre code { background:none;border:none;padding:0;font-size:13px;line-height:1.6 
     GestHall Suite
   </a>
   <span class="tb-sep">/</span>
-  <span class="tb-title">Guida Utente</span>
+  <span class="tb-title">Guida all'uso</span>
   <div class="tb-spacer"></div>
-  <span class="tb-badge">v3.8 · Ottobre 2026</span>
+  <span class="tb-badge">v4.32 · Dicembre 2026</span>
   <button class="theme-btn" onclick="toggleTheme()" aria-label="Cambia tema">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
   </button>
@@ -177,33 +165,50 @@ pre code { background:none;border:none;padding:0;font-size:13px;line-height:1.6 
 <!-- SIDEBAR -->
 <nav class="sidebar" id="sidebar">
   <div class="sb-group">
-    <span class="sb-label">Introduzione</span>
-    <a class="sb-link" href="#overview" onclick="closeMobile()"><span class="sb-num">·</span> Panoramica</a>
+    <span class="sb-label">Per cominciare</span>
+    <a class="sb-link" href="#overview" onclick="closeMobile()">Panoramica</a>
+    <a class="sb-link" href="#accesso" onclick="closeMobile()">Primo accesso</a>
+    <a class="sb-link" href="#swipe" onclick="closeMobile()">Uso da telefono</a>
   </div>
   <div class="sb-group">
-    <span class="sb-label">App</span>
-    <a class="sb-link" href="#accesso" onclick="closeMobile()"><span class="sb-num">1</span> Primo accesso</a>
-    <a class="sb-link" href="#cassa" onclick="closeMobile()"><span class="sb-num">2</span> Cassa giornaliera</a>
-    <a class="sb-link" href="#swipe" onclick="closeMobile()"><span class="sb-num">3</span> Uso da telefono</a>
-    <a class="sb-link" href="#dashboard" onclick="closeMobile()"><span class="sb-num">4</span> Dashboard</a>
-    <a class="sb-link" href="#report" onclick="closeMobile()"><span class="sb-num">5</span> Report</a>
-    <a class="sb-link" href="#turni" onclick="closeMobile()"><span class="sb-num">6</span> Turni</a>
-    <a class="sb-link" href="#macchine" onclick="closeMobile()"><span class="sb-num">7</span> Macchine</a>
-    <a class="sb-link" href="#ticket" onclick="closeMobile()"><span class="sb-num">8</span> Ticket assistenza</a>
-    <a class="sb-link" href="#push" onclick="closeMobile()"><span class="sb-num">9</span> Notifiche push</a>
-    <a class="sb-link" href="#chat" onclick="closeMobile()"><span class="sb-num">10</span> Chat interna</a>
-    <a class="sb-link" href="#documenti" onclick="closeMobile()"><span class="sb-num">11</span> Documenti</a>
-    <a class="sb-link" href="#anagrafica" onclick="closeMobile()"><span class="sb-num">12</span> Anagrafica</a>
-    <a class="sb-link" href="#prestiti" onclick="closeMobile()"><span class="sb-num">13</span> Prestiti</a>
+    <span class="sb-label">Cassa</span>
+    <a class="sb-link" href="#cassa" onclick="closeMobile()">Cassa giornaliera</a>
+    <a class="sb-link" href="#chiusure" onclick="closeMobile()">Chiusure</a>
+    <a class="sb-link" href="#versamenti" onclick="closeMobile()">Versamenti</a>
+  </div>
+  <div class="sb-group">
+    <span class="sb-label">Numeri</span>
+    <a class="sb-link" href="#dashboard" onclick="closeMobile()">Dashboard</a>
+    <a class="sb-link" href="#report" onclick="closeMobile()">Report</a>
+  </div>
+  <div class="sb-group">
+    <span class="sb-label">Sala</span>
+    <a class="sb-link" href="#turni" onclick="closeMobile()">Turni</a>
+    <a class="sb-link" href="#email" onclick="closeMobile()">Email della sala</a>
+    <a class="sb-link" href="#chat" onclick="closeMobile()">Chat</a>
+    <a class="sb-link" href="#documenti" onclick="closeMobile()">Documenti e contatti</a>
+  </div>
+  <div class="sb-group">
+    <span class="sb-label">Macchine</span>
+    <a class="sb-link" href="#macchine" onclick="closeMobile()">Macchine e mappa</a>
+    <a class="sb-link" href="#ticket" onclick="closeMobile()">Assistenze</a>
+  </div>
+  <div class="sb-group">
+    <span class="sb-label">Bar e clienti</span>
+    <a class="sb-link" href="#bar" onclick="closeMobile()">Bar</a>
+    <a class="sb-link" href="#anagrafica" onclick="closeMobile()">Clienti e prestiti</a>
+  </div>
+  <div class="sb-group">
+    <span class="sb-label">Personale</span>
+    <a class="sb-link" href="#preferenze" onclick="closeMobile()">Il mio spazio</a>
+    <a class="sb-link" href="#push" onclick="closeMobile()">Notifiche</a>
   </div>
   <div class="sb-group">
     <span class="sb-label">Gestione</span>
-    <a class="sb-link" href="#bar" onclick="closeMobile()"><span class="sb-num">14</span> Bar</a>
-    <a class="sb-link" href="#impostazioni" onclick="closeMobile()"><span class="sb-num">15</span> Impostazioni</a>
-    <a class="sb-link" href="#sonos" onclick="closeMobile()"><span class="sb-num">16</span> SONOS</a>
-    <a class="sb-link" href="#radio" onclick="closeMobile()"><span class="sb-num">17</span> Web Radio</a>
-    <a class="sb-link" href="#sicurezza" onclick="closeMobile()"><span class="sb-num">18</span> Sicurezza e aggiornamenti</a>
-    <a class="sb-link" href="#problemi" onclick="closeMobile()"><span class="sb-num">19</span> Problemi comuni</a>
+    <a class="sb-link" href="#impostazioni" onclick="closeMobile()">Impostazioni</a>
+    <a class="sb-link" href="#sonos" onclick="closeMobile()">Musica</a>
+    <a class="sb-link" href="#sicurezza" onclick="closeMobile()">Sicurezza, backup e aggiornamenti</a>
+    <a class="sb-link" href="#problemi" onclick="closeMobile()">Problemi comuni</a>
   </div>
 </nav>
 
@@ -212,472 +217,402 @@ pre code { background:none;border:none;padding:0;font-size:13px;line-height:1.6 
 
 <!-- HERO -->
 <div class="hero">
-  <div class="hero-eye">Guida Utente</div>
-  <h1 class="hero-h1">GestHall Suite</h1>
-  <p class="hero-sub">Tutto quello che ti serve per usare l'app ogni giorno: cassa, turni, report, chat, macchine e molto altro.</p>
+  <h1 class="hero-h1">Guida all'uso</h1>
+  <p class="hero-sub">Come si usa l'app ogni giorno, dalla cassa del turno alla chiusura della sera.</p>
   <div class="hero-chips">
     <span class="hero-chip">Operatore</span>
     <span class="hero-chip">Responsabile</span>
     <span class="hero-chip">Revisore</span>
-    <span class="hero-chip">Mobile + Desktop</span>
+    <span class="hero-chip">Telefono e computer</span>
   </div>
 </div>
 
-<!-- OVERVIEW -->
 <div class="section" id="overview">
-  <div class="sec-h2">Panoramica</div>
-  <p class="sec-lead">GestHall Suite è il gestionale per sale giochi VLT e AWP. Centralizza cassa, turni, scassettamenti, report e comunicazione in un'unica app web, installabile come PWA sul telefono.</p>
+  <h2 class="sec-h2">Panoramica</h2>
+  <p class="sec-lead">GestHall Suite è il gestionale per sale giochi con VLT e AWP e per il loro bar: cassa, chiusure, versamenti, turni, assistenze, report e comunicazione in una sola app, sul computer e sul telefono.</p>
 
   <div class="tbl-wrap"><table>
-    <tr><th>Ruolo</th><th>Cosa può fare</th></tr>
-    <tr><td><strong>Operatore</strong></td><td>Cassa giornaliera, turni, chat, segnalare guasti, profilo</td></tr>
-    <tr><td><strong>Responsabile</strong></td><td>Tutto dell'operatore + dashboard KPI, report, macchine, impostazioni, utenti</td></tr>
-    <tr><td><strong>Revisore</strong></td><td>Dashboard in sola lettura, conferma versamenti, storico</td></tr>
+    <tr><th>Ruolo</th><th>Cosa fa</th></tr>
+    <tr><td><strong>Operatore</strong></td><td>Compila la cassa del suo turno, refill e assistenze, vede e prende i turni, usa il banco del bar, la chat e Il mio spazio</td></tr>
+    <tr><td><strong>Gestore bar</strong></td><td>Un operatore o un responsabile a cui è affidato il bar: spese, ordini, fornitori, magazzino, menu e report del bar</td></tr>
+    <tr><td><strong>Responsabile</strong></td><td>Gestisce la sala: chiude e riapre le giornate, report, macchine, utenti, turni, impostazioni della sala</td></tr>
+    <tr><td><strong>Amministratore</strong></td><td>Come il responsabile, più la parte di sistema: aggiornamenti, backup, sicurezza, piano, moduli</td></tr>
+    <tr><td><strong>Revisore</strong></td><td>Consulta i report, conferma i versamenti, carica borderò e buste paga. Non modifica la cassa</td></tr>
   </table></div>
-
-  <div class="callout info">
-    <span class="callout-ico">💬</span>
-    <p>Per assistenza tecnica: <strong>info@gesthallsuite.it</strong>. Risposta entro 24–48 ore (Piano Suite: 8 ore lavorative).</p>
-  </div>
+  <div class="sec-h3">Il menu</div>
+  <div class="tbl-wrap"><table>
+    <tr><th>Gruppo</th><th>Pagine</th></tr>
+    <tr><td><strong>Sala</strong></td><td>Cassa, Chiusure, Versamenti, Email, Chat, Turni, Documenti, Contatti</td></tr>
+    <tr><td><strong>Macchine</strong></td><td>Elenco macchine, Refill AWP, Assistenze, Mappa</td></tr>
+    <tr><td><strong>Bar</strong></td><td>Banco, Spese, Ordini, Fornitori, Magazzino, Menu, Report</td></tr>
+    <tr><td><strong>Clienti</strong></td><td>Anagrafica, Prestiti</td></tr>
+    <tr><td><strong>Statistiche</strong></td><td>Settimanale, Mensile, Annuale, Confronto, Bet/Win, Borderò</td></tr>
+    <tr><td><strong>Admin</strong></td><td>Utenti, Macchine, Buste paga, Impostazioni, Backup, Aggiornamenti</td></tr>
+  </table></div>
+  <p>Vedi solo le voci del tuo ruolo, del piano della sala e dei moduli accesi.</p>
+  <div class="callout info"><p>Assistenza: <strong>info@gesthallsuite.it</strong>. Risposta entro 24–48 ore (piano Suite: 8 ore lavorative).</p></div>
 </div>
 
-<!-- 1. PRIMO ACCESSO -->
 <div class="section" id="accesso">
-  <div class="sec-h2"><span class="sec-num">1</span> Primo accesso</div>
-  <p class="sec-lead">Come accedere all'app e installarla come PWA sul tuo dispositivo.</p>
+  <h2 class="sec-h2">Primo accesso</h2>
+  <p class="sec-lead">Entrare nell'app e installarla sul telefono o sul computer.</p>
 
-  <div class="sec-h3">Accedere all'app</div>
   <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Apri il browser e vai all'URL</div><div class="step-d">L'URL ti viene fornito dal responsabile, es. <code>https://nomesala.sg-host.com/suite/</code></div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Inserisci username e password</div><div class="step-d">Usa le credenziali comunicate dal responsabile. Puoi spuntare "Resta connesso" per non dover fare login ogni volta (30 giorni).</div></div></div>
-    <div class="step"><div class="step-n">3</div><div><div class="step-t">Benvenuto e guida</div><div class="step-d">Al primo accesso un benvenuto propone il giro della pagina, «Chiedi a Quadra» o la personalizzazione dell'app. Più tardi il pulsante <b>«?»</b> di ogni pagina riapre il giro. Per sapere come si fa una cosa, apri <b>Cerca</b> nella barra laterale (Ctrl K), scrivi la domanda e scegli <b>«Chiedi a Quadra»</b>, o usa il riquadro Quadra della dashboard: l'assistente risponde da questa guida e dalle novità delle versioni. Non scrivere nomi, importi o altri dati della sala: all'assistente non arrivano.</div></div></div>
+    <div class="step"><div class="step-n">1</div><div><div class="step-t">Apri l'indirizzo della sala</div><div class="step-d">Te lo dà il responsabile. Se hai ricevuto l'email di benvenuto, il collegamento per scegliere la password vale 24 ore.</div></div></div>
+    <div class="step"><div class="step-n">2</div><div><div class="step-t">Scrivi username e password</div><div class="step-d">Con «Resta connesso» non te li chiede per 30 giorni su quel dispositivo.</div></div></div>
+    <div class="step"><div class="step-n">3</div><div><div class="step-t">Verifica in due passaggi</div><div class="step-d">Responsabili e amministratori collegano un'app di autenticazione (per esempio Google Authenticator) inquadrando il QR, e poi scrivono il codice a 6 cifre. Conserva i codici di riserva: servono se perdi il telefono.</div></div></div>
   </div>
-
-  <div class="sec-h3">Installare come app (PWA)</div>
-  <p><strong>iPhone/iPad:</strong> in Safari, tocca il pulsante Condividi → "Aggiungi alla schermata Home"<br>
-  <strong>Android:</strong> il browser mostra un banner "Aggiungi alla schermata Home" in automatico<br>
-  <strong>Desktop Chrome/Edge:</strong> icona di installazione ⊕ nella barra degli indirizzi</p>
-  <p>Una volta installata funziona come un'app nativa, con icona dedicata e schermo intero.</p>
-
-  <div class="sec-h3">Dark mode</div>
-  <p>Clicca l'icona luna/sole in basso nella barra laterale. La preferenza viene salvata automaticamente.</p>
+  <div class="sec-h3">Installare l'app</div>
+  <ul>
+    <li><strong>iPhone e iPad</strong>: in Safari, Condividi e poi «Aggiungi alla schermata Home».</li>
+    <li><strong>Android</strong>: accetta la proposta del browser o, dal suo menu, «Installa app».</li>
+    <li><strong>Computer</strong> con Chrome o Edge: icona di installazione nella barra degli indirizzi.</li>
+  </ul>
+  <div class="sec-h3">Chiedere aiuto dentro l'app</div>
+  <p>Il pulsante <strong>«?»</strong> spiega la pagina in cui sei e ne fa fare il giro; sul telefono è nel menu della tua foto. <strong>Cerca</strong> (Ctrl K, su Mac ⌘ K) trova pagine e azioni. Scrivi lì la domanda e scegli <strong>«Chiedi a Quadra»</strong>, o usa il riquadro Quadra della dashboard: l'assistente risponde da questa guida e dalle novità. Non scrivere nomi, importi o altri dati della sala.</p>
 </div>
 
-<!-- 2. CASSA GIORNALIERA -->
-<div class="section" id="cassa">
-  <div class="sec-h2"><span class="sec-num">2</span> Cassa giornaliera</div>
-  <p class="sec-lead">La pagina principale di lavoro. Accessibile da <strong>Cassa → Giornaliero</strong>.</p>
-
-  <div class="sec-h3">Workflow apertura turno (mattino)</div>
-  <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Apri Cassa → Giornaliero</div><div class="step-d">La giornata odierna si crea automaticamente e si apre sul primo turno (anche quando si cambia giorno); dopo un salvataggio resti sul turno su cui stavi lavorando. In alto c'è una scheda per ogni turno del giorno; con <strong>+</strong> si aggiunge un turno non previsto.</div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Controlla il cassetto di apertura</div><div class="step-d">I contanti con cui si apre il cassetto, proposti dal turno precedente. I conti partono dalla <strong>cassa precedente</strong>: i contanti in sala all'apertura, nel cassetto e in cassaforte.</div></div></div>
-    <div class="step"><div class="step-n">3</div><div><div class="step-t">Compila i contanti per taglio</div><div class="step-d">Banconote da 5€, 10€, 20€ ecc. Il totale si calcola automaticamente.</div></div></div>
-    <div class="step"><div class="step-n">4</div><div><div class="step-t">Salva turno</div><div class="step-d">Usa il bottone "Salva turno" in basso. Il form si salva anche automaticamente ogni 500 ms.</div></div></div>
-  </div>
-
-  <div class="sec-h3">Durante il turno</div>
-  <div class="tags">
-    <span class="tag t">Scassettamenti VLT per macchina</span>
-    <span class="tag t">Refill AWP con orario e importo</span>
-    <span class="tag t">Ticket vincita per fornitore</span>
-    <span class="tag t">Bancomat, uscite ed entrate del cassetto</span>
-    <span class="tag t">Numero di ticket convalidati per piattaforma</span>
-  </div>
-
-  <div class="sec-h3">Personalizza la cassa (Piano Suite)</div>
-  <p>Il giornaliero ha un solo layout. Dal pulsante <strong>Personalizza</strong> ognuno sceglie quali riquadri vedere nella testata (Cassa precedente, Atteso in sala, Contanti in sala, Cassetto di apertura, Entrate e uscite), l'ordine dei riquadri, la densità, le icone e, sul computer, il resoconto del turno a lato. Il responsabile può nascondere i campi che non usa (2ª cassa, numero ticket) in <strong>Impostazioni → Cassa giornaliera</strong>.</p>
-
-  <p>Ogni riquadro si apre e si chiude dal titolo; dentro gli scassettamenti si può chiudere anche ogni singolo fornitore, e il totale resta visibile.</p>
-
-  <div class="sec-h3">Telefono e computer insieme</div>
-  <p>Puoi tenere il giornaliero aperto sul computer e scassettare dal telefono, anche con lo stesso utente. Ogni turno è diviso in tre parti — <strong>cassa</strong> (fondo, monete, bancomat, contanti, note), <strong>scassettamenti</strong> e <strong>ticket</strong> — e ogni dispositivo salva solo la parte che ha modificato. Tornando al computer gli scassettamenti salvati dal telefono compaiono da soli (si illuminano per un attimo), mentre i contanti che stavi contando restano: salvi e i conti sono completi. L'avviso compare solo se la <strong>stessa parte</strong> è stata modificata in due posti: puoi tenere i tuoi valori («Sovrascrivi») o vedere quelli salvati («Ricarica»), senza toccare le altre parti.</p>
-
-  <div class="sec-h3">Chiusura turno (sera)</div>
-  <p>Controlla il <strong>banner scostamento</strong> in cima alla pagina:</p>
-  <div class="tbl-wrap"><table>
-    <tr><th>Colore</th><th>Scostamento</th><th>Azione</th></tr>
-    <tr><td style="color:#16a34a;font-weight:700">Verde</td><td>&lt; 4€</td><td>Tutto ok: salva il turno</td></tr>
-    <tr><td style="color:#ca8a04;font-weight:700">Giallo</td><td>4–5€</td><td>Ricontrolla i valori inseriti</td></tr>
-    <tr><td style="color:#dc2626;font-weight:700">Rosso</td><td>&gt; 5€</td><td>Verifica attentamente prima di salvare</td></tr>
-  </table></div>
-
-  <div class="sec-h3">Formule di riconciliazione</div>
-  <pre><code>Cassetto      = Contanti + Refill AWP + Uscite − II Cassa − Entrate
-Versamento    = Scassettamenti VLT − Bancomat − Ticket vincita
-Totale cassa  = Cassetto + Monete − Versamento
-Scostamento   = Totale cassa − Cassetto di apertura</code></pre>
-  <p>Nel riepilogo di chiusura lo stesso conto si legge sui contanti in sala: <strong>cassa precedente</strong> (cassetto + cassaforte all'apertura) + entrate − uscite = atteso, confrontato con i contanti in sala alla chiusura. Spostare contante tra cassetto e cassaforte non cambia il conto; i movimenti della cassaforte si vedono dal giornaliero con «Tutti i movimenti della cassaforte».</p>
-  <p>Lo scostamento ideale è 0€. Piccoli scostamenti (&lt;4€) sono normali.</p>
-
-  <div class="sec-h3">Salvataggio automatico</div>
-  <p>Il form salva in automatico ogni 500 ms nel browser. Se chiudi accidentalmente la pagina i dati vengono recuperati alla riapertura.</p>
-
-  <div class="sec-h3">Chiusura giornata (Responsabile)</div>
-  <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Verifica tutti i turni salvati</div><div class="step-d">Controlla che ogni turno abbia lo scostamento ok.</div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Clicca "Chiudi giornata"</div><div class="step-d">In fondo alla pagina. L'email di riepilogo viene inviata automaticamente ai revisori.</div></div></div>
-  </div>
-  <p>Con le <strong>chiusure a step</strong> (Impostazioni → Cassa giornaliera → Riepilogo di chiusura) la pagina Chiusure guida un passo alla volta: controllo del giornaliero, file di ogni piattaforma, bar con le fatture, ricevute SumUp se ci sono, anteprima del PDF e invio. Senza gli step le pagine del PDF si ordinano dal nome dei file: piattaforme (NOVO, INSP…), BAR, SUMUP, FATTURE.</p>
-
-  <div class="sec-h3">Passaggio consegne</div>
-  <p>Se il modulo è attivo (Piano Suite), in fondo a ogni turno puoi compilare una checklist operativa e un messaggio libero per il turno successivo.</p>
-</div>
-
-<!-- 3. SWIPE TURNI MOBILE -->
 <div class="section" id="swipe">
-  <div class="sec-h2"><span class="sec-num">3</span> Uso da telefono</div>
-  <p class="sec-lead">Installata sulla schermata Home, GestHall Suite si usa come un'app.</p>
-  <div class="tags">
-    <span class="tag t">Barra in basso: Home, Menu, Il mio spazio (la tua foto) e fino a 3 voci a scelta</span>
-    <span class="tag t">Menu con tutte le sezioni</span>
-    <span class="tag t">Finestre dal basso: si chiudono trascinandole giù</span>
-    <span class="tag t">Pulsante fluttuante per l'azione principale</span>
-    <span class="tag t">Tabelle come schede</span>
-  </div>
-  <p>Nella cassa giornaliera si passa da un turno all'altro anche con un gesto orizzontale:</p>
-  <p>Scorri da <strong>destra a sinistra</strong> → turno successivo<br>
-  Scorri da <strong>sinistra a destra</strong> → turno precedente<br>
-  I <strong>pallini</strong> in fondo indicano il turno attivo.</p>
+  <h2 class="sec-h2">Uso da telefono</h2>
+  <p class="sec-lead">Le sezioni stanno in basso, le azioni della pagina nel tasto accanto.</p>
+
+  <ul>
+    <li><strong>Barra in basso</strong>: fino a cinque voci con il nome; l'ultima è Menu, con tutte le sezioni. Le altre si scelgono dallo Studio di stile, scheda Menu.</li>
+    <li><strong>Tasto tondo</strong> accanto alla barra: raccoglie le azioni della pagina. Se ce n'è una sola è quella, per esempio «Nuovo»; se non ce ne sono diventa Cerca; nella cassa con modifiche da salvare diventa <strong>Salva</strong>.</li>
+    <li><strong>La tua foto</strong> in alto a destra: notifiche, aiuto sulla pagina, Il mio spazio, Personalizza, Esci.</li>
+    <li><strong>Gesti sulle righe</strong>: verso sinistra si aprono le azioni, verso destra si chiama (se c'è un numero). Tenendo premuto si apre lo stesso menu del ⋯.</li>
+    <li><strong>Voce attiva</strong>: toccandola di nuovo torni in cima alla pagina; tenendo premuta una voce compaiono le sue scorciatoie.</li>
+    <li><strong>Finestre dal basso</strong>: si chiudono trascinandole giù.</li>
+  </ul>
+  <p>Nella cassa passi da un turno all'altro scorrendo in orizzontale. Se cade la connessione, <strong>Cassa e Turni</strong> continuano a funzionare: le modifiche restano in coda e partono appena torna la rete.</p>
+  <div class="sec-h3">Sul computer</div>
+  <p>Un dettaglio, un PDF o una foto si apre in un pannello a destra, sopra l'elenco: con le frecce passi al successivo, con Esc lo chiudi. Tasto destro su una riga: il menu delle azioni.</p>
 </div>
 
-<!-- 4. DASHBOARD -->
+<div class="section" id="cassa">
+  <h2 class="sec-h2">Cassa giornaliera</h2>
+  <p class="sec-lead">Una scheda per ogni turno del giorno. <strong>Sala → Cassa</strong>.</p>
+
+  <div class="sec-h3">Compilare il turno</div>
+  <div class="steps">
+    <div class="step"><div class="step-n">1</div><div><div class="step-t">Apri la cassa</div><div class="step-d">Si apre sul turno in corso. Il turno parte dai valori del precedente: aggiorni solo quello che cambia. Con <strong>+</strong> aggiungi un turno non previsto.</div></div></div>
+    <div class="step"><div class="step-n">2</div><div><div class="step-t">Scrivi scassettamenti e ticket</div><div class="step-d">Le VLT sono raggruppate per piattaforma. Gli importi sono <strong>progressivi</strong>: il totale della giornata fino a quel momento, non solo il tuo turno. Lo stesso vale per ticket, Bancomat e altri pagamenti.</div></div></div>
+    <div class="step"><div class="step-n">3</div><div><div class="step-t">Conta il cassetto</div><div class="step-d">Scrivi quanti pezzi hai di ogni banconota e le monete.</div></div></div>
+    <div class="step"><div class="step-n">4</div><div><div class="step-t">Leggi l'esito e salva</div><div class="step-d">In alto vedi se la cassa torna. Premi <strong>Salva</strong>: finché non lo fai compare «Non salvato», ma quello che hai scritto resta in quel browser anche se chiudi la pagina.</div></div></div>
+  </div>
+  <div class="sec-h3">L'esito della cassa</div>
+  <div class="tbl-wrap"><table>
+    <tr><th>Colore</th><th>Cosa vuol dire</th></tr>
+    <tr><td><strong>Verde · In quadra</strong></td><td>I contanti corrispondono al centesimo</td></tr>
+    <tr><td><strong>Ambra · Avanzo o Ammanco</strong></td><td>Differenza piccola, entro la tolleranza (5 €)</td></tr>
+    <tr><td><strong>Rosso · Avanzo o Ammanco</strong></td><td>Oltre la tolleranza: ricontrolla prima di salvare</td></tr>
+  </table></div>
+  <div class="sec-h3">Il conto</div>
+  <pre><code>Atteso in sala = cassa precedente + entrate − uscite
+Esito          = contanti in sala − atteso in sala</code></pre>
+  <ul>
+    <li><strong>Cassa precedente</strong>: i contanti in sala all'apertura, nel cassetto e in cassaforte.</li>
+    <li><strong>Entrate</strong>: scassettamenti VLT, AWP se si scassettano, entrate del cassetto (per esempio un prestito restituito).</li>
+    <li><strong>Uscite</strong>: ticket pagati, Bancomat e altri pagamenti, refill AWP, uscite del cassetto.</li>
+    <li><strong>Contanti in sala</strong>: banconote e monete contate, più la cassaforte.</li>
+  </ul>
+  <div class="sec-h3">Cassetto e cassaforte</div>
+  <p>Con il conto del contante acceso (Impostazioni → Cassa giornaliera → Fondo cassa) registri ogni spostamento: <strong>Prendi dalla cassaforte</strong>, <strong>Metti in cassaforte</strong>, <strong>Uscita dalla cassaforte</strong> per una fattura o una consegna. Spostare contanti non cambia l'esito. «Tutti i movimenti della cassaforte» mostra il registro del mese, che si esporta in Excel.</p>
+  <div class="sec-h3">Altre voci utili</div>
+  <ul>
+    <li><strong>Altri pagamenti</strong> (Satispay e simili): si aggiungono in Impostazioni → Cassa giornaliera → Metodi di pagamento. Lì si cambia anche il nome del Bancomat.</li>
+    <li><strong>Ticket residui</strong>: i pochi centesimi lasciati dai clienti, per piattaforma. Non cambiano il conto del turno; alla chiusura vanno in cassaforte.</li>
+    <li><strong>Pistola dei codici a barre</strong>: legge il ticket, tu scrivi l'importo. Un ticket già letto viene segnalato.</li>
+    <li><strong>Note del turno</strong>: finiscono anche nel riepilogo di chiusura.</li>
+    <li><strong>Cose da fare</strong>: la lista della giornata, uguale in tutti i turni. Quelle non fatte passano al giorno dopo; le liste fisse, come apertura e chiusura, si preparano in Impostazioni → Cassa giornaliera.</li>
+    <li><strong>Cronologia</strong>, dal menu ⋯ del turno: ogni salvataggio con ora, persona ed esito. <strong>Ripristina</strong> rimette quei valori nella pagina; poi premi Salva.</li>
+  </ul>
+  <div class="sec-h3">Giro macchine dal telefono</div>
+  <p>Una VLT per schermata, con il tastierino grande o a voce. Ogni importo si salva da solo; se la macchina ha già un importo scegli «Aggiungi» o «È il totale», e una cifra lontana dal solito viene segnalata. Dal computer il pulsante mostra un QR da inquadrare. Si accende in Impostazioni → Cassa giornaliera → Sul telefono.</p>
+  <div class="sec-h3">Telefono e computer insieme</div>
+  <p>Puoi tenere la cassa aperta sul computer e scassettare dal telefono: ogni dispositivo salva solo la parte che ha cambiato (cassa, scassettamenti o ticket) e l'altro si aggiorna da solo. Se la stessa parte è stata cambiata in due posti scegli tu: «Sovrascrivi» o «Ricarica».</p>
+  <div class="sec-h3">Personalizza la cassa (Suite)</div>
+  <p><strong>Personalizza</strong> sceglie cosa vedere nella testata, l'ordine dei riquadri, la densità, le icone e il resoconto a lato. I riquadri si aprono e si chiudono dal titolo, anche ogni piattaforma.</p>
+</div>
+
+<div class="section" id="chiusure">
+  <h2 class="sec-h2">Chiusure</h2>
+  <p class="sec-lead">Un solo posto per chiudere cassa e bar. <strong>Sala → Chiusure</strong>, o <strong>Chiudi</strong> dalla cassa.</p>
+
+  <div class="steps">
+    <div class="step"><div class="step-n">1</div><div><div class="step-t">Controlla la giornata</div><div class="step-d">In cima le giornate da chiudere, ognuna con l'esito, i numeri della sala e quelli del bar. Vale il <strong>turno di chiusura</strong>, cioè l'ultimo: i turni non si sommano.</div></div></div>
+    <div class="step"><div class="step-n">2</div><div><div class="step-t">Decidi dove restano i contanti</div><div class="step-d">Nel cassetto, in cassaforte oltre il fondo, oppure una parte. Di solito la proposta è già quella giusta.</div></div></div>
+    <div class="step"><div class="step-n">3</div><div><div class="step-t">Aggiungi i documenti</div><div class="step-d">Le chiusure delle piattaforme e del bar, in foto o PDF. Le foto diventano un PDF leggero.</div></div></div>
+    <div class="step"><div class="step-n">4</div><div><div class="step-t">Chiudi</div><div class="step-d">Scegli se mandare un'email per giornata, una sola per tutte o nessuna, poi <strong>Chiudi le giornate</strong>. Ne puoi chiudere più d'una insieme.</div></div></div>
+  </div>
+  <div class="sec-h3">Chiusura un passo alla volta</div>
+  <p>Si accende in Impostazioni → Cassa giornaliera → Riepilogo di chiusura. La pagina guida una giornata alla volta: controllo della cassa, file di ogni piattaforma, bar con le fatture, ricevute SumUp se ci sono, anteprima del PDF e invio. Si torna a ogni passo toccandolo.</p>
+  <div class="sec-h3">Il riepilogo in PDF</div>
+  <p>Due modelli: <strong>Totale contanti in sala</strong>, con le parti che scegli, ed <strong>Excel BNRD</strong>, con la forma di un foglio Excel. Con un solo PDF i documenti sono uniti in quest'ordine: riepilogo, piattaforme, bar, SumUp, fatture. Senza i passi l'ordine si ricava dal nome dei file: NOVO, INSP, BAR, SUMUP, FATTURE. Oggetto e testo dell'email si scrivono nelle Impostazioni.</p>
+  <div class="sec-h3">Dopo la chiusura</div>
+  <p>Una giornata chiusa non si modifica. Per correggerla il responsabile preme <strong>Riapri</strong>, poi la richiude. Sotto, tra le giornate chiuse del mese, si aggiungono o tolgono documenti, si guarda l'anteprima e si invia di nuovo l'email.</p>
+</div>
+
+<div class="section" id="versamenti">
+  <h2 class="sec-h2">Versamenti</h2>
+  <p class="sec-lead">Chi versa registra, chi controlla conferma. <strong>Sala → Versamenti</strong>.</p>
+
+  <div class="steps">
+    <div class="step"><div class="step-n">1</div><div><div class="step-t">Guarda quanto si può versare</div><div class="step-d">In alto i contanti della sala e del bar, quanto è stato versato nel mese e quanto è in attesa.</div></div></div>
+    <div class="step"><div class="step-n">2</div><div><div class="step-t">Premi «Nuovo versamento»</div><div class="step-d">Scegli sala o bar, l'importo, il modo (banca, cassa continua, portavalori, ritiro) e da dove escono i contanti. Puoi aggiungere le banconote, la firma e la foto della ricevuta, anche dopo.</div></div></div>
+    <div class="step"><div class="step-n">3</div><div><div class="step-t">Conferma accredito</div><div class="step-d">Chi controlla lo preme quando i soldi arrivano. Fino ad allora il versamento si può annullare.</div></div></div>
+  </div>
+  <p>La <strong>distinta</strong> si stampa da ogni versamento. Chi può registrare e chi può confermare si decide in Impostazioni → Versamenti, con eccezioni per persona da Utenti → ⋯ → Permessi.</p>
+  <div class="sec-h3">Versare a giornata</div>
+  <p>Se preferisci versare le singole giornate chiuse, scegli «A giornata» in Impostazioni → Versamenti → Come si versa. I due modi non si usano insieme. In questo modo compare anche <strong>Conferma ritiro</strong>, con la firma sullo schermo se il modulo è acceso (Pro).</p>
+</div>
+
 <div class="section" id="dashboard">
-  <div class="sec-h2"><span class="sec-num">4</span> Dashboard</div>
-  <p class="sec-lead">KPI della giornata in corso e del mese. Diversa per Responsabile e Revisore.</p>
+  <h2 class="sec-h2">Dashboard</h2>
+  <p class="sec-lead">I numeri del momento e quello che aspetta qualcuno. Cambia con il ruolo.</p>
 
-  <div class="sec-h3">Dashboard Responsabile</div>
-  <div class="tags">
-    <span class="tag t">KPI live, aggiornati ogni 30 secondi</span>
-    <span class="tag t">Grafico ultimi 30 giorni</span>
-    <span class="tag t">Grafico ultimi 6 mesi</span>
-    <span class="tag t">Statistiche per operatore</span>
-    <span class="tag t">Riquadri personalizzabili</span>
-    <span class="tag t">Riquadri a tema da sfogliare</span>
-  </div>
-  <p>I riquadri dello stesso argomento (per esempio turni o versamenti) stanno in un unico riquadro con le schede in alto: si sfogliano con un tocco o scorrendo. Da <strong>Personalizza</strong> → «Separa i riquadri a tema» tornano uno per uno.</p>
-  <p>I KPI live mostrano: incasso VLT, versamento, bancomat, ticket, aggiornati ogni 30 secondi.</p>
-
-  <div class="sec-h3">Widget Chat</div>
-  <p>Nei piani con la chat, il riquadro <strong>Chat</strong> mostra la chat della sala e le conversazioni più recenti con i messaggi non letti (e chi è online). Tocca una conversazione per leggerne gli ultimi messaggi e rispondi dal campo in basso senza aprire la chat; <strong>Apri</strong> porta alla conversazione completa. Si aggiorna da solo e i messaggi restano da leggere finché non scegli la conversazione o rispondi. Come gli altri riquadri si mostra, nasconde e allarga da <strong>Personalizza</strong>.</p>
-
-  <div class="sec-h3">Copertina e «Il mese a colpo d'occhio»</div>
-  <p>In alto la copertina di benvenuto mostra i numeri che contano per il tuo ruolo, animati all'apertura. <strong>Responsabile</strong>: incasso VLT di oggi e del mese (con il confronto sul mese scorso) e l'andamento degli ultimi 14 giorni. <strong>Revisore</strong>: versamenti da confermare, confermato nel mese e copertura. <strong>Operatore</strong>: ore del mese fatte su quelle previste, compenso stimato (se attivo) e conto alla rovescia del turno con barra di avanzamento.</p>
-  <p>Il riquadro <strong>Il mese a colpo d'occhio</strong> colora ogni giorno del mese dal chiaro allo scuro: incasso VLT per responsabile e revisore, ore di turno per l'operatore. Passando sopra a un giorno vedi il valore; toccandolo apri il giornaliero o il calendario turni di quel giorno.</p>
-
-  <div class="sec-h3">Personalizzare la dashboard</div>
-  <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Tocca «Personalizza»</div><div class="step-d">In alto a destra. Si apre l'elenco di tutti i riquadri (dal basso, su telefono).</div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Scegli cosa vedere</div><div class="step-d">Interruttore per mostrare o nascondere, frecce per l'ordine; su computer anche la larghezza (S, M, L) e la disposizione compatta o libera.</div></div></div>
-    <div class="step"><div class="step-n">3</div><div><div class="step-t">Oppure trascina</div><div class="step-d">Su computer «Trascina sulla griglia» permette di riordinare i riquadri trascinandoli. «Ripristina» torna alla disposizione iniziale.</div></div></div>
-  </div>
-
-  <div class="sec-h3">Dashboard Revisore</div>
-  <p>Vista in sola lettura degli stessi KPI + sezione "Da confermare" con i versamenti registrati in attesa di conferma.</p>
-
-  <div class="sec-h3">Versamenti</div>
-  <p>In <strong>Versamenti</strong> vedi i contanti della sala e del bar che si possono versare e quanto si è versato. <strong>Nuovo versamento</strong>: scegli sala o bar e scrivi l'importo. Chi controlla preme <strong>Conferma accredito</strong> quando i soldi arrivano.</p>
-  <p>Per versare le giornate chiuse scegli «A giornata» in Impostazioni → Versamenti → Come si versa. In quel caso si conferma così:</p>
-  <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Clicca "Conferma ritiro"</div><div class="step-d">Accanto alla giornata da confermare nella sezione "Da confermare".</div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Firma (se attiva)</div><div class="step-d">Se il modulo firma è attivo: firma nel canvas con il dito o il mouse.</div></div></div>
-    <div class="step"><div class="step-n">3</div><div><div class="step-t">Conferma</div><div class="step-d">L'operazione viene registrata con data, ora e IP per tracciabilità completa.</div></div></div>
-  </div>
+  <ul>
+    <li><strong>Copertina</strong>: per il responsabile incasso di oggi e del mese, per il revisore i versamenti da confermare, per l'operatore il turno e le ore del mese.</li>
+    <li><strong>Da guardare</strong>: giornate da chiudere, versamenti da confermare, assistenze ferme, turni scoperti, scorte del bar, documenti in scadenza. Ogni riga porta dove si risolve.</li>
+    <li><strong>Indicatori e grafici</strong>: incasso, versamenti, ticket e andamento, confrontati con il periodo prima. I numeri del giorno si aggiornano da soli.</li>
+    <li><strong>Il mese a colpo d'occhio</strong>: ogni giorno più scuro quanto più alto è l'incasso (o le ore, per l'operatore). Toccalo per aprirlo.</li>
+    <li><strong>Turni, Chat, Quadra, Note e cose da fare</strong>: si usano senza uscire dalla pagina.</li>
+  </ul>
+  <div class="sec-h3">Personalizzarla</div>
+  <p>Premi <strong>Personalizza</strong>: trascina i riquadri, cambia il formato, nascondi quelli che non ti servono, poi <strong>Fine</strong>. I riquadri dello stesso argomento stanno insieme e si sfogliano dalle schede; «Separa i riquadri a tema» li divide. «Ripristina» torna alla disposizione iniziale. Vale solo per te.</p>
 </div>
 
-<!-- 5. REPORT -->
 <div class="section" id="report">
-  <div class="sec-h2"><span class="sec-num">5</span> Report</div>
-  <p class="sec-lead">Accessibili dal menu Cassa. Tutti stampabili e esportabili.</p>
+  <h2 class="sec-h2">Report</h2>
+  <p class="sec-lead">Gruppo <strong>Statistiche</strong>. L'incasso è quello scassettato nel turno di chiusura, non il dichiarato dei fornitori.</p>
 
   <div class="tbl-wrap"><table>
     <tr><th>Report</th><th>Contenuto</th><th>Export</th></tr>
-    <tr><td><strong>Mensile</strong></td><td>Riepilogo giorno per giorno, Δ% vs mese precedente, incassi VLT per macchina, filtro operatore</td><td>CSV + Excel .xlsx + <strong>Per il commercialista</strong> (riepilogo, incassi giornalieri, versamenti, bar)</td></tr>
-    <tr><td><strong>Annuale</strong></td><td>Panoramica mese per mese, filtro operatore, link a ogni mensile</td><td>Stampa</td></tr>
-    <tr><td><strong>Confronto periodi</strong> <span style="font-size:11px;color:var(--teal-dk);font-weight:600">Pro+</span></td><td>Due intervalli di date liberi, 5 metriche, Δ%, grafico linee sovrapposto</td><td>Stampa</td></tr>
-    <tr><td><strong>Settimanale SNAI</strong></td><td>Dati Bet/Win SNAI, totali per fornitore, payout, confronto settimana precedente</td><td>Stampa</td></tr>
+    <tr><td><strong>Settimanale</strong></td><td>Giorni della settimana contabile (1–7, 8–15, 16–23, 24–fine)</td><td>CSV, stampa</td></tr>
+    <tr><td><strong>Mensile</strong></td><td>Giorno per giorno, piattaforme e macchine, confronto con il mese prima</td><td>CSV, Excel, stampa, file per il commercialista</td></tr>
+    <tr><td><strong>Annuale</strong></td><td>Mese per mese, con l'anno prima</td><td>CSV, stampa</td></tr>
+    <tr><td><strong>Confronto · Pro</strong></td><td>Due periodi a scelta, voce per voce, con il grafico</td><td>Stampa</td></tr>
+    <tr><td><strong>Bet/Win</strong></td><td>Giocato e pagato dichiarati dai fornitori, anche da Excel, e Verifica VLT con il versato della settimana</td><td></td></tr>
+    <tr><td><strong>Borderò</strong></td><td>Archivio dei PDF per fornitore e periodo</td><td></td></tr>
   </table></div>
+  <p>I report si aprono nella vista <strong>Semplificata</strong>: incasso VLT, ticket pagati e differenza. <strong>Completa</strong> mostra tutte le voci e sotto la tabella spiega ogni colonna. All'export scegli quale delle due vuoi.</p>
+  <p>Il <strong>file per il commercialista</strong> è un Excel con riepilogo, incassi, versamenti e bar.</p>
 </div>
 
-<!-- 6. TURNI -->
 <div class="section" id="turni">
-  <div class="sec-h2"><span class="sec-num">6</span> Turni</div>
-  <p class="sec-lead">Calendario di chi lavora e quando. <strong>Sala → Turni</strong>, anche dalla barra in basso su telefono.</p>
+  <h2 class="sec-h2">Turni</h2>
+  <p class="sec-lead">Chi lavora e quando. <strong>Sala → Turni</strong>.</p>
 
-  <div class="sec-h3">Cosa trovi in alto</div>
-  <p>Il turno in corso (con <strong>Inizia turno</strong> per l'operatore), il tuo prossimo turno e, per responsabile e revisore, i turni ancora <strong>da coprire</strong>.</p>
-
+  <p>In alto il turno in corso, il tuo prossimo turno e quelli da coprire. Sotto, <strong>Calendario</strong> (giorno, settimana, mese o anno), <strong>Lista</strong> e <strong>Riepilogo</strong> con turni e ore per persona.</p>
   <div class="sec-h3">Inizia e termina il turno</div>
-  <p>All'arrivo premi <strong>Inizia turno</strong>, all'uscita <strong>Termina turno</strong>: è lo stesso riquadro nella dashboard, nella scheda «Adesso» dei Turni e in cima al tuo turno nel giornaliero, con il tempo che scorre e le ore di oggi e del mese. Se hai iniziato a un'altra ora apri <strong>«Hai iniziato a un'altra ora?»</strong>; se hai dimenticato di terminare, la volta dopo ti chiede a che ora hai finito. In <strong>Il mio spazio → Le mie ore</strong> trovi ogni turno del mese e puoi correggerne l'orario; il responsabile corregge quelli di tutti dal giornaliero.</p>
-
-  <div class="sec-h3">Tre viste</div>
-  <div class="tags">
-    <span class="tag t">Calendario: il mese a colpo d'occhio</span>
-    <span class="tag t">Lista: i prossimi giorni con orari e operatori</span>
-    <span class="tag t">Riepilogo: turni e ore per operatore</span>
-    <span class="tag t">Filtri: I miei, Liberi, Operatore</span>
-  </div>
-
-  <div class="sec-h3">Organizzare i turni (Responsabile)</div>
+  <p>Premi <strong>Inizia turno</strong> quando arrivi e <strong>Termina turno</strong> quando esci: lo stesso riquadro è nella dashboard, nei Turni e nella cassa. Se hai iniziato prima o dopo apri «Hai iniziato a un'altra ora?». Se dimentichi di terminare, la volta dopo ti chiede a che ora hai finito. Le ore si vedono e si correggono in <strong>Il mio spazio → Le mie ore</strong>. Chi non vuole le presenze le spegne in Impostazioni → Turni.</p>
+  <div class="sec-h3">Organizzare i turni</div>
   <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Definisci i modelli</div><div class="step-d">In Impostazioni → Turni e cassa: nome, orario e giorni della settimana (es. Mattino e Sera tutti i giorni, Pomeriggio solo il sabato).</div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Apri un giorno</div><div class="step-d">Tocca il giorno nel calendario o nella lista. Il responsabile cambia gli operatori (o lascia libero un turno), scrive le note, modifica nome e orari (toccando l'orario), aggiunge o toglie turni solo per quella data: ogni tocco si salva subito e il calendario si aggiorna, con <strong>Annulla</strong> per tornare indietro. Gli operatori, se abilitati, prendono un turno libero o si tolgono dal proprio con un tocco.</div></div></div>
-    <div class="step"><div class="step-n">3</div><div><div class="step-t">Pianifica più turni in fretta</div><div class="step-d">Premi <strong>🖌 Pianifica</strong>: in basso compaiono le persone. Tocca una persona e poi i turni da darle, nell'elenco o nel calendario; <strong>Libera</strong> svuota i turni toccati, <strong>Fine</strong> chiude. Sul computer puoi anche trascinare una persona su un turno, o un turno su un altro per scambiare chi li fa.</div></div></div>
-    <div class="step"><div class="step-n">4</div><div><div class="step-t">Struttura di un periodo</div><div class="step-d">Dal menu ⋯ si applica la struttura dei turni a più giorni insieme; da lì anche export CSV e stampa.</div></div></div>
+    <div class="step"><div class="step-n">1</div><div><div class="step-t">Prepara i modelli di turno</div><div class="step-d">Pulsante <strong>Modelli di turno</strong>: un modello è una giornata con i suoi turni, per esempio due turni o tre turni. Poi scegli in quale periodo e in quali giorni si usa.</div></div></div>
+    <div class="step"><div class="step-n">2</div><div><div class="step-t">Apri un giorno</div><div class="step-d">Cambi persone, note, nomi e orari, aggiungi o togli turni solo per quella data. Ogni tocco si salva da solo, con <strong>Annulla</strong> per tornare indietro.</div></div></div>
+    <div class="step"><div class="step-n">3</div><div><div class="step-t">Usa «Pianifica»</div><div class="step-d">Tocca una persona e poi i turni da darle. Sul computer puoi trascinare una persona su un turno, o un turno su un altro per scambiarli.</div></div></div>
+    <div class="step"><div class="step-n">4</div><div><div class="step-t">Oppure da Excel</div><div class="step-d">Menu ⋯ → <strong>Importa da Excel</strong>: scarichi il modello, anche già compilato con il mese, lo riempi e lo ricarichi vedendo prima l'anteprima. I giorni con la cassa iniziata non cambiano.</div></div></div>
   </div>
-
-  <p>Sul computer, su schermi larghi, accanto al calendario del mese trovi la colonna <strong>Oggi</strong> (i turni del giorno con chi li fa) e <strong>In arrivo</strong> (i tuoi prossimi turni; per il responsabile i turni ancora da coprire). Tocca una voce per aprire il giorno.</p>
-
-  <div class="sec-h3">Prendere un turno libero (Operatore)</div>
-  <p>Se il responsabile ha attivato <strong>Modifica calendario turni</strong> in Impostazioni → Permessi, l'operatore apre il foglio di qualsiasi giorno, cambia chi fa ogni turno (anche quelli dei colleghi), prende i turni liberi con <strong>Lo prendo</strong> e lascia note (ogni modifica si salva subito, anche con <strong>Pianifica</strong>) e gestisce il calendario come il responsabile: orari e nomi dei turni, turni aggiunti o tolti, giornate tipo. Senza il permesso l'operatore può solo togliersi dai propri turni con <strong>Non posso più farlo</strong>.</p>
-  <p>Un turno si toglie dal giorno con il cestino (non se ha già dati di cassa). I turni sono sempre mostrati in ordine di orario; se due turni si sovrappongono compare l'avviso <strong>⚠ Si sovrappone a…</strong> e, prima di salvare, viene chiesta conferma. Per un turno fuori schema il responsabile sceglie <strong>Altro turno</strong> e ne scrive nome e orari (vuoti = senza orario fisso).</p>
-
-  <div class="sec-h3">Compenso dei turni (facoltativo)</div>
-  <p>Disattivo di default. In Impostazioni → Turni e cassa → <strong>Compenso dei turni</strong> il responsabile sceglie il calcolo <strong>a ore</strong> (tariffa oraria) o <strong>per tipo di turno</strong> (un importo per ogni modello; se vuoto vale ore × tariffa). Il compenso stimato compare nel Riepilogo dei turni, nell'export e nella stampa; ogni operatore vede solo il proprio, anche in Il mio spazio e in dashboard. È una stima e non sostituisce la busta paga.</p>
+  <div class="sec-h3">Cosa può fare l'operatore</div>
+  <p>Con il permesso attivo (Impostazioni → Permessi → Operatori) prende i turni liberi con <strong>Lo prendo</strong> e gestisce il calendario come il responsabile. Senza permesso può solo togliersi dai suoi con <strong>Non posso più farlo</strong>.</p>
+  <div class="sec-h3">Compenso dei turni</div>
+  <p>Facoltativo e spento all'inizio: Impostazioni → Turni → Compenso. Si calcola a ore o con un importo per tipo di turno; ogni operatore vede solo il proprio. È una stima, non sostituisce la busta paga.</p>
 </div>
 
-<!-- 7. MACCHINE -->
-<div class="section" id="macchine">
-  <div class="sec-h2"><span class="sec-num">7</span> Macchine</div>
-  <p class="sec-lead">Gestione del parco macchine. <strong>Impostazioni → Macchine</strong>.</p>
+<div class="section" id="email">
+  <h2 class="sec-h2">Email della sala</h2>
+  <p class="sec-lead">La casella della sala dentro l'app. <strong>Sala → Email</strong> (Pro).</p>
 
-  <div class="sec-h3">Aggiungere una macchina</div>
   <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Clicca + Nuova macchina</div><div class="step-d"></div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Inserisci i dati</div><div class="step-d">Codice, tipo (VLT o AWP), fornitore, seriale, CIV, ordine visualizzazione.</div></div></div>
-    <div class="step"><div class="step-n">3</div><div><div class="step-t">Salva</div><div class="step-d">La macchina appare nella lista degli scassettamenti del giornaliero.</div></div></div>
+    <div class="step"><div class="step-n">1</div><div><div class="step-t">Collega la casella</div><div class="step-d">Lo fa il responsabile, una volta: sceglie il fornitore (Gmail, Aruba, PEC, Libero, iCloud) o scrive i dati del server, poi <strong>Prova e salva</strong>. Alcuni fornitori, come Gmail e iCloud, chiedono una password per le app.</div></div></div>
+    <div class="step"><div class="step-n">2</div><div><div class="step-t">Scegli chi la usa</div><div class="step-d">I responsabili sempre; operatori e revisori solo se li abiliti. Lì si scrive anche la firma, in testo o HTML.</div></div></div>
+    <div class="step"><div class="step-n">3</div><div><div class="step-t">Leggi e rispondi</div><div class="step-d">Rispondi, A tutti, Inoltra, allegati, ricerca e cartelle. Sul telefono scorri un messaggio verso destra per segnarlo letto, verso sinistra per eliminarlo.</div></div></div>
   </div>
-
-  <div class="sec-h3">Storico macchina</div>
-  <p>Ogni macchina ha una pagina dedicata con KPI lifetime, grafico incassi mensili con overlay refill AWP e storico ticket assistenza.</p>
-
-  <div class="sec-h3">QR code per guasto rapido</div>
-  <p>Clicca <strong>QR</strong> nella lista macchine per generare un foglio A4 stampabile. Affiggerlo accanto alla macchina: scansionando il QR si apre direttamente il form di segnalazione, <strong>senza bisogno di login</strong>.</p>
+  <p>Le immagini esterne restano bloccate finché non premi «Mostra immagini». I messaggi non letti compaiono nel menu.</p>
 </div>
 
-<!-- 8. TICKET ASSISTENZA -->
-<div class="section" id="ticket">
-  <div class="sec-h2"><span class="sec-num">8</span> Ticket assistenza</div>
-  <p class="sec-lead">Registro dei guasti e degli interventi. <strong>Sala → Ticket assistenza</strong> (Piano Pro+).</p>
-
-  <div class="sec-h3">Aprire un ticket</div>
-  <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Clicca + Nuovo ticket</div><div class="step-d">Oppure scansiona il QR sulla macchina (nessun login richiesto).</div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Seleziona macchina e tipo problema</div><div class="step-d">Guasto, manutenzione ordinaria o programmata. Inserisci l'ID ticket del fornitore se disponibile e, se serve, una foto del guasto: resta nel dettaglio del ticket.</div></div></div>
-    <div class="step"><div class="step-n">3</div><div><div class="step-t">Salva</div><div class="step-d">Il sistema invia automaticamente un'email all'assistenza tecnica configurata con dati macchina, LOCK e operatore. Compare il popup per stampare l'avviso guasto.</div></div></div>
-  </div>
-
-  <div class="sec-h3">Chiudere un ticket</div>
-  <p>Trova il ticket nella lista → clicca <strong>Chiudi</strong> → inserisci la risoluzione → salva.</p>
-</div>
-
-<!-- 9. NOTIFICHE PUSH -->
-<div class="section" id="push">
-  <div class="sec-h2"><span class="sec-num">9</span> Notifiche push</div>
-  <p class="sec-lead">Avvisi su smartphone e browser per gli eventi più importanti (Piano Pro+).</p>
-
-  <p>Ricevi notifiche push per: <strong>nuovo ticket aperto</strong> (ai responsabili) e <strong>versamento confermato</strong> (agli operatori della giornata).</p>
-
-  <div class="sec-h3">Attivare le notifiche</div>
-  <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Vai in Il mio spazio → Notifiche</div><div class="step-d"></div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Clicca "Abilita notifiche"</div><div class="step-d">Il browser chiederà il permesso. Su iOS è necessario che l'app sia installata come PWA.</div></div></div>
-    <div class="step"><div class="step-n">3</div><div><div class="step-t">Configura le preferenze</div><div class="step-d">Scegli per quale tipo di evento ricevere la notifica.</div></div></div>
-  </div>
-
-  <p>La campanellina in sidebar mostra le ultime 20 notifiche e il badge con quelle non lette.</p>
-</div>
-
-<!-- 10. CHAT -->
 <div class="section" id="chat">
-  <div class="sec-h2"><span class="sec-num">10</span> Chat interna</div>
-  <p class="sec-lead">Messaggistica tra tutti gli utenti della sala. <strong>Sala → Chat</strong> (Piano Suite).</p>
-  <p>I messaggi sono raggruppati per persona, la data resta in vista mentre scorri e i messaggi nuovi compaiono con una piccola animazione. Su iPhone, con la tastiera aperta, la conversazione resta al suo posto con l'ultimo messaggio visibile. In dashboard il riquadro <strong>Chat</strong> mostra la chat della sala e le tue conversazioni più recenti (messaggi diretti e gruppi) con i non letti.</p>
+  <h2 class="sec-h2">Chat</h2>
+  <p class="sec-lead">Messaggi tra chi lavora in sala. <strong>Sala → Chat</strong> (Suite).</p>
 
-  <div class="tbl-wrap"><table>
-    <tr><th>Conversazione</th><th>Partecipanti</th></tr>
-    <tr><td><strong>Globale</strong></td><td>Tutti gli utenti della sala</td></tr>
-    <tr><td><strong>Messaggi diretti</strong></td><td>Un collega specifico</td></tr>
-    <tr><td><strong>Gruppi</strong></td><td>Creati dal responsabile per temi specifici</td></tr>
-  </table></div>
-
-  <div class="sec-h3">Cosa puoi inviare</div>
-  <div class="tags">
-    <span class="tag t">Testo</span>
-    <span class="tag t">Emoji (250+ in 7 categorie)</span>
-    <span class="tag t">Immagini (max 8 MB, compresse auto)</span>
-    <span class="tag t">Messaggi vocali (max 5 MB)</span>
-  </div>
-
-  <div class="sec-h3">Inviare un messaggio vocale</div>
-  <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Clicca l'icona microfono 🎤</div><div class="step-d">Compare la barra di registrazione con timer in tempo reale.</div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Ferma o annulla</div><div class="step-d">Clicca di nuovo 🎤 per fermare. Clicca ✕ per scartare senza inviare.</div></div></div>
-    <div class="step"><div class="step-n">3</div><div><div class="step-t">Anteprima e invio</div><div class="step-d">Ascolta il player audio prima di inviare. Clicca "Invia" per pubblicare.</div></div></div>
-  </div>
-
-  <p>Nell'elenco ogni conversazione mostra l'ultimo messaggio, l'orario e i non letti. Su telefono la conversazione si apre a tutto schermo e il tasto indietro torna all'elenco. Il numero di messaggi non letti appare in sidebar e nella barra in basso, aggiornato in tempo reale.</p>
+  <ul>
+    <li><strong>Conversazioni</strong>: quella della sala con tutti, i messaggi diretti e i gruppi.</li>
+    <li><strong>Cosa si invia</strong>: testo, emoji, foto, vocali e file (PDF, Word, Excel, PowerPoint, testo) fino a 20 MB, anche trascinandoli.</li>
+    <li><strong>Inoltra</strong>: dal menu di un messaggio, a un'altra conversazione.</li>
+    <li><strong>Invia in chat</strong>: dal menu ⋯ di documenti, contatti, ticket, clienti e turni.</li>
+  </ul>
 </div>
 
-<!-- 11. DOCUMENTI -->
 <div class="section" id="documenti">
-  <div class="sec-h2"><span class="sec-num">11</span> Documenti</div>
-  <p class="sec-lead">Repository documenti per la sala. <strong>Sala → Documenti</strong> (Piano Pro+).</p>
+  <h2 class="sec-h2">Documenti e contatti</h2>
+  <p class="sec-lead"><strong>Sala → Documenti</strong> e <strong>Sala → Contatti</strong> (Pro).</p>
 
-  <p>Solo il responsabile può caricare e cancellare. Tutti possono visualizzare e scaricare.</p>
+  <ul>
+    <li><strong>+ Carica</strong>: PDF, Word, Excel e immagini fino a 20 MB, in cartelle e sottocartelle. Carica ed elimina il responsabile, tutti consultano.</li>
+    <li><strong>+ Scrivi</strong>: un documento scritto nell'app, da un modello (verbale, avviso, procedura) o da zero, pronto da stampare.</li>
+    <li><strong>Apri</strong>: PDF, foto e testi si vedono accanto alla pagina; il resto si scarica.</li>
+    <li><strong>Documenti del personale</strong>: HACCP, formazione, sicurezza, con la scadenza. Ognuno vede i propri in Il mio spazio, il responsabile quelli di tutti.</li>
+    <li><strong>Contatti</strong>: tecnici, fornitori e colleghi, con chiamata ed email in un tocco.</li>
+  </ul>
+</div>
 
-  <div class="sec-h3">Caricare un documento</div>
+<div class="section" id="macchine">
+  <h2 class="sec-h2">Macchine e mappa</h2>
+  <p class="sec-lead"><strong>Admin → Macchine</strong> per gestirle, <strong>Macchine</strong> per consultarle.</p>
+
+  <ul>
+    <li><strong>+ Aggiungi macchina</strong>: codice, VLT o AWP, fornitore, seriale e ordine. Compare subito nella cassa.</li>
+    <li><strong>Storico</strong>: incassi mese per mese, refill e assistenze di ogni macchina.</li>
+    <li><strong>QR</strong>: si stampa e si mette sulla macchina. Inquadrandolo si segnala il guasto con una foto, senza accedere.</li>
+    <li><strong>Refill AWP</strong>: macchina, importo e ora. Finiscono tra le uscite della cassa del turno.</li>
+    <li><strong>Mappa</strong>: il responsabile disegna la sala con <strong>Modifica la mappa</strong> e trascina le macchine al loro posto. In pianta o in 3D si vedono assistenze aperte e incasso degli ultimi 30 giorni.</li>
+  </ul>
+</div>
+
+<div class="section" id="ticket">
+  <h2 class="sec-h2">Assistenze</h2>
+  <p class="sec-lead">Guasti e interventi. <strong>Macchine → Assistenze</strong> (Pro).</p>
+
   <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Entra in una cartella e clicca + Carica</div><div class="step-d"></div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Seleziona il file</div><div class="step-d">PDF, Word, Excel, immagini (max 20 MB). Inserisci nome e descrizione.</div></div></div>
-    <div class="step"><div class="step-n">3</div><div><div class="step-t">Salva</div><div class="step-d">Il file è subito disponibile per tutti gli utenti.</div></div></div>
+    <div class="step"><div class="step-n">1</div><div><div class="step-t">Premi «+ Apri ticket»</div><div class="step-d">Oppure inquadra il QR sulla macchina. Scegli la macchina, descrivi il problema, aggiungi una foto.</div></div></div>
+    <div class="step"><div class="step-n">2</div><div><div class="step-t">Parte l'email al tecnico</div><div class="step-d">Con macchina, seriale, codici della sala e operatore, se in Impostazioni → Assistenza c'è l'indirizzo. Puoi stampare il cartello di fuori servizio.</div></div></div>
+    <div class="step"><div class="step-n">3</div><div><div class="step-t">Segui il ticket</div><div class="step-d">Aprilo per vedere la cronologia. Con <strong>Nota</strong> aggiungi un appunto, con <strong>Sollecito</strong> scrivi di nuovo al tecnico.</div></div></div>
+    <div class="step"><div class="step-n">4</div><div><div class="step-t">Chiudilo</div><div class="step-d">Scrivi come è stato risolto: resta nello storico della macchina.</div></div></div>
   </div>
-
-  <p>Le cartelle si riordinano con drag &amp; drop. I documenti si spostano tra cartelle trascinandoli.</p>
 </div>
 
-<!-- 12. ANAGRAFICA -->
-<div class="section" id="anagrafica">
-  <div class="sec-h2"><span class="sec-num">12</span> Anagrafica clienti</div>
-  <p class="sec-lead">Registro dei clienti della sala e del bar. <strong>Clienti → Anagrafica</strong> (Piano Pro+).</p>
-
-  <p>Campi disponibili: nome, cognome, data di nascita, telefono, email, note, stato attivo/inattivo. Se il modulo Prestiti è attivo, la creazione di un cliente crea automaticamente la scheda prestiti corrispondente.</p>
-</div>
-
-<!-- 13. PRESTITI -->
-<div class="section" id="prestiti">
-  <div class="sec-h2"><span class="sec-num">13</span> Prestiti</div>
-  <p class="sec-lead">Gestione prestiti verso i clienti. <strong>Clienti → Prestiti</strong> (Piano Pro+).</p>
-
-  <p>Per ogni cliente: registra prestiti e restituzioni con data e importo. Il <strong>saldo corrente</strong> si calcola automaticamente. Il prestito finisce tra le uscite del giornaliero della giornata, la restituzione tra le entrate.</p>
-</div>
-
-<!-- 13b. BAR -->
 <div class="section" id="bar">
-  <div class="sec-h2"><span class="sec-num">14</span> Bar e magazzino</div>
-  <p class="sec-lead">Banco, magazzino, menu e report del bar. <strong>Bar</strong> in sidebar (Piano Pro+, modulo da attivare in Impostazioni → Moduli).</p>
+  <h2 class="sec-h2">Bar</h2>
+  <p class="sec-lead">Banco, magazzino, spese, ordini e menu (Pro, modulo da accendere in Impostazioni → Moduli).</p>
+
+  <div class="sec-h3">Banco</div>
+  <p>Funziona come un registratore di cassa. Scegli i prodotti (famiglia, tipo, prodotto, o la ricerca) o scrivi una cifra con <strong>Importo</strong>. Nel conto cambi quantità e prezzo, scegli scontrino, senza scontrino o fattura, poi <strong>Contanti</strong> o <strong>POS</strong> registra la vendita. <strong>Offri</strong> registra un omaggio, anche con il nome del cliente: i prodotti Banco si possono offrire, i Premium si pagano sempre. Al banco le marche non si vedono: «Birra» scala dal magazzino quella che hai.</p>
+  <div class="sec-h3">Cassa del bar</div>
+  <p>Nella scheda <strong>Cassa del bar</strong> del Banco conti il cassetto; le Chiusure riportano il conteggio. <strong>Uscita di cassa</strong> segna una spesa pagata con i contanti del bar. Il totale del registratore si calcola dallo scontrinato: alla chiusura scrivi solo la differenza, se c'è.</p>
+  <div class="sec-h3">Le altre pagine</div>
   <div class="tbl-wrap"><table>
     <tr><th>Pagina</th><th>Cosa fa</th></tr>
-    <tr><td><strong>Banco</strong></td><td>Vendite come su un registratore di cassa (contanti o POS; scontrino, senza scontrino o fattura) e omaggi al cliente. Con <strong>Importo</strong> si scrive una cifra senza scegliere un prodotto. Toccando il prezzo nel conto lo si cambia solo per quella vendita; il responsabile può salvarlo come nuovo listino. A fine giornata il totale del registratore telematico. Con <strong>Uscita di cassa</strong> si segna una spesa pagata con i contanti del bar (con la foto dello scontrino): esce dai contanti attesi e da quelli da versare.</td></tr>
-    <tr><td><strong>Magazzino</strong></td><td>Prodotti Premium e Banco, carichi (con fornitore o marca), scarti e inventario; giacenze in bottiglie, lattine o confezioni anche con i decimali, scorte minime.</td></tr>
-    <tr><td><strong>Menu</strong></td><td>Menu dei prodotti su una pagina A4 con logo, tre stili e colore a scelta: si scarica in PDF o si stampa.</td></tr>
-    <tr><td><strong>Spese</strong></td><td>Fatture, scontrini e ricevute con categoria, fornitore, numero e foto o PDF; pagate in contanti, con carta, con bonifico o «da pagare» con scadenza (le scadute in rosso, «Pagata» quando le paghi). Responsabile; il revisore consulta.</td></tr>
-    <tr><td><strong>Ordini</strong></td><td>«Da ordinare» propone gli articoli sotto la scorta minima. L'ordine si manda per email, WhatsApp o copiando il testo; con «È arrivato» controlli quantità e costi, che entrano in magazzino, e registri la fattura tra le spese.</td></tr>
-    <tr><td><strong>Fornitori</strong></td><td>Contatti, partita IVA e note di chi ti porta la merce, con le spese dell'ultimo anno e quanto resta da pagare.</td></tr>
-    <tr><td><strong>Report</strong></td><td>Venduto, scontrinato, fatturato, margine, omaggi e scarti, prodotti più venduti; conto del periodo (margine − omaggi e scarti − spese) e spese per categoria.</td></tr>
+    <tr><td><strong>Magazzino</strong></td><td>Carichi, scarti, inventario e scorte minime. Si riempie anche con <strong>Importa da Excel</strong>. Se non ti serve contare, spegni <strong>Conta le quantità</strong>: restano vendite, costi e prezzi</td></tr>
+    <tr><td><strong>Spese</strong></td><td>Fatture e scontrini con foto, categoria, scadenza e modo di pagamento, anche con la carta personale da rimborsare. Le scadute sono in rosso</td></tr>
+    <tr><td><strong>Ordini</strong></td><td>Parte dagli articoli sotto scorta. Si manda per email o WhatsApp; quando arriva la merce controlli le quantità, che entrano in magazzino. Gli operatori preparano le bozze, il gestore invia</td></tr>
+    <tr><td><strong>Fornitori</strong></td><td>Contatti, spese dell'ultimo anno e quanto resta da pagare</td></tr>
+    <tr><td><strong>Menu</strong></td><td>Foglio A4 in sei impaginazioni e sette stili, da stampare o in PDF. Il <strong>menu online</strong> ha un QR per i clienti e si aggiorna da solo quando cambi prezzi e prodotti</td></tr>
+    <tr><td><strong>Report</strong></td><td>Cassa del bar e guadagno del periodo, venduto e offerto per famiglia</td></tr>
   </table></div>
-
-  <p>In cima a ogni pagina del bar ci sono le schede Banco, Spese, Ordini, Fornitori, Magazzino, Menu e Report. Per un locale senza sala giochi: Impostazioni → Moduli → <strong>Solo bar</strong> nasconde macchine e cassa della sala e all'accesso apre il Banco.</p>
-
   <div class="sec-h3">Articoli e ricette</div>
-  <p>Ogni prodotto ha due interruttori: <strong>In vendita</strong> (compare al banco e nel menu) e <strong>Tieni la giacenza</strong>. L'Aperol è solo a magazzino (non si vende da solo), lo Spritz è in vendita senza giacenza propria, il Gin è entrambe le cose, l'acqua al bicchiere è in vendita senza giacenza (con prezzo 0 nel menu compare «Offerta»).</p>
-  <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Articolo generico</div><div class="step-d">Nome senza marca (Gin, Caffè), unità d'acquisto (bottiglia, lattina, conf) e cosa contiene (70 cl, 1 kg, 50 pezzi). La marca e il fornitore si scrivono sul <strong>carico</strong>: se cambiano, l'articolo resta lo stesso.</div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Ricetta</div><div class="step-d">Per ogni prodotto in vendita indichi cosa consuma una porzione, in ml, cl, litri, oz, g, kg, pezzi o un'unità intera: Spritz = 6 cl Aperol + 9 cl Prosecco; Gin Tonic = 4 cl Gin + 1 Tonica; un bicchierino di Gin = 4 cl di «questo prodotto». Senza ricetta la vendita scala 1 unità del prodotto (es. una lattina). In «Procedimento» scrivi in breve come si prepara (i drink più comuni hanno già il testo): esce con la ricetta da stampare.</div></div></div>
-    <div class="step"><div class="step-n">3</div><div><div class="step-t">Vendita e inventario</div><div class="step-d">Ogni vendita o omaggio scala gli ingredienti e registra il costo della porzione. Al banco i drink mostrano le porzioni ancora servibili. Con <strong>Inventario</strong> inserisci quanto hai contato (anche 2,3 bottiglie): la differenza mostra quanto le dosi reali si scostano da quelle della ricetta.</div></div></div>
-  </div>
+  <p>Ogni prodotto può essere <strong>in vendita</strong>, avere la <strong>giacenza</strong> o entrambe le cose. L'Aperol sta solo in magazzino, lo Spritz si vende e consuma i suoi ingredienti. La ricetta dice cosa serve per una porzione, in cl, ml, oz, g o pezzi: Gin Tonic = 4 cl di Gin e 1 Tonica. Scegliendo l'ingrediente per <strong>tipo</strong> («Vodka») si consuma la bottiglia che hai, di qualunque marca. Le ricette, con il procedimento, si stampano da <strong>Menu → Ricette</strong>: tutte, una sezione o solo quelle spuntate.</p>
+  <p>Per un locale senza sala giochi, Impostazioni → Moduli → <strong>Solo bar</strong> nasconde macchine e cassa della sala.</p>
 </div>
 
-<!-- 14. IMPOSTAZIONI -->
+<div class="section" id="anagrafica">
+  <h2 class="sec-h2">Clienti e prestiti</h2>
+  <p class="sec-lead"><strong>Clienti → Anagrafica</strong> e <strong>Clienti → Prestiti</strong> (Pro).</p>
+
+  <p><strong>+ Nuovo cliente</strong>: nome, contatti, data di nascita e note. Con la pistola leggi il codice fiscale dalla tessera sanitaria, o le righe in fondo al documento, e la scheda si compila da sola. Nella sala giochi non si registrano minorenni.</p>
+  <span id="prestiti"></span>
+  <p>Un <strong>prestito</strong> è un'uscita della cassa del giorno, una <strong>restituzione</strong> un'entrata. Il saldo di ogni cliente si aggiorna da solo.</p>
+</div>
+
 <div class="section" id="preferenze">
-  <div class="sec-h2"><span class="sec-num">★</span> Il mio spazio e preferenze</div>
-  <p class="sec-lead">Tutto ciò che è personale sta in <strong>Il mio spazio</strong>: si apre dal menu del proprio nome (scorciatoia G P) o toccando la propria foto in alto a destra sul telefono. Le preferenze valgono per il proprio account, su ogni computer e telefono.</p>
+  <h2 class="sec-h2">Il mio spazio</h2>
+  <p class="sec-lead">Tutto quello che è tuo, su ogni dispositivo. Dal tuo nome nella barra laterale o dalla tua foto sul telefono.</p>
+
   <div class="tbl-wrap"><table>
-    <tr><th>Scheda</th><th>Cosa contiene</th></tr>
-    <tr><td><strong>Panoramica</strong></td><td>Saluto con il turno in corso e il prossimo, pulsante per aprire la cassa del turno, prossimi turni con le ore, il mio mese (turni, ore previste e già fatte), buste paga da leggere, ultime notifiche</td></tr>
-    <tr><td><strong>Profilo</strong></td><td>Copertina con la tua foto (tocca la fotocamera per cambiarla), dati personali — nome, telefono, email — con un solo salvataggio, cambio password con «mostra password»</td></tr>
-    <tr><td><strong>Studio di stile</strong></td><td>Si apre dalla <strong>tavolozza</strong> accanto al tuo nome nella barra laterale, da «Personalizza» nel menu utente, da «Stile» sulla copertina della dashboard, dalla scheda «🎨 Stile» di Il mio spazio, con i tasti G S e, sul telefono, da <strong>Menu → Personalizza l'app</strong>. Schede: <strong>Temi</strong> (6 temi pronti, tema chiaro/scuro, densità, testo) · <strong>Colori</strong> (colore principale personale, copertina: sfumature, mesh a più colori, mesh della sala o una tua foto; motivo; sfondo dell'app con anteprima: tinta, copertina in alto, velo della copertina, mesh, punti, onde, linee o cerchi) · <strong>Forme</strong> (angoli, carattere, animazioni, stile della barra laterale con anteprima: standard, tinta, con copertina, scura o copertina piena, agganciata o fluttuante; vetro liquido: automatico su iPhone, iPad e Mac, sempre o mai) · <strong>Menu</strong> (pagina iniziale, voci della barra in basso sul telefono, fino a 8 preferiti in cima, sezioni nascoste) · <strong>Dashboard</strong> (riquadro di benvenuto, frase sulla copertina, scorciatoie) · <strong>Tu</strong> (soprannome, emoji, colore dell'avatar). Ogni scelta si vede subito e si salva da sola; «Ripristina l'aspetto predefinito» annulla solo l'aspetto e torna allo stile della sala. <strong>Piani:</strong> tema, densità, testo, animazioni, menu, preferiti, scorciatoie e note in tutti i piani; colori, copertine, sfondi, forme, carattere, temi pronti, frase e la scheda Tu con Suite e Multi-sala (negli altri piani si vedono ma sono disattivati, e le scelte già fatte tornano attive passando a Suite).</td></tr>
-    <tr><td><strong>Lingua</strong></td><td>Italiano o inglese, per tutta l'app, le email e le notifiche. Ognuno la sceglie da <strong>Il mio spazio → Profilo → Lingua dell'app</strong> (o dallo Studio di stile → Temi). Il responsabile sceglie la lingua predefinita della sala in <strong>Impostazioni → Sala e aspetto → Sala</strong> e può impostarla per ogni persona da <strong>Impostazioni → Utenti</strong> → menu ⋯ → <strong>Lingua</strong>. Email e notifiche arrivano nella lingua di chi le riceve.</td></tr>
-    <tr><td><strong>Stile della sala</strong></td><td>Solo il responsabile, da <strong>Impostazioni → Sala e aspetto</strong> (o dallo Studio di stile → Temi). Scheda <strong>Sala</strong>: nome, logo, contatti e colore della sala. Scheda <strong>Aspetto dell'app</strong>: tema iniziale (o «Lascia scegliere»), densità, temi pronti, copertina e motivo, sfondo, angoli, carattere, barra laterale, vetro liquido e animazioni valgono per tutti finché ognuno non sceglie diversamente nel proprio Studio. Scheda <strong>Pagina di accesso</strong>: disposizione (centrata, divisa con copertina o foto da un lato, scheda di lato), sfondo (bagliore, neutro, tinta, copertina o una foto della sala), motivo, scheda piena o in vetro, tema, titolo e messaggio di benvenuto. A destra l'anteprima dal vivo, su computer o telefono; ogni scelta si salva da sola. La foto della pagina di accesso è pubblica come il logo. Piani Suite e Multi-sala.</td></tr>
-    <tr><td><strong>Notifiche</strong></td><td>Attivare le notifiche push su questo dispositivo, scegliere per quali eventi riceverle, vedere e rimuovere i dispositivi collegati (se il responsabile ha attivato le notifiche)</td></tr>
-    <tr><td><strong>Buste paga</strong></td><td>Le buste paga ricevute: la prima apertura registra la presa visione. Il numero accanto a «Il mio spazio» indica quelle da leggere</td></tr>
+    <tr><th>Scheda</th><th>Contenuto</th></tr>
+    <tr><td><strong>Panoramica</strong></td><td>Turno in corso, calendario dei tuoi turni, Le mie ore, buste paga da leggere</td></tr>
+    <tr><td><strong>Profilo</strong></td><td>Foto, contatti, lingua (italiano o inglese), password, accessi attivi, verifica in due passaggi, richiesta di cancellazione dell'account</td></tr>
+    <tr><td><strong>Stile</strong></td><td>Apre lo Studio di stile</td></tr>
+    <tr><td><strong>Notifiche</strong></td><td>Quali avvisi ricevere, nell'app e per email, e i dispositivi collegati</td></tr>
+    <tr><td><strong>Documenti</strong></td><td>I tuoi attestati con le scadenze</td></tr>
+    <tr><td><strong>Buste paga · Suite</strong></td><td>Quelle ricevute: la prima apertura registra la presa visione</td></tr>
   </table></div>
+  <div class="sec-h3">Studio di stile</div>
+  <p>Si apre dalla tavolozza nella barra laterale o con i tasti G S. Ogni scelta si vede e si salva subito. In tutti i piani: tema chiaro o scuro, grandezza del testo, densità, animazioni, suoni, menu, preferiti e pagina iniziale. Con Suite e Multi-sala anche colori, copertina, sfondo, forme e carattere. «Ripristina» torna allo stile della sala.</p>
+</div>
+
+<div class="section" id="push">
+  <h2 class="sec-h2">Notifiche</h2>
+  <p class="sec-lead">Avvisi nell'app e, dal piano Pro, sul telefono e sul computer.</p>
+
+  <div class="steps">
+    <div class="step"><div class="step-n">1</div><div><div class="step-t">Apri Il mio spazio → Notifiche</div><div class="step-d">Attiva le notifiche su questo dispositivo e accetta la richiesta del browser. Su iPhone l'app deve essere installata sulla schermata Home.</div></div></div>
+    <div class="step"><div class="step-n">2</div><div><div class="step-t">Scegli cosa ricevere</div><div class="step-d">Ogni tipo si accende e si spegne: turni assegnati o cambiati, versamenti da confermare e confermati, scostamenti, incasso basso, assistenze nuove o ferme, scorte e ordini del bar, buste paga, chat.</div></div></div>
+  </div>
+  <p>La campanella raccoglie gli ultimi avvisi: sul computer è in alto a destra, sul telefono nel menu della tua foto. Le soglie si decidono in Impostazioni → Notifiche.</p>
 </div>
 
 <div class="section" id="impostazioni">
-  <div class="sec-h2"><span class="sec-num">15</span> Impostazioni</div>
-  <p class="sec-lead">Accessibili solo al responsabile. <strong>Impostazioni</strong> nel menu del profilo o nella barra laterale. Ogni sezione ha le sue schede in cima, come «Sala e aspetto», sul computer e sul telefono.</p>
+  <h2 class="sec-h2">Impostazioni</h2>
+  <p class="sec-lead">Per il responsabile. Ogni sezione ha le sue schede in cima.</p>
 
   <div class="tbl-wrap"><table>
-    <tr><th>Gruppo</th><th>Sezioni</th></tr>
-    <tr><td><strong>La sala</strong></td><td>Sala e aspetto (nome, logo, colore, stile, pagina di accesso) · Turni (orari e chiusura, compenso) · Cassa giornaliera (telefono, campi e controlli, metodi di pagamento, riepilogo di chiusura, cose da fare sempre, guida di chiusura) · Versamenti (chi versa e conferma, modi, conto di partenza) · Musica (Sonos o Web radio) · Assistenza tecnica</td></tr>
-    <tr><td><strong>Persone</strong></td><td>Permessi (operatori, revisori) · Notifiche e avvisi (push, avvisi automatici, incasso VLT basso)</td></tr>
-    <tr><td><strong>Funzionalità</strong></td><td>Moduli (assistenze, documenti, contatti, anagrafica, prestiti, LUL, bar)</td></tr>
-    <tr><td><strong>Account</strong></td><td>Piano e licenza (piano, portale clienti) · Sicurezza (verifica in due passaggi) · Sistema (versione e backup, spazio, fuso orario, registro attività, email)</td></tr>
+    <tr><th>Sezione</th><th>Cosa si decide</th></tr>
+    <tr><td><strong>Sala e aspetto</strong></td><td>Nome, logo, contatti, lingua. Con Suite anche colore, aspetto iniziale per tutti e pagina di accesso</td></tr>
+    <tr><td><strong>Turni</strong></td><td>Ogni turno a sé o progressivi, presenze, compenso</td></tr>
+    <tr><td><strong>Cassa giornaliera</strong></td><td>Cosa si usa dal telefono, fondo cassa, monete e arrotondamenti, campi, metodi di pagamento, riepilogo di chiusura, cose da fare, guida di chiusura</td></tr>
+    <tr><td><strong>Versamenti</strong></td><td>A importo o a giornata, chi versa e chi conferma, modi, conto di partenza</td></tr>
+    <tr><td><strong>Musica</strong></td><td>Niente, SONOS o Web radio</td></tr>
+    <tr><td><strong>Assistenza</strong></td><td>L'indirizzo del tecnico</td></tr>
+    <tr><td><strong>Permessi</strong></td><td>Cosa possono fare operatori e revisori</td></tr>
+    <tr><td><strong>Notifiche</strong></td><td>Avvisi automatici e soglie</td></tr>
+    <tr><td><strong>Moduli, Piano, Sicurezza, Sistema</strong></td><td>Solo l'amministratore</td></tr>
   </table></div>
-  <p>Utenti e macchine si gestiscono da <strong>Admin → Utenti</strong> e <strong>Admin → Macchine</strong>.</p>
+  <div class="sec-h3">Utenti</div>
+  <p><strong>Admin → Utenti</strong>. Creando un utente con l'email riceve il collegamento per scegliere la password. Dal menu ⋯: permessi, ruolo, gestore del bar, sale, lingua, «Azzera verifica in due passaggi» se ha perso il telefono. Il piano Essenziale arriva a 4 utenti attivi.</p>
+  <div class="sec-h3">Buste paga (Suite)</div>
+  <p>Carica il PDF del LUL: l'app riconosce i codici fiscali, divide le buste e le invia a ciascuno. Il codice fiscale si scrive in Utenti. Lo storico mostra chi ha preso visione e quando.</p>
+  <div class="sec-h3">Più sale</div>
+  <p>Con Multi-sala ogni sala ha cassa, macchine, turni e impostazioni proprie. Si passa da una all'altra dal nome della sala in cima al menu; la panoramica le mette a confronto.</p>
 </div>
 
-<!-- 15. SONOS -->
 <div class="section" id="sonos">
-  <div class="sec-h2"><span class="sec-num">16</span> SONOS</div>
-  <p class="sec-lead">Controllo musica SONOS sulla LAN della sala. <strong>Sala → SONOS</strong> (Piano Suite).</p>
+  <h2 class="sec-h2">Musica</h2>
+  <p class="sec-lead">Un solo lettore per la sala, a scelta in <strong>Impostazioni → Musica</strong> (Suite).</p>
 
-  <p>Richiede uno speaker SONOS sulla stessa rete del server e l'IP del coordinator configurato in Impostazioni. Comandi: play, pausa, traccia precedente/successiva, volume. La copertina dell'album viene mostrata tramite proxy interno.</p>
+  <p><strong>SONOS</strong>: colleghi l'account Sonos della sala, scegli l'altoparlante e comandi musica, volume e preferiti dall'app, da qualunque posto.</p>
+  <span id="radio"></span>
+  <p><strong>Web radio</strong>: stazioni italiane e internazionali già pronte, più quelle che aggiungi tu, una per riga: nome | indirizzo dello stream. Spazio avvia e ferma, le frecce cambiano stazione. La musica continua mentre cambi pagina.</p>
 </div>
 
-<!-- 16. RADIO -->
-<div class="section" id="radio">
-  <div class="sec-h2"><span class="sec-num">17</span> Web Radio</div>
-  <p class="sec-lead">Player radio streaming integrato. <strong>Sala → Radio</strong> (Piano Suite).</p>
-
-  <p>Stazioni predefinite: RAI Radio 1/2/3, Radio DeeJay, m2o, Radio 105, Virgin Radio Italy. Il responsabile può aggiungere stazioni personalizzate in Impostazioni → Moduli.</p>
-  <p>Shortcut tastiera: <code>Spazio</code> play/pausa · <code>←</code> stazione precedente · <code>→</code> stazione successiva. La stazione e il volume vengono ricordati al prossimo accesso.</p>
-</div>
-
-<!-- 17. SICUREZZA -->
 <div class="section" id="sicurezza">
-  <div class="sec-h2"><span class="sec-num">18</span> Sicurezza, backup e aggiornamenti</div>
-  <p class="sec-lead">Come vengono protetti i tuoi dati e le tue operazioni.</p>
+  <h2 class="sec-h2">Sicurezza, backup e aggiornamenti</h2>
+  <p class="sec-lead">Come sono protetti i dati della sala.</p>
 
   <div class="tbl-wrap"><table>
-    <tr><th>Aspetto</th><th>Come funziona</th></tr>
-    <tr><td>Audit log</td><td>Ogni operazione di scrittura è registrata con utente, data e IP</td></tr>
-    <tr><td>Sessione</td><td>Scade automaticamente dopo 2 ore di inattività</td></tr>
-    <tr><td>Resta connesso</td><td>Token SHA-256 per dispositivo, rolling 30 giorni, HttpOnly/Secure</td></tr>
-    <tr><td>Credenziali</td><td>Non condividere: ogni operatore deve avere il proprio account</td></tr>
-    <tr><td>Esportazione dati</td><td>I dati sono tuoi, esportabili in qualsiasi momento in CSV o Excel</td></tr>
-    <tr><td>Verifica in due passaggi</td><td>Responsabili e revisori, dopo la password, inseriscono un codice ricevuto via email (Impostazioni → Sistema). Sui dispositivi attendibili non viene richiesto per 30 giorni</td></tr>
-    <tr><td>Tentativi sbagliati</td><td>Dopo 5 errori dallo stesso dispositivo, o 10 sullo stesso utente, l'accesso si blocca per 15 minuti</td></tr>
-    <tr><td>Backup</td><td>Copia completa del database ogni settimana, in automatico; manuale, scaricabile e ripristinabile da Admin → Backup</td></tr>
+    <tr><th>Cosa</th><th>Come funziona</th></tr>
+    <tr><td><strong>Password</strong></td><td>Almeno 12 caratteri con maiuscola, minuscola, numero e simbolo; quelle troppo comuni o comparse in violazioni note vengono rifiutate</td></tr>
+    <tr><td><strong>Due passaggi</strong></td><td>Obbligatoria per responsabili e amministratori, con app e codici di riserva</td></tr>
+    <tr><td><strong>Accessi attivi</strong></td><td>Nel Profilo vedi i dispositivi collegati e li scolleghi, uno o tutti</td></tr>
+    <tr><td><strong>Tentativi sbagliati</strong></td><td>Dopo 5 errori dalla stessa rete, o 10 sullo stesso utente, l'accesso si ferma per 15 minuti</td></tr>
+    <tr><td><strong>Registro attività</strong></td><td>Chi ha fatto cosa e quando</td></tr>
+    <tr><td><strong>Backup</strong></td><td>Copia del database ogni settimana, da sola; Admin → Backup per farne una, scaricarla o ripristinarla. I file caricati non sono nel backup</td></tr>
   </table></div>
-
   <div class="sec-h3">Aggiornare l'app</div>
-  <p>Quando esce una nuova versione la trovi in <strong>Admin → Aggiornamenti</strong> (o Impostazioni → Sistema). <strong>Aggiorna ora</strong> salva prima il database e i file attuali, poi installa la versione controllando ogni file: in caso di problemi, <strong>Versioni precedenti → Ripristina</strong> riporta l'app com'era. Se hai ricevuto un pacchetto <code>.zip</code> dal supporto, caricalo nella stessa pagina con <strong>Installa da un file</strong>: non serve l'FTP.</p>
-
-  <div class="sec-h3">Avvisi automatici</div>
-  <p>Il responsabile riceve un avviso (campanella e, se attive, notifiche push) quando la cassa di un turno non quadra oltre la soglia, quando un prodotto del bar scende sotto la scorta minima e quando un ticket di assistenza resta aperto troppi giorni. Le soglie si impostano in Impostazioni → Notifiche; ognuno può disattivare i singoli avvisi da Il mio spazio → Notifiche.</p>
+  <p>Lo fa l'amministratore da <strong>Admin → Aggiornamenti</strong> con <strong>Aggiorna ora</strong>: prima salva database e file, poi installa e controlla. Se qualcosa non va, «Ripristina» riporta la versione precedente.</p>
 </div>
 
-<!-- 18. PROBLEMI COMUNI -->
 <div class="section" id="problemi">
-  <div class="sec-h2"><span class="sec-num">19</span> Problemi comuni</div>
-  <p class="sec-lead">Soluzioni rapide per i problemi più frequenti.</p>
+  <h2 class="sec-h2">Problemi comuni</h2>
+  <p class="sec-lead">Le soluzioni rapide.</p>
 
-  <div class="sec-h3">"La giornata di ieri risulta ancora aperta"</div>
-  <p>Nell'header della cassa compare un avviso arancione. Clicca "Chiudi giornata precedente" (richiede ruolo responsabile) o contatta il responsabile.</p>
-
-  <div class="sec-h3">"I dati del form sono spariti"</div>
-  <p>L'app salva automaticamente ogni 500 ms. Chiudi e riapri la stessa pagina: i dati vengono ripristinati. Se il problema persiste, contatta il responsabile.</p>
-
-  <div class="sec-h3">"Le notifiche non arrivano"</div>
-  <div class="steps">
-    <div class="step"><div class="step-n">1</div><div><div class="step-t">Controlla il permesso nel browser</div><div class="step-d">Impostazioni browser → Notifiche → URL dell'app → Consenti.</div></div></div>
-    <div class="step"><div class="step-n">2</div><div><div class="step-t">Verifica la registrazione dispositivo</div><div class="step-d">Il mio spazio → Notifiche → il tuo dispositivo deve essere in lista.</div></div></div>
-    <div class="step"><div class="step-n">3</div><div><div class="step-t">iOS: installa come PWA</div><div class="step-d">Su iPhone le notifiche push richiedono che l'app sia installata dalla schermata Home.</div></div></div>
-  </div>
-
-  <div class="sec-h3">"Non riesco ad accedere"</div>
-  <p>Verifica di usare lo <strong>username</strong> (non l'email). Clicca "Password dimenticata?" per il reset. Se il tuo account è stato disattivato, contatta il responsabile.</p>
-
-  <div class="callout info">
-    <span class="callout-ico">📧</span>
-    <p>Per qualsiasi problema non risolto: <strong>info@gesthallsuite.it</strong>. Risposta entro 24–48 ore lavorative (Piano Suite: 8 ore).</p>
-  </div>
+  <div class="sec-h3">Una giornata vecchia è ancora aperta</div>
+  <p>Vai in <strong>Chiusure</strong>: è in cima. Quelle più vecchie di un mese si chiudono tutte insieme, senza email.</p>
+  <div class="sec-h3">Devo correggere una giornata chiusa</div>
+  <p>Il responsabile la riapre da Chiusure, corregge la cassa e la richiude.</p>
+  <div class="sec-h3">Ho cancellato o cambiato dei valori per sbaglio</div>
+  <p>Menu ⋯ del turno → Cronologia: scegli il salvataggio giusto, <strong>Ripristina</strong> e poi Salva.</p>
+  <div class="sec-h3">Ho chiuso la pagina senza salvare</div>
+  <p>Riaprila dallo stesso dispositivo: i valori non salvati tornano al loro posto e in alto compare «Non salvato». Premi Salva.</p>
+  <div class="sec-h3">Le notifiche non arrivano</div>
+  <p>Controlla che il browser le permetta, che il dispositivo sia nell'elenco di Il mio spazio → Notifiche e che il tipo di avviso sia acceso. Su iPhone l'app va aperta dalla schermata Home.</p>
+  <div class="sec-h3">Non riesco ad accedere</div>
+  <p>Usa lo <strong>username</strong>, non l'email. «Password dimenticata?» manda un collegamento valido un'ora. Se hai perso il telefono dei codici, usa un codice di riserva o chiedi di azzerare la verifica.</p>
+  <div class="sec-h3">L'app dice che è in sola lettura</div>
+  <p>La licenza o la prova è scaduta: i dati restano consultabili, per riprendere scrivi a info@gesthallsuite.it.</p>
 </div>
 
 <div class="doc-footer">
-  GestHall Suite &nbsp;·&nbsp; Guida Utente v1.0 &nbsp;·&nbsp; Luglio 2026<br>
+  GestHall Suite &nbsp;·&nbsp; Guida utente · versione 4.32 · Dicembre 2026<br>
   <a href="/">gesthallsuite.it</a>
 </div>
 

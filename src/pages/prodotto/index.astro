@@ -33,6 +33,24 @@ import { aree, ICONE } from '../../data/aree';
   </div>
 </section>
 
+<section class="section">
+  <div class="container">
+    <div class="split rev reveal">
+      <div>
+        <span class="eyebrow">Come si usa</span>
+        <h2>Una grafica sola, dalla cassa al bar.</h2>
+        <p class="lead">Chi impara una pagina le conosce tutte: titolo in alto, azioni sempre nello stesso posto, dettagli che si aprono di lato. Sul telefono diventa un'app, con la barra in basso e i gesti.</p>
+        <ul class="checks">
+          <li><strong>Chiaro o scuro</strong>, con il testo più grande per chi lavora con poca luce.</li>
+          <li><strong>Cerca con Ctrl K</strong>: pagine, azioni e domande a Quadra, l'assistente.</li>
+          <li><strong>Moduli accesi e spenti</strong> dalle impostazioni: nel menu resta solo quello che usi.</li>
+        </ul>
+      </div>
+      <Shot src="dashboard-scuro" alt="La dashboard di GestHall Suite con il tema scuro" />
+    </div>
+  </div>
+</section>
+
 <section class="section section-alt">
   <div class="container">
     <div class="section-head">
@@ -54,8 +72,8 @@ import { aree, ICONE } from '../../data/aree';
 
 <style>
 .ov { display: grid; gap: 24px }
-.ov-row { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(24px, 5vw, 64px); align-items: center; padding: clamp(24px, 4vw, 40px); background: var(--surface); border: 1px solid var(--border); border-radius: 24px; transition: border-color .18s, box-shadow .18s }
-.ov-row:hover { border-color: var(--accent-line); box-shadow: var(--sh-2) }
+.ov-row { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(24px, 5vw, 64px); align-items: center; padding: clamp(24px, 4vw, 40px); background: var(--surface); border-radius: 28px; box-shadow: var(--sh-1); transition: box-shadow .18s }
+.ov-row:hover { box-shadow: var(--sh-2) }
 .ov-row.rev .ov-text { order: 2 }
 .ov-row h2 { font-size: clamp(24px, 3vw, 32px); margin-bottom: 10px }
 .ov-row .lead { font-size: 16.5px; margin-bottom: 18px }

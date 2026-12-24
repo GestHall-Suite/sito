@@ -39,7 +39,7 @@ import { piani, eur } from '../data/piani';
     </div>
     <div class="grid g3">
       <div class="card reveal"><div class="icon" set:html={ICONE.server}></div><h3>Stato delle installazioni</h3><p>Licenze in scadenza nei prossimi giorni, sale silenziose da troppo tempo, installazioni ancora da aggiornare: lo vedi prima che te lo dica il cliente.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.chiave}></div><h3>Accesso di assistenza</h3><p>Entri nell'app del cliente con un link firmato valido 15 minuti, senza conoscere le sue password. Ogni accesso resta nel registro attività della sala.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.chiave}></div><h3>Accesso di assistenza</h3><p>Entri nell'app del cliente con un link firmato che dura 5 minuti e vale una volta sola, senza conoscere le sue password. Ogni accesso resta nel registro attività della sala.</p></div>
       <div class="card reveal"><div class="icon" set:html={ICONE.euro}></div><h3>Piani e richieste</h3><p>Il cliente chiede il cambio di piano dall'app; la richiesta arriva al pannello e, una volta approvata, la licenza si aggiorna da sola.</p></div>
       <div class="card reveal"><div class="icon" set:html={ICONE.aggiorna}></div><h3>Aggiornamenti centralizzati</h3><p>Ogni nuova versione è verificata da test automatici e proposta a tutte le sale, che la installano con un clic e possono tornare indietro.</p></div>
       <div class="card reveal"><div class="icon" set:html={ICONE.marchio}></div><h3>Il marchio del cliente</h3><p>Con il piano Suite l'app mostra logo e colori della sala, anche nelle email e nell'icona sul telefono degli operatori.</p></div>
@@ -97,5 +97,5 @@ import { piani, eur } from '../data/piani';
 </Layout>
 
 <style>
-.step-n { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--text); color: var(--bg); font-weight: 700; margin-bottom: 16px }
+.step-n { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--text); color: var(--bg); font-weight: 700; margin-bottom: 16px }
 </style>
