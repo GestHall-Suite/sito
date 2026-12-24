@@ -1,6 +1,122 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "releases": [
+  {
+   "version": "4.34.0",
+   "date": "2026-12-24",
+   "title": "Quadra saluta e reagisce",
+   "summary": "Il volto di Quadra è in rilievo, con la forma del marchio: saluta alla prima apertura del giorno, segue con lo sguardo e reagisce alle risposte.",
+   "highlights": [
+    "Il volto di Quadra in 3D, più grande nella dashboard e nella chat",
+    "Un saluto alla prima apertura del giorno, con il tuo nome",
+    "Quadra segue con lo sguardo e reagisce alle risposte"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Alla prima apertura del giorno Quadra si compone e saluta; la chat vuota si apre con il tuo nome",
+      "Quadra segue con lo sguardo il mouse, il tocco e ciò che scrivi, e reagisce quando risponde o quando ci sono cose da guardare"
+     ]
+    },
+    {
+     "title": "Migliorie",
+     "items": [
+      "Volto in rilievo con i due angoli del marchio, senza sfondo",
+      "Con «Animazioni ridotte» Quadra resta ferma"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Quadra says hello and reacts",
+    "highlights": [
+     "Quadra's face in 3D, larger in the dashboard and in the chat",
+     "A greeting the first time you open the app each day, with your name",
+     "Quadra follows you with its eyes and reacts to answers"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "The first time you open the app each day Quadra comes together and greets you; an empty chat opens with your name",
+       "Quadra's eyes follow the mouse, your touch and what you type, and it reacts when it answers or when something needs your attention"
+      ]
+     },
+     {
+      "title": "Improvements",
+      "items": [
+       "A raised face made of the two corners of the logo, with no background",
+       "With “Reduced animations” Quadra stays still"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "version": "4.33.0",
+   "date": "2026-12-24",
+   "title": "Quadra, l'assistente della sala",
+   "summary": "Quadra ha un volto e risponde con i numeri della sala, calcolati dentro l'app e mai inviati all'AI. Sul telefono titolo e foto del profilo stanno sulla stessa riga.",
+   "highlights": [
+    "Chiedi a Quadra come va l'incasso, quali VLT rendono di più o se la cassa quadra",
+    "I numeri li calcola l'app e non vengono inviati all'AI",
+    "Telefono: titolo grande e foto del profilo sulla stessa riga"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Quadra risponde sui numeri della sala: incasso VLT con il confronto, piattaforme, macchine, giorni della settimana, quadratura della cassa, contanti, bar, turni e cose da guardare",
+      "Ogni ruolo riceve solo i dati che vede già nelle pagine",
+      "Domande pronte nella chat e nella dashboard, e un volto che cambia espressione"
+     ]
+    },
+    {
+     "title": "Migliorie",
+     "items": [
+      "La conversazione con Quadra è divisa per persona e per sala e si cancella uscendo",
+      "Telefono: la barra in alto ha il titolo grande e la foto del profilo sulla stessa riga e si rimpicciolisce scorrendo, così ogni pagina ha più spazio"
+     ]
+    },
+    {
+     "title": "Correzioni",
+     "items": [
+      "Telefono: la foto del profilo non è più ovale"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Quadra, the hall's assistant",
+    "highlights": [
+     "Ask Quadra how takings are going, which VLTs earn the most or whether the cash balances",
+     "The app works out the figures and never sends them to the AI",
+     "Phone: large title and profile photo on the same row"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Quadra answers about the hall's figures: VLT takings with a comparison, platforms, machines, days of the week, cash balance, cash on hand, bar, shifts and things that need attention",
+       "Each role only gets the data it already sees on its pages",
+       "Ready-made questions in the chat and the dashboard, and a face that changes expression"
+      ]
+     },
+     {
+      "title": "Improvements",
+      "items": [
+       "The conversation with Quadra is separate for each person and hall, and is deleted when you log out",
+       "Phone: the top bar has the large title and the profile photo on the same row and shrinks as you scroll, so every page has more room"
+      ]
+     },
+     {
+      "title": "Fixes",
+      "items": [
+       "Phone: the profile photo is no longer oval"
+      ]
+     }
+    ]
+   }
+  },
   {
    "version": "4.32.0",
    "date": "2026-12-23",
