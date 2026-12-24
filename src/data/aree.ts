@@ -36,32 +36,37 @@ export const ICONE = {
   euro: ic('<path d="M17 6.5A7 7 0 1 0 17 17.5"/><path d="M4 10h9M4 14h9"/>'),
   marchio: ic('<circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18M3.5 9h17M3.5 15h17"/>'),
   server: ic('<rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/>'),
+  carta: ic('<rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M2 10h20M6 15h4"/>'),
+  storia: ic('<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/>'),
+  pannello: ic('<rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M14 4v16"/>'),
+  cerca: ic('<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>'),
+  stile: ic('<path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 2-2 0-1.3-1-1.600-1-2.700 0-.8.700-1.3 1.500-1.3H17a4 4 0 0 0 4-4c0-4.500-4-8-9-8z"/><path d="M7.5 11h.01M10.500 7.5h.01M15 7.800h.01"/>'),
   freccia: ic('<path d="M5 12h14M13 6l6 6-6 6"/>'),
 };
 
 export const aree: Area[] = [
   {
-    slug: 'cassa-e-turni', nome: 'Cassa e turni', breve: 'Giornaliero, scassettamenti, versamento firmato',
+    slug: 'cassa-e-turni', nome: 'Cassa e turni', breve: 'Cassa, chiusure, versamenti, cassaforte',
     titolo: 'La cassa di ogni turno, chiusa senza sorprese.',
-    sintesi: 'Scassettamenti VLT, refill AWP, ticket, bancomat e contanti per taglio: il giornaliero calcola cassetto, versamento e scostamento mentre scrivi, turno per turno.',
+    sintesi: 'Scassettamenti VLT, refill AWP, ticket, bancomat e contanti per taglio: l\'esito della cassa si aggiorna mentre scrivi. La sera la chiusura è guidata e il riepilogo parte in PDF.',
     icon: ICONE.cassa, shot: 'giornaliero',
   },
   {
     slug: 'report', nome: 'Report e numeri', breve: 'Dashboard, mensile, commercialista',
     titolo: 'I numeri veri della sala, senza rifare i conti.',
-    sintesi: 'Incassi per giorno, macchina e piattaforma calcolati sul turno di chiusura. Dashboard in tempo reale, report fino all\'anno, export pronto per il commercialista.',
+    sintesi: 'Incassi per giorno, macchina e piattaforma calcolati sul turno di chiusura. Dashboard che si aggiorna da sola, report fino all\'anno, export pronto per il commercialista.',
     icon: ICONE.report, shot: 'mensile',
   },
   {
-    slug: 'sala', nome: 'Sala e personale', breve: 'Turni, assistenze, chat, documenti, LUL',
+    slug: 'sala', nome: 'Sala e personale', breve: 'Turni, assistenze, email, chat, documenti',
     titolo: 'Il lavoro di tutti, organizzato in un posto solo.',
-    sintesi: 'Calendario turni con le ore effettive, ticket assistenza con foto del guasto, chat della sala, documenti da scrivere e stampare, buste paga digitali: quello che oggi passa da WhatsApp e bacheche.',
+    sintesi: 'Calendario turni con le ore effettive, assistenze con foto e solleciti, email e chat della sala, documenti, buste paga digitali: quello che oggi passa da WhatsApp e bacheche.',
     icon: ICONE.sala, shot: 'turni',
   },
   {
-    slug: 'bar-e-clienti', nome: 'Bar e clienti', breve: 'Banco, magazzino, spese, ordini, prestiti',
+    slug: 'bar-e-clienti', nome: 'Bar e clienti', breve: 'Banco, menu, magazzino, ordini, prestiti',
     titolo: 'Il bar con il suo magazzino, i clienti con il loro storico.',
-    sintesi: 'Vendite al banco in due tocchi, giacenze e scorte, spese e fatture, ordini ai fornitori, menu stampabile, chiusura del registratore. E l\'anagrafica dei clienti abituali con i loro prestiti.',
+    sintesi: 'Un banco che funziona come una cassa, ricette e scorte, spese e fatture, ordini ai fornitori, menu da stampare e online con il QR. E l\'anagrafica dei clienti abituali con i loro prestiti.',
     icon: ICONE.bar, shot: 'bar',
   },
   {

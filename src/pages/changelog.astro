@@ -81,7 +81,7 @@ const fmt = (d, l = 'it-IT') => new Date(d + 'T12:00:00').toLocaleDateString(l, 
 <style>
 .cl-body { padding: 0 0 clamp(60px, 8vw, 100px) }
 .cl-feed { display: grid; gap: 16px; max-width: 860px }
-.cl-entry { background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-l); padding: clamp(20px, 3vw, 28px) }
+.cl-entry { background: var(--surface); box-shadow: var(--sh-1); border-radius: var(--r-l); padding: clamp(20px, 3vw, 28px) }
 .cl-entry-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 16px }
 .cl-ver { font-variant-numeric: tabular-nums; font-size: 22px; font-weight: 700; letter-spacing: -.02em }
 .cl-ver:hover { color: var(--accent-ink) }
@@ -93,7 +93,7 @@ const fmt = (d, l = 'it-IT') => new Date(d + 'T12:00:00').toLocaleDateString(l, 
 .cl-group { display: grid; gap: 10px }
 .cl-badge { justify-self: start; font-size: 11.5px; font-weight: 400; padding: 3px 10px; border-radius: 6px }
 .cl-badge-add { background: var(--accent-weak); color: var(--accent-ink) }
-.cl-badge-change { background: var(--surface-2); color: var(--text); border: 1px solid var(--border) }
+.cl-badge-change { background: var(--soft); color: var(--text) }
 .cl-badge-fix { background: var(--amber-weak); color: var(--amber) }
 .cl-list { display: grid; gap: 8px }
 .cl-list li { position: relative; padding-left: 18px; color: var(--muted); font-size: 15.5px }

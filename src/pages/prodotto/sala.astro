@@ -4,7 +4,7 @@ import Shot from '../../components/Shot.astro';
 import Phone from '../../components/Phone.astro';
 import { ICONE } from '../../data/aree';
 ---
-<AreaLayout slug="sala" alt="Calendario mensile dei turni con operatori assegnati e turni da coprire" description="Turni del personale, ticket di assistenza per macchina, chat della sala, documenti da scrivere e stampare e buste paga digitali (LUL) per sale giochi.">
+<AreaLayout slug="sala" alt="Calendario mensile dei turni con operatori assegnati e turni da coprire" description="Turni del personale con ore effettive, assistenze per macchina con foto e solleciti, email e chat della sala, mappa, documenti e buste paga digitali (LUL) per sale giochi.">
 
 <section class="section">
   <div class="container">
@@ -12,14 +12,13 @@ import { ICONE } from '../../data/aree';
       <div>
         <span class="eyebrow">Calendario turni</span>
         <h2>I turni del mese, senza il gruppo WhatsApp.</h2>
-        <p class="lead">Vista mese, elenco o riepilogo ore. I turni scoperti saltano all'occhio, gli operatori prendono quelli liberi dal telefono e il responsabile assegna il resto. In alto: il turno in corso, il tuo prossimo turno e quelli da coprire.</p>
+        <p class="lead">Giorno, settimana, mese o anno. I turni scoperti saltano all'occhio, gli operatori prendono quelli liberi dal telefono e il responsabile assegna il resto.</p>
         <ul class="checks">
-          <li><strong>Modelli per giorno della settimana</strong>, con giorni speciali personalizzabili.</li>
+          <li><strong>Modelli di turno</strong>: prepari una volta come si divide la giornata e il calendario si riempie da solo.</li>
           <li><strong>Pianifica</strong>: tocchi una persona e poi i suoi turni; sul computer trascini per assegnare o scambiare.</li>
-          <li><strong>Filtri</strong> per i miei turni, quelli dei colleghi o quelli liberi.</li>
-          <li><strong>Inizia e Termina turno</strong>: un solo pulsante nella dashboard, nei Turni e nel giornaliero; apre la cassa giusta e conta le ore effettive di ognuno.</li>
-          <li><strong>Le mie ore</strong>: ogni turno del mese in Il mio spazio, con l'orario correggibile; se ci si dimentica di terminare, la volta dopo l'app chiede a che ora si è finito.</li>
-          <li><strong>Permessi</strong>: decidi se gli operatori possono prendere o lasciare turni.</li>
+          <li><strong>Da Excel</strong>: scarichi il modello, anche già compilato con il mese, e lo ricarichi con l'anteprima.</li>
+          <li><strong>Inizia e Termina turno</strong>: un solo pulsante conta le ore effettive di ognuno. Se ci si dimentica di terminare, la volta dopo l'app chiede a che ora si è finito.</li>
+          <li><strong>Permessi</strong>: decidi se gli operatori possono organizzare i turni o solo togliersi dai propri.</li>
         </ul>
       </div>
       <div class="center-phone"><Phone src="m-turni" alt="Turni in elenco su telefono con il giorno di oggi in evidenza" /></div>
@@ -31,30 +30,30 @@ import { ICONE } from '../../data/aree';
   <div class="container">
     <div class="split rev reveal">
       <div>
-        <span class="eyebrow">Ticket assistenza · Pro</span>
-        <h2>Ogni guasto ha un numero, uno stato e una storia.</h2>
-        <p class="lead">Apri il ticket dalla macchina, anche scansionando il QR attaccato al mobile. Il centro assistenza riceve l'email con modello, seriale e codici; tu segui lo stato fino alla risoluzione e stampi il cartello «fuori servizio».</p>
+        <span class="eyebrow">Email della sala · Pro</span>
+        <h2>La posta della sala, dove lavora la sala.</h2>
+        <p class="lead">Colleghi la casella una volta (Gmail, Aruba, PEC, Libero, iCloud o il vostro server) e scegli chi la usa. Si legge, si risponde, si inoltra e si allegano file senza uscire dall'app.</p>
         <ul class="checks">
-          <li><strong>Aperto, in carico, risolto</strong>, con il numero del ticket del fornitore.</li>
-          <li><strong>Foto del guasto</strong> allegata al ticket, anche dal QR della macchina, e visibile nel dettaglio.</li>
-          <li><strong>Avviso automatico</strong> per i ticket fermi da troppi giorni.</li>
-          <li><strong>Storico per macchina</strong>: guasti e incassi nella stessa scheda.</li>
+          <li><strong>Come un'app di posta</strong> sul telefono: cartelle, gesti sulle righe, scrittura a schermo intero.</li>
+          <li><strong>Non lette nel menu</strong>, ricerca e firma della sala, anche in HTML.</li>
+          <li><strong>Immagini esterne bloccate</strong> finché non le chiedi tu.</li>
         </ul>
       </div>
-      <Shot src="ticket" alt="Elenco dei ticket di assistenza con stato, macchina, problema e operatore" />
+      <Shot src="email" alt="L'email della sala con cartelle, elenco dei messaggi e un messaggio aperto" />
     </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
     <div class="split reveal">
       <div>
-        <span class="eyebrow">Chat della sala · Suite</span>
-        <h2>Le comunicazioni di lavoro restano al lavoro.</h2>
-        <p class="lead">Una chat di sala e i messaggi diretti tra colleghi, con foto, emoji, messaggi vocali e file come PDF, Word ed Excel. Documenti, contatti, ticket e turni si mandano in chat da dove sono, e ogni messaggio si inoltra. Fuori dal telefono personale, dentro il gestionale e solo per chi lavora con te.</p>
+        <span class="eyebrow">Assistenze · Pro</span>
+        <h2>Ogni guasto ha un numero, uno stato e una storia.</h2>
+        <p class="lead">Apri il ticket dalla macchina, anche inquadrando il QR sul mobile. Il centro assistenza riceve l'email con modello, seriale e codici; tu segui tutto fino alla risoluzione.</p>
+        <ul class="checks">
+          <li><strong>Solleciti</strong>: scrivi due righe e il tecnico riceve di nuovo l'email, con la data di apertura e il numero del ticket.</li>
+          <li><strong>Cronologia</strong>: apertura, note, solleciti e cambi di stato, con chi e quando.</li>
+          <li><strong>Foto del guasto</strong> e cartello «fuori servizio» da stampare.</li>
+          <li><strong>Avviso automatico</strong> per i ticket fermi da troppi giorni.</li>
+        </ul>
       </div>
-      <Shot src="chat" alt="Chat di sala con messaggi tra responsabile e operatori" />
+      <Shot src="pannello" alt="Un ticket aperto nel pannello laterale, accanto all'elenco delle assistenze" />
     </div>
   </div>
 </section>
@@ -63,38 +62,55 @@ import { ICONE } from '../../data/aree';
   <div class="container">
     <div class="split rev reveal">
       <div>
-        <span class="eyebrow">Il mio spazio</span>
-        <h2>Ogni operatore ha la sua app.</h2>
-        <p class="lead">Tutto ciò che è suo in un posto solo: turno in corso, calendario del mese con i suoi turni, ore previste ed effettive, profilo, notifiche e buste paga, a un tocco dalla sua foto in alto a destra. E le preferenze per lavorare comodi: pagina iniziale, dimensione del testo, voci della barra sul telefono.</p>
-        <ul class="checks">
-          <li><strong>Saluto contestuale</strong>: «Sei in turno fino alle 21 · prossimo turno sabato alle 15».</li>
-          <li><strong>Testo più grande</strong> con un tocco, per chi lavora in sala con poca luce.</li>
-          <li><strong>Le sue scorciatoie</strong>: cassa, turni, chat, bar o assistenze nella barra in basso.</li>
-          <li><strong>Studio di stile</strong>: tema chiaro o scuro, testo, menu e preferiti in tutti i piani; con Suite e Multi-sala anche temi pronti, colore principale, copertine (sfumature, mesh o una foto), sfondi, forme, carattere, emoji e soprannome, con anteprima dal vivo.</li>
-          <li><strong>Stile della sala</strong> (Suite e Multi-sala): il responsabile sceglie l'aspetto iniziale dell'app per tutti e personalizza la pagina di accesso con la copertina o una foto della sala, scheda in vetro e messaggio di benvenuto.</li>
-          <li><strong>Dashboard personale</strong>: le sue note, le sue scorciatoie e il suo obiettivo del mese.</li>
-        </ul>
+        <span class="eyebrow">Mappa della sala</span>
+        <h2>Le tue macchine, dove stanno davvero.</h2>
+        <p class="lead">Disegni la pianta con muri, cassa, bar e ingresso e posizioni le macchine trascinandole. In pianta o in 3D vedi le assistenze aperte e l'incasso degli ultimi 30 giorni di ogni VLT; tocchi una macchina e ne apri la scheda.</p>
       </div>
-      <div class="center-phone"><Phone src="m-mio" alt="Il mio spazio su telefono: saluto, prossimi turni con le ore e barra in basso" /></div>
+      <Shot src="mappa" alt="La mappa della sala in 3D con le VLT colorate in base all'incasso degli ultimi 30 giorni" />
+    </div>
+    <div class="split reveal">
+      <div>
+        <span class="eyebrow">Chat della sala · Suite</span>
+        <h2>Le comunicazioni di lavoro restano al lavoro.</h2>
+        <p class="lead">Una chat di sala, i gruppi e i messaggi diretti, con foto, vocali e file come PDF, Word ed Excel. Documenti, contatti, ticket e turni si mandano in chat da dove sono. Fuori dal telefono personale e solo per chi lavora con te.</p>
+      </div>
+      <Shot src="chat" alt="Chat di sala con messaggi tra responsabile e operatori" />
     </div>
   </div>
 </section>
 
 <section class="section section-alt">
   <div class="container">
+    <div class="split rev reveal">
+      <div>
+        <span class="eyebrow">Il mio spazio</span>
+        <h2>Ogni operatore ha la sua app.</h2>
+        <p class="lead">Turno in corso, calendario con i suoi turni, ore del mese, profilo, notifiche, documenti e buste paga: tutto ciò che è suo in un posto solo.</p>
+        <ul class="checks">
+          <li><strong>Le mie ore</strong>: ogni turno del mese, con l'orario che si può correggere.</li>
+          <li><strong>Studio di stile</strong>: tema chiaro o scuro, testo più grande, menu, preferiti e pagina iniziale in tutti i piani; con Suite e Multi-sala anche colori, copertine, sfondi e forme.</li>
+          <li><strong>Stile della sala · Suite</strong>: il responsabile sceglie l'aspetto iniziale per tutti e la pagina di accesso, con logo e foto.</li>
+          <li><strong>Italiano o inglese</strong>: ognuno sceglie la sua lingua, anche per email e notifiche.</li>
+        </ul>
+      </div>
+      <div class="center-phone"><Phone src="m-mio" alt="Il mio spazio su telefono" /></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
     <div class="section-head">
       <span class="eyebrow">Personale e organizzazione</span>
       <h2>Meno carta, meno dimenticanze.</h2>
     </div>
     <div class="grid g3">
-      <div class="card reveal"><div class="icon" set:html={ICONE.utenti}></div><h3>Ruoli chiari</h3><p>Operatore, responsabile e revisore: ognuno vede e fa solo quello che gli compete. Il revisore consulta documenti e contatti della sala e, se lo decidi, macchine e assistenze in sola lettura. Ogni modifica importante finisce nel registro attività.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.doc}></div><h3>Buste paga digitali · Suite</h3><p>Carichi il LUL in PDF: l'app riconosce i codici fiscali, divide le buste e le invia a ciascuno. La presa visione viene registrata con data e ora.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.doc}></div><h3>Documenti da scrivere · Pro</h3><p>Procedure, verbali, avvisi e liste di controllo si scrivono nell'app partendo da un modello e si stampano con un tocco. PDF e immagini si aprono senza uscire dall'app, anche dal telefono.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.doc}></div><h3>Documenti · Pro</h3><p>Procedure, licenze, manuali e moduli in cartelle, sempre a portata di operatore. Ogni persona ha anche la sua cartella per HACCP, formazione e sicurezza, con le scadenze.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.posta}></div><h3>Email della sala · Pro</h3><p>La casella della sala (Gmail, Aruba, PEC, Libero, iCloud o il vostro server) dentro l'app: leggi, rispondi, inoltri e alleghi file, anche dal telefono come un'app di posta. La colleghi una volta e scegli chi la usa.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.telefono}></div><h3>Contatti · Pro</h3><p>Tecnici, fornitori, concessionari e numeri utili della sala in una rubrica condivisa.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.campana}></div><h3>Musica in sala · Suite</h3><p>Web Radio con le stazioni italiane e le tue, oppure gli altoparlanti Sonos della sala: colleghi l'account Sonos una volta e li comandi dalla suite, con i tuoi preferiti, da qualunque posto.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.sala}></div><h3>Mappa della sala</h3><p>Disegni la pianta della sala con muri, cassa, bar e ingresso e posizioni le macchine trascinandole. In pianta o in vista 3D vedi a colpo d'occhio le assistenze aperte e l'incasso degli ultimi 30 giorni di ogni VLT; tocchi una macchina e ne apri la scheda.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.utenti}></div><h3>Ruoli chiari</h3><p>Amministratore, responsabile, revisore e operatore: ognuno vede e fa solo quello che gli compete. Ogni modifica importante finisce nel registro attività.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.euro}></div><h3>Buste paga digitali · Suite</h3><p>Carichi il LUL in PDF: l'app riconosce i codici fiscali, divide le buste e le invia a ciascuno. La presa visione viene registrata con data e ora.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.doc}></div><h3>Documenti · Pro</h3><p>Procedure, licenze, manuali e moduli in cartelle. Verbali e avvisi si scrivono nell'app da un modello e si stampano con un tocco; PDF e immagini si aprono accanto alla pagina.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.scudo}></div><h3>Documenti del personale · Pro</h3><p>Ogni persona ha la sua cartella per HACCP, formazione e sicurezza. Le scadenze in arrivo compaiono in «Da guardare».</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.telefono}></div><h3>Contatti · Pro</h3><p>Tecnici, fornitori, concessionari e numeri utili della sala in una rubrica condivisa. Dal telefono si chiama con un gesto.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.campana}></div><h3>Musica in sala · Suite</h3><p>Web Radio con le stazioni italiane e le tue, oppure gli altoparlanti Sonos: colleghi l'account una volta e li comandi dalla suite, da qualunque posto.</p></div>
     </div>
   </div>
 </section>

@@ -1,24 +1,25 @@
 ---
 import AreaLayout from '../../layouts/AreaLayout.astro';
+import Shot from '../../components/Shot.astro';
 import Phone from '../../components/Phone.astro';
 import { ICONE } from '../../data/aree';
 ---
-<AreaLayout slug="cassa-e-turni" alt="Il giornaliero di GestHall Suite con scostamento a zero, contanti per taglio e scassettamenti VLT" description="Cassa giornaliera per sale VLT e AWP: scassettamenti per macchina, ticket per piattaforma, contanti per taglio, versamento calcolato sul turno di chiusura e firmato da chi lo ritira.">
+<AreaLayout slug="cassa-e-turni" alt="La cassa giornaliera di GestHall Suite in quadra, con entrate, uscite e contanti in sala" description="Cassa giornaliera per sale VLT e AWP: scassettamenti per macchina, ticket per piattaforma, contanti per taglio, cassaforte, chiusure guidate con riepilogo in PDF e versamenti confermati da chi controlla.">
 
 <section class="section">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Il giornaliero</span>
-      <h2>Tutto quello che entra ed esce dal turno, in una schermata.</h2>
-      <p>Ogni voce ha il suo posto e ogni totale si aggiorna da solo. L'operatore non fa somme: controlla il semaforo e salva.</p>
+      <span class="eyebrow">La cassa del turno</span>
+      <h2>Tutto quello che entra ed esce, in una schermata.</h2>
+      <p>Ogni voce ha il suo posto e ogni totale si aggiorna da solo. L'operatore non fa somme: legge l'esito in alto e salva.</p>
     </div>
     <div class="grid g3">
-      <div class="card reveal"><div class="icon" set:html={ICONE.cassa}></div><h3>Scassettamenti VLT</h3><p>Macchina per macchina, raggruppati per piattaforma con il totale di ciascuna; ogni gruppo si può chiudere. Dal telefono, il «Giro macchine» mostra una VLT alla volta nell'ordine della sala con un tastierino grande, salva ogni importo da solo e avvisa se un importo è lontano dal solito. Accanto all'importo, se serve, la lettura del dump.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.euro}></div><h3>Contanti per taglio</h3><p>Pezzi per ogni banconota, monete a parte, fondo cassa del turno. Il totale contanti è sempre sotto gli occhi.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.ticket}></div><h3>Ticket e bancomat</h3><p>Ticket pagati per piattaforma, con il numero di ticket convalidati se lo vuoi registrare. Con una pistola per codici a barre leggi ogni ticket: scrivi solo l'importo e un ticket già pagato viene segnalato. Bancomat, differenze, rientri e seconda cassa.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.aggiorna}></div><h3>Refill AWP</h3><p>Ricariche delle AWP con numero macchina e ora: entrano nel cassetto del turno e nello storico della macchina.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.doc}></div><h3>Note e cose da fare</h3><p>Una bacheca per la giornata, uguale in ogni turno: note per i colleghi e cose da fare da spuntare, con chi e quando. Quello che non si fa passa al giorno dopo; apertura, chiusura e pulizie diventano liste che compaiono ogni giorno.</p></div>
-      <div class="card reveal"><div class="icon" set:html={ICONE.offline}></div><h3>Telefono e computer insieme</h3><p>Scassetti dal telefono mentre la cassa è aperta sul computer: ognuno salva la sua parte e l'altro si aggiorna da solo. Anche senza rete: le modifiche partono appena torna la connessione.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.cassa}></div><h3>Scassettamenti VLT e AWP</h3><p>Macchina per macchina, raggruppati per piattaforma con il totale di ciascuna. Accanto all'importo, se serve, la lettura del dump. Le AWP hanno i refill con macchina e ora e, se le scassettate, i loro importi.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.euro}></div><h3>Contanti per taglio</h3><p>Pezzi per ogni banconota e, se le contate, anche per ogni moneta. Il totale dei contanti in sala, cassetto più cassaforte, è sempre sotto gli occhi.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.ticket}></div><h3>Ticket pagati</h3><p>Per piattaforma, con il numero di ticket convalidati. Con una pistola per codici a barre leggi ogni ticket: scrivi solo l'importo e un ticket già pagato viene segnalato.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.carta}></div><h3>Bancomat e altri pagamenti</h3><p>Il Bancomat con il nome che usate voi e gli altri metodi della sala, come Satispay: ognuno ha la sua voce nella cassa, nei report e negli export.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.doc}></div><h3>Note e cose da fare</h3><p>Ogni turno ha le sue note. Le cose da fare della giornata sono le stesse per tutti: chi le fa le spunta, quelle rimaste passano al giorno dopo, e apertura, chiusura e pulizie diventano liste che tornano ogni giorno.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.storia}></div><h3>Cronologia del turno</h3><p>Ogni salvataggio resta con ora, persona ed esito della cassa. Un importo cancellato per sbaglio si recupera con «Ripristina».</p></div>
     </div>
   </div>
 </section>
@@ -28,17 +29,55 @@ import { ICONE } from '../../data/aree';
     <div class="split reveal">
       <div>
         <span class="eyebrow">Trasparenza</span>
-        <h2>Formule chiare, uguali per tutti.</h2>
-        <p class="lead">Il calcolo è lo stesso sullo schermo dell'operatore, nel riepilogo del titolare e nell'email ai revisori. Nessuna cifra cambia da un report all'altro.</p>
+        <h2>Un conto solo, uguale per tutti.</h2>
+        <p class="lead">Si parte dai contanti in sala all'apertura, si aggiungono le entrate, si tolgono le uscite. Lo stesso conto è sullo schermo dell'operatore, nel riepilogo del titolare e nel PDF ai revisori.</p>
         <p class="muted">Il dato della giornata è quello del <strong>turno di chiusura</strong>: ogni turno riparte dai valori del precedente, quindi i turni non si sommano tra loro. Se nella tua sala ogni turno chiude per conto suo, basta un'impostazione.</p>
       </div>
       <div class="formula card">
-        <div><span>Cassetto</span><code>contanti + refill AWP + uscite − 2ª cassa − entrate</code></div>
-        <div><span>Versamento</span><code>scassettamenti − bancomat − ticket pagati</code></div>
-        <div><span>Totale cassa</span><code>cassetto + monete − versamento</code></div>
-        <div class="f-res"><span>Scostamento</span><code>contanti in sala − (cassa precedente + entrate − uscite)</code></div>
-        <ul class="sem"><li><i class="ok"></i>sotto 4 €</li><li><i class="warn"></i>da 4 a 5 €</li><li><i class="bad"></i>oltre 5 €</li></ul>
+        <div><span>Cassa precedente</span><samp>cassetto + cassaforte all'apertura</samp></div>
+        <div><span>Entrate</span><samp>scassettamenti + entrate nel cassetto</samp></div>
+        <div><span>Uscite</span><samp>ticket pagati + bancomat e altri pagamenti + refill AWP + uscite dal cassetto</samp></div>
+        <div class="f-res"><span>Esito</span><samp>contanti in sala − (cassa precedente + entrate − uscite)</samp></div>
+        <ul class="sem"><li><i class="ok"></i>In quadra: 0 €</li><li><i class="warn"></i>Avanzo o ammanco entro 5 €</li><li><i class="bad"></i>Oltre 5 €</li></ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="split rev reveal">
+      <div>
+        <span class="eyebrow">Dal telefono</span>
+        <h2>Il giro delle macchine, una VLT alla volta.</h2>
+        <p class="lead">Davanti alle macchine basta il telefono: una VLT per schermata, nell'ordine della sala, con un tastierino grande. Ogni importo si salva da solo e un importo lontano dal solito viene segnalato.</p>
+        <ul class="checks">
+          <li><strong>Telefono e computer insieme</strong>: scassetti dal telefono mentre la cassa è aperta sul computer, e l'altro si aggiorna da solo.</li>
+          <li><strong>A voce</strong>: gli importi si possono anche dettare.</li>
+          <li><strong>Senza rete</strong>: si continua a lavorare e le modifiche partono appena torna la connessione.</li>
+        </ul>
+      </div>
+      <div class="center-phone"><Phone src="m-giornaliero" alt="La cassa giornaliera su telefono" /></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="split reveal">
+      <div>
+        <span class="eyebrow">Chiusure</span>
+        <h2>La serata si chiude un passo alla volta.</h2>
+        <p class="lead">Una sola pagina per chiudere sala e bar. Se vuoi, la chiusura è guidata: controlli la cassa, carichi le chiusure di ogni piattaforma, passi al bar e alle ricevute SumUp, guardi il PDF e lo invii.</p>
+        <ul class="checks">
+          <li><strong>PDF sempre in ordine</strong>: riepilogo, piattaforme, bar, SumUp, fatture. Le foto diventano pagine leggere.</li>
+          <li><strong>Due modelli di riepilogo</strong>: «Totale contanti in sala», con le parti che scegli, o la copia del foglio Excel con il report della cassa VLT e del bar.</li>
+          <li><strong>Email a responsabili e revisori</strong>, con oggetto e testo scritti da voi e l'anteprima prima dell'invio.</li>
+          <li><strong>Più giornate insieme</strong>: si chiudono in un colpo solo, con una sola email.</li>
+          <li><strong>Giornata protetta</strong>: una volta chiusa non la modifica nessuno, finché il responsabile non la riapre.</li>
+        </ul>
+      </div>
+      <Shot src="chiusure" alt="L'ultimo passo della chiusura, con l'anteprima del riepilogo in PDF e il pulsante per inviare e chiudere la giornata" />
     </div>
   </div>
 </section>
@@ -49,15 +88,15 @@ import { ICONE } from '../../data/aree';
       <div>
         <span class="eyebrow">Versamenti</span>
         <h2>Chi versa lo registra, chi controlla lo conferma.</h2>
-        <p class="lead">Ogni sala si organizza a modo suo: l'operatore che va in banca, il revisore che ritira di persona, la cassa continua, il portavalori. Chi versa vede quanti contanti ci sono in sala e al bar, scrive l'importo e fotografa la ricevuta; chi controlla conferma quando i soldi arrivano. Chi preferisce versare le giornate chiuse lo sceglie nelle impostazioni.</p>
+        <p class="lead">Vedi quanti contanti ci sono in sala e al bar, premi «Nuovo versamento» e scrivi l'importo. Chi controlla conferma quando i soldi arrivano: banca, cassa continua, portavalori o ritiro di persona.</p>
         <ul class="checks">
+          <li><strong>Distinta e ricevuta</strong>: banconote per taglio, firma di chi versa, foglio da stampare e foto della ricevuta, anche dopo.</li>
           <li><strong>Permessi su misura</strong>: decidi quali ruoli registrano e quali confermano, con eccezioni per singola persona.</li>
-          <li><strong>Ritiro con firma · Pro</strong>: al ritiro di persona il revisore conferma dall'app con la firma tracciata sullo schermo, data, ora e dispositivo.</li>
-          <li><strong>Badge «confermato»</strong> visibile a operatori e responsabile sul giornaliero.</li>
-          <li><strong>Notifica</strong> agli operatori della giornata quando il versamento è confermato.</li>
+          <li><strong>Sempre tracciato</strong>: chi ha versato, chi ha confermato, quando e quanto è arrivato.</li>
+          <li><strong>A giornata, se preferisci</strong>: scegli le giornate chiuse da versare. Con il piano Pro il revisore può firmare il ritiro sullo schermo.</li>
         </ul>
       </div>
-      <div class="center-phone"><Phone src="m-giornaliero" alt="Il giornaliero su telefono con i pulsanti Salva, Riapri e Firma e conferma ritiro" /></div>
+      <Shot src="versamenti" alt="La pagina Versamenti con contanti di sala e bar, versato nel mese e un versamento in attesa di conferma" />
     </div>
   </div>
 </section>
@@ -65,13 +104,27 @@ import { ICONE } from '../../data/aree';
 <section class="section section-alt">
   <div class="container">
     <div class="section-head">
+      <span class="eyebrow">Cassetto e cassaforte</span>
+      <h2>Sai sempre dove sono i contanti.</h2>
+    </div>
+    <div class="grid g3">
+      <div class="card reveal"><div class="icon" set:html={ICONE.backup}></div><h3>Il registro della cassaforte</h3><p>Prendi, metti, uscite e versamenti: ogni movimento ha data, persona e saldo. Si consulta mese per mese e si esporta in Excel.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.aggiorna}></div><h3>Il fondo torna da solo</h3><p>Alla chiusura l'app dice quanto mettere in cassaforte o prendere per riportare il cassetto al fondo, e lo registra. Il giorno dopo si riparte dalla cifra giusta.</p></div>
+      <div class="card reveal"><div class="icon" set:html={ICONE.bar}></div><h3>Il bar a parte</h3><p>Il cassetto e la cassaforte del bar hanno i loro conti, separati da quelli della sala, e si chiudono nella stessa pagina.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
       <span class="eyebrow">Turni flessibili</span>
       <h2>Due turni il martedì, tre il sabato. Senza forzature.</h2>
-      <p>Scrivi i turni di ogni giorno a mano libera, o prepara le tue giornate tipo (due turni 10–18:30 e 18:30–03, tre turni, 5 + 12 ore…) e decidi da quando vale ciascuna. Un giorno diverso si cambia con un tocco, e chi è già assegnato resta al suo posto.</p>
+      <p>Prepari i tuoi modelli di turno (due turni 10–18:30 e 18:30–03, tre turni, 5 + 12 ore…) e decidi da quando vale ciascuno. Un giorno diverso si cambia con un tocco, e chi è già assegnato resta al suo posto.</p>
     </div>
     <div class="grid g3">
       <div class="card reveal"><h3>Turni oltre la mezzanotte</h3><p>Un turno 21–02 appartiene alla giornata in cui è cominciato: alle 00:30 l'app apre ancora la cassa di ieri.</p></div>
-      <div class="card reveal"><h3>Chiusura della giornata</h3><p>I conti partono dalla cassa precedente, cioè i contanti in sala all'apertura tra cassetto e cassaforte, e arrivano ai contanti in sala alla chiusura; il contante in più può restare nel cassetto o andare in cassaforte, e i movimenti della cassaforte si consultano dal giornaliero. La chiude l'operatore a fine serata dopo un resoconto finale, allegando le scansioni o i PDF delle chiusure, anche a step: giornaliero, file di ogni piattaforma, bar, ricevute SumUp e anteprima del PDF prima dell'invio; il turno di chiusura si fissa da solo. Responsabili e revisori ricevono il riepilogo in PDF, in due modelli: «Totale contanti in sala» (cassa precedente, entrate e uscite, contanti in sala, banconote, avanzo o ammanco, bar e offerte, con le parti che la sala sceglie) o la copia del foglio Excel della sala, con il report della cassa VLT e quello del bar. Riaprire una giornata chiusa resta un permesso del responsabile.</p></div>
+      <div class="card reveal"><h3>Un turno in più</h3><p>Si aggiunge dalla cassa quando serve, e un turno vuoto si toglie. Il turno di chiusura lo riconosce l'app, e si può cambiare.</p></div>
       <div class="card reveal"><h3>Cassa su misura · Suite</h3><p>Ognuno sceglie cosa vedere nella testata, l'ordine dei riquadri e il resoconto del turno a lato, come nella dashboard.</p></div>
     </div>
     <p style="margin-top:28px"><a href="/prodotto/sala" class="link">Il calendario turni del personale <span aria-hidden="true">→</span></a></p>
@@ -84,8 +137,8 @@ import { ICONE } from '../../data/aree';
 .formula { display: grid; gap: 14px; padding: 28px }
 .formula div { display: grid; gap: 6px }
 .formula span { font-size: 13px; font-weight: 700; color: var(--muted) }
-.formula code { display: block; padding: 12px 14px; font-size: 14.5px; border-radius: 10px; white-space: normal }
-.f-res code { background: var(--accent-weak); border-color: var(--accent-line); color: var(--accent-ink); font-weight: 700 }
+.formula samp { display: block; padding: 12px 14px; font-size: 14.5px; border-radius: 10px; white-space: normal }
+.f-res samp { background: var(--accent-weak); border-color: transparent; color: var(--accent-ink); font-weight: 700 }
 .sem { display: flex; flex-wrap: wrap; gap: 16px; font-size: 14px; color: var(--muted); padding-top: 4px }
 .sem li { display: flex; align-items: center; gap: 8px }
 .sem i { width: 10px; height: 10px; border-radius: 50% }

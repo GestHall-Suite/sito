@@ -2,6 +2,15 @@
 
 Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/changelog.json`).
 
+## 2026-12-24
+
+- Sito allineato alla suite 4.32: home, pagine del prodotto, sicurezza, inclusi e confronto dei piani riscritti con le funzioni attuali (chiusure guidate, cassaforte, versamenti confermati, email, mappa, menu online con QR, ricette, report semplificati, pannello laterale, tasto delle azioni sul telefono). Prezzi invariati.
+- Aspetto: la grafica della suite anche sul sito (pulsanti e menu a pillola, riquadri senza bordi, icone tonde), chiaro e scuro.
+- Schermate dal computer rifatte con la 4.32 e nuove: chiusure, versamenti, email, mappa, menu e ricette del bar, pannello laterale, tema scuro. Quelle del telefono si rifanno con la nuova testata dell'app.
+- Guida riscritta, con i capitoli Chiusure, Versamenti ed Email; è anche la fonte di Quadra.
+- Corretto: il link dell'assistenza dura 5 minuti e vale una volta sola (il sito diceva 15 minuti).
+- Inglese aggiornato; tolte dal dizionario 208 frasi che non compaiono più.
+
 ## 2026-12-23
 
 - Changelog: voce 4.32.0 (le azioni nella barra in basso). Pagina Sala e personale e guida: sul telefono il profilo è in alto a destra.

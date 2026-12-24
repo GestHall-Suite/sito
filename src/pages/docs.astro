@@ -5,10 +5,10 @@ import { ICONE } from '../data/aree';
 const last = changelog.releases.find((r) => r.highlights.length) ?? changelog.releases[0];
 const lastEn = changelog.releases.find((r) => r.en?.highlights?.length);
 const capitoli = [
-  ['accesso', 'Primo accesso e ruoli'], ['cassa', 'Cassa giornaliera'], ['dashboard', 'Dashboard'], ['report', 'Report'],
-  ['turni', 'Turni'], ['macchine', 'Macchine'], ['ticket', 'Ticket assistenza'], ['bar', 'Bar'],
-  ['chat', 'Chat'], ['documenti', 'Documenti'], ['anagrafica', 'Clienti'], ['prestiti', 'Prestiti'],
-  ['push', 'App e notifiche'], ['impostazioni', 'Impostazioni'], ['sicurezza', 'Sicurezza'], ['problemi', 'Problemi comuni'],
+  ['accesso', 'Primo accesso e ruoli'], ['swipe', 'Uso da telefono'], ['cassa', 'Cassa giornaliera'], ['chiusure', 'Chiusure'],
+  ['versamenti', 'Versamenti'], ['dashboard', 'Dashboard'], ['report', 'Report'], ['turni', 'Turni'], ['email', 'Email della sala'],
+  ['macchine', 'Macchine'], ['ticket', 'Assistenze'], ['bar', 'Bar'], ['anagrafica', 'Clienti e prestiti'],
+  ['impostazioni', 'Impostazioni'], ['sicurezza', 'Sicurezza'], ['problemi', 'Problemi comuni'],
 ];
 ---
 <Layout page="Risorse" description="Guida all'uso di GestHall Suite, novità delle versioni, area clienti e documentazione per installatori.">
@@ -28,7 +28,7 @@ const capitoli = [
       <div>
         <div class="icon" set:html={ICONE.doc}></div>
         <h2>Guida all'uso</h2>
-        <p class="lead">Cassa, turni, report, bar, chat, impostazioni: ogni sezione spiegata passo per passo, per operatori, responsabili e revisori.</p>
+        <p class="lead">Cassa, chiusure, versamenti, turni, bar, report e impostazioni: ogni sezione spiegata passo per passo, per operatori, responsabili e revisori.</p>
         <a href="/docs/guida/" class="btn btn-primary">Apri la guida</a>
       </div>
       <ul class="chapters">
@@ -75,7 +75,7 @@ const capitoli = [
 </Layout>
 
 <style>
-.guide { background: var(--surface); border: 1px solid var(--border); border-radius: 24px; padding: clamp(24px, 4vw, 44px); grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) }
+.guide { background: var(--surface); box-shadow: var(--sh-1); border-radius: 28px; padding: clamp(24px, 4vw, 44px); grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr) }
 .guide h2 { font-size: clamp(26px, 3vw, 34px); margin: 0 0 12px }
 .chapters { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px }
 .chapters a { display: flex; justify-content: space-between; padding: 11px 2px; border-bottom: 1px solid var(--border); font-size: 15px; font-weight: 700 }

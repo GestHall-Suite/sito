@@ -69,39 +69,39 @@ const on = (p: string) => (path === p || path.startsWith(p + '/')) ? 'page' : un
 </div>
 
 <style>
-.nav-lang { font-size: 13px; font-weight: 700; color: var(--muted); padding: 8px 10px; border-radius: 10px; text-decoration: none }
-.nav-lang:hover { color: var(--text); background: var(--surface2, rgba(0,0,0,.04)) }
+.nav-lang { font-size: 13px; font-weight: 700; color: var(--muted); padding: 8px 12px; border-radius: 999px; text-decoration: none }
+.nav-lang:hover { color: var(--text); background: var(--soft) }
 @media (max-width: 760px) { .nav-lang { display: none } }
 .nav { position: sticky; top: 0; z-index: 100; background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: saturate(1.6) blur(14px); -webkit-backdrop-filter: saturate(1.6) blur(14px); border-bottom: 1px solid transparent; transition: border-color .2s }
 .nav.scrolled { border-bottom-color: var(--border) }
 .nav-in { display: flex; align-items: center; gap: 28px; height: 68px }
 .nav-logo { flex: none }
 .nav-links { display: flex; align-items: center; gap: 4px; flex: 1 }
-.nav-a { display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 12px; border-radius: 10px; font-size: 15px; font-weight: 700; color: var(--muted); transition: color .15s, background .15s }
-.nav-a:hover, .nav-a[aria-expanded="true"] { color: var(--text); background: var(--surface-2) }
-.nav-a[aria-current="page"] { color: var(--text) }
+.nav-a { display: inline-flex; align-items: center; gap: 6px; height: 40px; padding: 0 14px; border-radius: 999px; font-size: 15px; font-weight: 700; color: var(--muted); transition: color .15s, background .15s }
+.nav-a:hover, .nav-a[aria-expanded="true"] { color: var(--text); background: var(--soft) }
+.nav-a[aria-current="page"] { color: var(--accent-ink); background: var(--accent-weak) }
 .nav-dd { position: relative }
 .nav-dd-btn svg { transition: transform .2s }
 .nav-dd-btn[aria-expanded="true"] svg { transform: rotate(180deg) }
-.nav-panel { position: absolute; top: calc(100% + 10px); left: -12px; width: 620px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-l); box-shadow: var(--sh-3); padding: 10px; opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .18s, transform .18s var(--ease), visibility .18s }
+.nav-panel { position: absolute; top: calc(100% + 10px); left: -12px; width: 620px; background: var(--surface); border-radius: calc(var(--r-l) + 4px); box-shadow: var(--sh-3), 0 0 0 1px var(--border); padding: 12px; opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .18s, transform .18s var(--ease), visibility .18s }
 .nav-panel.open { opacity: 1; visibility: visible; transform: none }
 .nav-panel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px }
-.nav-item { display: flex; gap: 12px; padding: 12px; border-radius: 12px; transition: background .15s }
+.nav-item { display: flex; gap: 12px; padding: 12px; border-radius: 14px; transition: background .15s }
 .nav-item:hover { background: var(--surface-2) }
 .nav-item b { display: block; font-size: 15px; font-weight: 700; margin-bottom: 2px }
 .nav-item small { display: block; font-size: 13.5px; color: var(--muted); line-height: 1.4 }
-.nav-ic { width: 36px; height: 36px; flex: none; border-radius: 10px; display: grid; place-items: center; background: var(--accent-weak); color: var(--accent-ink) }
+.nav-ic { width: 36px; height: 36px; flex: none; border-radius: 50%; display: grid; place-items: center; background: var(--accent-weak); color: var(--accent-ink) }
 .nav-ic :global(svg) { width: 19px; height: 19px; margin: 0 }
 .nav-panel-foot { display: flex; justify-content: space-between; margin-top: 6px; padding: 12px 14px; border-top: 1px solid var(--border); font-size: 14px; font-weight: 700; color: var(--accent-ink) }
 .nav-right { display: flex; align-items: center; gap: 10px; margin-left: auto }
-.nav-theme { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; color: var(--muted); border: 1px solid var(--border) }
-.nav-theme:hover { color: var(--text); border-color: var(--border-strong) }
+.nav-theme { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; color: var(--muted); background: var(--soft) }
+.nav-theme:hover { color: var(--text); background: var(--soft-2) }
 .nav-theme svg { width: 18px; height: 18px }
 .i-sun { display: none }
 :global([data-theme="dark"]) .i-sun { display: block }
 :global([data-theme="dark"]) .i-moon { display: none }
 .nav-cta { min-height: 40px; padding: 0 16px; font-size: 14.5px }
-.nav-burger { display: none; width: 42px; height: 42px; border-radius: 10px; border: 1px solid var(--border); position: relative }
+.nav-burger { display: none; width: 42px; height: 42px; border-radius: 50%; background: var(--soft); position: relative }
 .nav-burger span { position: absolute; left: 12px; right: 12px; height: 2px; border-radius: 2px; background: var(--text); transition: transform .2s, top .2s }
 .nav-burger span:first-child { top: 16px }
 .nav-burger span:last-child { top: 23px }
