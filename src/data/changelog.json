@@ -2,6 +2,77 @@
  "updated": "2026-12-24",
  "releases": [
   {
+   "version": "4.36.0",
+   "date": "2026-12-24",
+   "title": "Menu più corto e Quadra che analizza le giornate",
+   "summary": "Il menu ha metà delle voci, in quattro gruppi. Quadra scrive il report e ti dice quale giornata è andata peggio e perché. Sul telefono la barra in basso è nuova.",
+   "highlights": [
+    "Menu più corto: Conti, Sala, Personale e Ufficio",
+    "Chiedi a Quadra il report della settimana o la giornata andata peggio",
+    "Quadra si apre da ogni pagina, anche con il tasto Q",
+    "Telefono: Menu con la tua foto, notifiche e azioni della pagina"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Quadra scrive il report di un periodo: incasso, confronto, giornata migliore e peggiore, quadratura, ticket e bar",
+      "«Quale giornata è andata peggio?»: Quadra la confronta con quanto fa di solito quel giorno della settimana e indica piattaforma e VLT che hanno pesato",
+      "I conti li fa l'app: i numeri della sala non vengono mandati all'intelligenza artificiale"
+     ]
+    },
+    {
+     "title": "Migliorie",
+     "items": [
+      "Report, Macchine, Clienti e Bar sono una voce sola: le loro pagine si cambiano con le schede in alto, e «Cerca» le trova tutte",
+      "Backup, Aggiornamenti e Registro attività sono nelle Impostazioni; i collegamenti salvati continuano a funzionare",
+      "Se avevi nascosto delle sezioni del menu, sceglile di nuovo da «Personalizza»",
+      "Sul telefono l'azione principale della pagina sta sopra la barra, con il suo nome"
+     ]
+    },
+    {
+     "title": "Correzioni",
+     "items": [
+      "Il mese e la settimana in corso si confrontano con gli stessi giorni del periodo prima, non con il periodo intero"
+     ]
+    }
+   ],
+   "en": {
+    "title": "A shorter menu, and Quadra analyses your days",
+    "highlights": [
+     "Shorter menu: Finance, Hall, Staff and Office",
+     "Ask Quadra for the weekly report or the worst day",
+     "Quadra opens from every page, also with the Q key",
+     "Phone: Menu with your photo, notifications and page actions"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Quadra writes the report for a period: takings, comparison, best and worst day, balancing, tickets and bar",
+       "“Which day went worst?”: Quadra compares it with what that weekday usually makes and points to the platform and VLT that weighed most",
+       "The app does the maths: the hall's figures are not sent to the AI"
+      ]
+     },
+     {
+      "title": "Improvements",
+      "items": [
+       "Reports, Machines, Customers and Bar are one entry each: switch between their pages with the tabs at the top, and “Search” finds them all",
+       "Backup, Updates and the Activity log are in Settings; saved links keep working",
+       "If you had hidden menu sections, choose them again from “Customise”",
+       "On the phone the main action of the page sits above the bar, with its name"
+      ]
+     },
+     {
+      "title": "Fixes",
+      "items": [
+       "The current month and week are compared with the same days of the previous period, not with the whole period"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.35.1",
    "date": "2026-12-24",
    "title": "La cassaforte non va più sotto zero",
