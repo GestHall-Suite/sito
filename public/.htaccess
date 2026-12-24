@@ -21,7 +21,7 @@
 
 # Pagine sempre aggiornate: la cache di SiteGround teneva online la versione di prima dopo una pubblicazione
 <IfModule mod_headers.c>
-  <FilesMatch "\.(html|json)$">
+  <FilesMatch "\.html$">
     Header set Cache-Control "private, no-cache"
   </FilesMatch>
 </IfModule>

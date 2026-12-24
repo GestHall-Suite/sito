@@ -81,6 +81,11 @@ jobs:
             rsync -rlz --checksum -e "$E" "$3"/ "$4:$2/" \
               && rsync -rlz --checksum --delete $INT_EXCL -e "$E" php/interno/ "$4:$2/interno/" \
               && echo "$1: pubblicato in $2" || { echo "::error::$1: copia non riuscita"; ERR=1; }
+            # svuota la cache di SiteGround, altrimenti le pagine già visitate restano quelle di prima
+            LISTA=$($E "$4" "site-tools-client domain list" 2>&1 || true)
+            ID=$(printf '%s\n' "$LISTA" | grep -E "(^|[[:space:]])name=$1([[:space:]]|\$)" | grep -oE "(^|[[:space:]])id=[0-9]+" | grep -oE "[0-9]+" | head -1)
+            { [ -n "$ID" ] && $E "$4" "site-tools-client domain update id=$ID flush_cache=1"; } \
+              || { echo "::warning::$1: cache non svuotata (Site Tools, Velocità, Caching)"; printf '%s\n' "$LISTA" | head -20; }
           }
           pubblica gesthallsuite.it "$PATH_IT" dist "$SSH_USER@$SSH_HOST" "${SSH_PORT:-18765}" id
           if [ -n "$COM_SSH_KEY" ]; then
