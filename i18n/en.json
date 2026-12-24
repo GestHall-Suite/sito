@@ -58,7 +58,6 @@
  "Backup settimanale e aggiornamenti con un clic": "Weekly backup and one-click updates",
  "Backup, accessi, aggiornamenti": "Backups, access, updates",
  "Banco": "Counter",
- "Banco del bar su telefono": "Bar counter on the phone",
  "Bar": "Bar",
  "Bar e clienti": "Bar and customers",
  "Bar e clienti · GestHall Suite": "Bar and customers · GestHall Suite",
@@ -857,5 +856,6 @@
  "Firma digitale del ritiro · Bar: banco, magazzino, ordini e report · Menu del bar da stampare e online con QR": "Digital signature for pickups · Bar: counter, stock, orders and reports · Bar menu to print and online with QR code",
  "cassetto + cassaforte all'apertura": "drawer + safe at opening",
  "scassettamenti + entrate nel cassetto": "machine collections + drawer money in",
- "ticket pagati + bancomat e altri pagamenti + refill AWP + uscite dal cassetto": "tickets paid + card and other payments + AWP refills + drawer money out"
+ "ticket pagati + bancomat e altri pagamenti + refill AWP + uscite dal cassetto": "tickets paid + card and other payments + AWP refills + drawer money out",
+ "Il tasto Azioni aperto nella cassa, su telefono": "The Actions button open on the cash page, on the phone"
 }
