@@ -335,7 +335,7 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
   <div class="tbl-wrap"><table>
     <tr><th>Tipo</th><th>Quando parte</th><th>Nome del file</th></tr>
     <tr><td>Automatico</td><td>Un responsabile apre l'app e l'ultimo backup ha più di 7 giorni. Parte <em>dopo</em> che la pagina è stata inviata, quindi non rallenta. Una sola volta anche se più responsabili sono connessi.</td><td><code>…_auto_…</code></td></tr>
-    <tr><td>Manuale</td><td>Admin → Backup → «Crea backup ora».</td><td><code>…_manuale_…</code></td></tr>
+    <tr><td>Manuale</td><td>Impostazioni → Backup → «Crea backup ora».</td><td><code>…_manuale_…</code></td></tr>
     <tr><td>Prima dell'aggiornamento</td><td>Ogni «Aggiorna ora» / «Installa da un file».</td><td><code>…_aggiornamento_…</code></td></tr>
     <tr><td>Prima del ripristino</td><td>Ogni ripristino salva lo stato attuale prima di sostituirlo.</td><td><code>…_ripristino_…</code></td></tr>
   </table></div>
@@ -358,7 +358,7 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
 <div class="section" id="ripristino">
   <div class="sec-h2"><span class="sec-num">07</span> Ripristino</div>
   <ul class="plain">
-    <li><strong>Dall'app</strong>: Admin → Backup → «Ripristina» su una riga, oppure «Carica e ripristina» con un file <code>.sql.gz</code>; si scrive <code>RIPRISTINA</code> per conferma. L'app controlla prima e ultima riga, salva lo stato attuale e poi esegue il file una riga alla volta.</li>
+    <li><strong>Dall'app</strong>: Impostazioni → Backup → «Ripristina» su una riga, oppure «Carica e ripristina» con un file <code>.sql.gz</code>; si scrive <code>RIPRISTINA</code> per conferma. L'app controlla prima e ultima riga, salva lo stato attuale e poi esegue il file una riga alla volta.</li>
     <li><strong>Da phpMyAdmin</strong> (se l'app non si apre): SiteGround → Site Tools → MySQL → phpMyAdmin → database della sala → Importa → scegli il <code>.sql.gz</code>. Il formato è SQL standard.</li>
     <li>Un backup si può ripristinare anche su un'altra installazione (es. per spostare una sala): attenzione che sostituisce tutto, utenti e impostazioni compresi.</li>
   </ul>
@@ -437,7 +437,7 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
     <tr><td>«Il pacchetto scaricato non è integro» / «hub ha rifiutato il download»</td><td>Download interrotto, GitHub non raggiungibile dall'hub</td><td>Riprova; controlla l'esito in Hub → Rilasci; in emergenza scarica lo zip dalla release e usa «Installa da un file»</td></tr>
     <tr><td>«File non scrivibile dall'app»</td><td>Permessi della cartella</td><td>File Manager → permessi 755 cartelle / 644 file, oppure aggiorna a mano</td></tr>
     <tr><td>Dopo l'aggiornamento qualcosa non va</td><td>—</td><td>Aggiornamenti → Versioni precedenti → Ripristina; per i dati, Backup «Prima dell'aggiornamento»</td></tr>
-    <tr><td>Nessun backup automatico</td><td>Nessun responsabile ha aperto l'app, o backup disattivato</td><td>Admin → Backup: controlla l'interruttore, crea un backup manuale</td></tr>
+    <tr><td>Nessun backup automatico</td><td>Nessun responsabile ha aperto l'app, o backup disattivato</td><td>Impostazioni → Backup: controlla l'interruttore, crea un backup manuale</td></tr>
     <tr><td>Codice di accesso non arriva</td><td>Email del server non configurate o in spam</td><td>Imposta il mittente in Impostazioni → Sistema → Email; entra con ghost login e disattiva la verifica finché non funzionano</td></tr>
     <tr><td>Verifica file segnala file mancanti o diversi</td><td>Caricamento incompleto o file modificati a mano</td><td>«Ripara automaticamente»; senza chiave collegata, Installa da un file con lo zip della stessa versione</td></tr>
     <tr><td>La sala non salva più nulla (403, banner «sola lettura»)</td><td>Licenza o prova scaduta</td><td>Hub: nuova scadenza (o «Attiva abbonamento»); poi in Piano e licenza «Verifica ora»</td></tr>

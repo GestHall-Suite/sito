@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-24
 
+- Guida e pagine interne: nuovo menu della suite (Conti, Sala, Personale, Ufficio) con Report, Macchine e Clienti a schede. Changelog: voce 4.36.0.
 - Telefono: nuova barra in basso (Menu con la foto, Quadra, azione principale sopra la barra) in home e guida; tutte le schermate del telefono rifatte, `m-menu` al posto di `m-azioni`.
 - Changelog: voce 4.35.1 (la cassaforte non va più sotto zero). Guida: cosa succede se la cassaforte del bar non basta.
 - Changelog: voce 4.35.0 (Cassa, Turni e Dashboard più semplici). Guida: Entrate e Uscite dietro la freccia nella cassa, «Mostra altri riquadri» nella dashboard. Schermate di dashboard, cassa, turni e tasto Azioni rifatte (computer e telefono).
