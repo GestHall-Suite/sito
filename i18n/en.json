@@ -890,5 +890,6 @@
  "Conferma di aver letto l'informativa privacy.": "Please confirm that you have read the privacy policy.",
  "Compila nome, sala ed email.": "Fill in name, hall and email.",
  "Prepariamo la tua sala…": "Preparing your hall…",
- "Richiesta non riuscita: controlla la connessione oppure scrivi a info@gesthallsuite.it.": "Request failed: check your connection or write to info@gesthallsuite.it."
+ "Richiesta non riuscita: controlla la connessione oppure scrivi a info@gesthallsuite.it.": "Request failed: check your connection or write to info@gesthallsuite.it.",
+ ", calcola i numeri della sala dentro l'app. Un'AI esterna è facoltativa e spenta di base: riceve solo domande sull'uso dell'app, mai quelle riconosciute come domande sui dati della sala.": ", works out the hall's figures inside the app. An external AI is optional and off by default: it only receives questions about using the app, never those recognised as questions about the hall's data."
 }

@@ -2,6 +2,79 @@
  "updated": "2026-12-24",
  "releases": [
   {
+   "version": "4.37.0",
+   "date": "2026-12-24",
+   "title": "Quadra risponde senza far uscire i dati",
+   "summary": "Quadra calcola i numeri e risponde sull'uso direttamente nell'app. Un'AI esterna è facoltativa e la accendi tu. Il menu è più chiaro, con Email, Chat e Turni in cima.",
+   "highlights": [
+    "Quadra calcola i numeri e risponde sull'uso dentro l'app, senza AI esterne",
+    "Vuoi anche un'AI? Accendila con il tuo piano: Impostazioni, Sistema, Assistente AI",
+    "Le domande riconosciute come dati della sala non partono mai",
+    "Menu più chiaro: Dashboard, Email, Chat e Turni in cima, Documenti e Contatti in Sala",
+    "Piccoli suoni per Quadra, da spegnere quando vuoi"
+   ],
+   "groups": [
+    {
+     "title": "Novità",
+     "items": [
+      "Le risposte sull'uso dell'app arrivano dalla guida, cercata direttamente da Quadra",
+      "L'AI esterna è spenta finché l'amministratore non inserisce la propria chiave: si sceglie tra Mistral, Groq, Google Gemini e OpenAI, con scritto cosa riceve il fornitore",
+      "Con l'AI accesa, le domande con importi, recapiti o nomi di utenti e clienti restano nell'app, e sotto la risposta c'è scritto perché",
+      "Quadra capisce anche in inglese le domande sui numeri"
+     ]
+    },
+    {
+     "title": "Migliorie",
+     "items": [
+      "Chi usava già le risposte dell'AI continua con numeri e guida, senza fare nulla",
+      "Utenti e Impostazioni sono in fondo al menu; sul telefono l'ordine è lo stesso",
+      "Sugli schermi bassi il menu è più compatto: Email si vede senza scorrere"
+     ]
+    },
+    {
+     "title": "Correzioni",
+     "items": [
+      "In Settimanale e Bet/Win la scelta del periodo non esce più dal suo riquadro"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Quadra answers without your data leaving",
+    "highlights": [
+     "Quadra works out figures and answers how-to questions inside the app, with no external AI",
+     "Want an AI too? Turn it on with your own plan: Settings, System, AI assistant",
+     "Questions recognised as hall data are never sent",
+     "Clearer menu: Dashboard, Email, Chat and Shifts on top, Documents and Contacts under Hall",
+     "Small sounds for Quadra, which you can turn off"
+    ],
+    "groups": [
+     {
+      "title": "New",
+      "items": [
+       "Answers about using the app come from the guide, searched directly by Quadra",
+       "The external AI stays off until the administrator enters their own key: choose Mistral, Groq, Google Gemini or OpenAI, with a note on what the provider receives",
+       "With the AI on, questions with amounts, contact details or names of users and customers stay in the app, and the answer says why",
+       "Quadra also understands questions about figures in English"
+      ]
+     },
+     {
+      "title": "Improvements",
+      "items": [
+       "If you already used AI answers, figures and guide keep working with nothing to do",
+       "Users and Settings are at the bottom of the menu; the phone has the same order",
+       "On short screens the menu is more compact: Email is visible without scrolling"
+      ]
+     },
+     {
+      "title": "Fixes",
+      "items": [
+       "In Weekly and Bet/Win the period selector no longer spills out of its box"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.36.0",
    "date": "2026-12-24",
    "title": "Menu più corto e Quadra che analizza le giornate",
