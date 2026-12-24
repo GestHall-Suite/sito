@@ -9,7 +9,7 @@ declare(strict_types=1);
    Prima le pagine erano HTML pubblici con un controllo della password in JavaScript: chiunque poteva leggerle. */
 
 const INTERNO_PAGINE = [
-    'indice' => 'indice.html', 'stato' => 'stato.php', 'docs' => 'docs.html',
+    'indice' => 'indice.html', 'docs' => 'docs.html',
     'manutenzione' => 'manutenzione.html', 'vendita' => 'vendita.html', 'business-plan' => 'business-plan.html',
     'spazio' => 'spazio.html',
 ];

@@ -4,6 +4,9 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-24
 
+- Novità del prodotto raccolte in tappe: ogni versione del changelog è un tema, con dentro le versioni intermedie (i vecchi collegamenti funzionano ancora).
+- Guida: chi vede il bar, chi carica ed elimina i documenti, accesso anche con l'email.
+- Area interna aggiornata alla suite 4.37 (ruoli, moduli, cassa, chiusure, versamenti, chiavi, rilasci); tolta la pagina «stato», ferma a luglio e doppia della documentazione.
 - Demo temporanee collegate: i pulsanti «Richiedi una demo» sono ora «Prova la demo» e aprono `/demo` (`DEMO_ONLINE = true`), che entra anche nella mappa del sito.
 - Changelog: voce 4.37.0; guida alla versione 4.37.
 - **Demo temporanee**: pagina `/demo` (modulo, informativa e consenso facoltativo al ricontatto) e server delle demo in `php/demo/`: `demo123456.gesthallsuite.it` pronta in pochi secondi, bloccata dopo 60 minuti e cancellata con tutti i dati. Aggiornate privacy e pagine interne.
