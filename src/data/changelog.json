@@ -2,6 +2,43 @@
  "updated": "2026-12-24",
  "releases": [
   {
+   "version": "4.35.1",
+   "date": "2026-12-24",
+   "title": "La cassaforte non va più sotto zero",
+   "summary": "Se in cassaforte non ci sono abbastanza contanti, l'app prende solo quelli che ci sono e te lo dice: il resto esce dal cassetto.",
+   "highlights": [
+    "Spese del bar: se la cassaforte non basta, il resto esce dal cassetto, con un avviso",
+    "Alla chiusura la cassaforte si ferma a zero, per la sala e per il bar"
+   ],
+   "groups": [
+    {
+     "title": "Correzioni",
+     "items": [
+      "Una spesa o un rimborso del bar più alti di quanto c'è in cassaforte la svuotano, e il resto esce dal cassetto del bar: l'avviso compare prima e dopo il salvataggio",
+      "Alla chiusura, con il cassetto sotto il fondo, dalla cassaforte si prende solo quello che c'è e il giorno dopo parte dai contanti rimasti davvero",
+      "I saldi già sotto zero restano come sono finché non li correggi"
+     ]
+    }
+   ],
+   "en": {
+    "title": "The safe no longer goes below zero",
+    "highlights": [
+     "Bar expenses: if the safe is short, the rest comes out of the drawer, with a warning",
+     "At closing the safe stops at zero, for the hall and for the bar"
+    ],
+    "groups": [
+     {
+      "title": "Fixes",
+      "items": [
+       "A bar expense or refund larger than what is in the safe empties it, and the rest comes out of the bar drawer: the warning appears before and after saving",
+       "At closing, with the drawer below the float, only what is in the safe is taken and the next day starts from the cash actually left",
+       "Balances already below zero stay as they are until you correct them"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.35.0",
    "date": "2026-12-24",
    "title": "Cassa, Turni e Dashboard più semplici",
