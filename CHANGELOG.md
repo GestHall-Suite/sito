@@ -4,8 +4,9 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-24
 
+- Demo temporanee collegate: i pulsanti «Richiedi una demo» sono ora «Prova la demo» e aprono `/demo` (`DEMO_ONLINE = true`), che entra anche nella mappa del sito.
 - Changelog: voce 4.37.0; guida alla versione 4.37.
-- **Demo temporanee**: pagina `/demo` (modulo, informativa e consenso facoltativo al ricontatto) e server delle demo in `php/demo/`: `demo123456.gesthallsuite.it` pronta in pochi secondi, bloccata dopo 60 minuti e cancellata con tutti i dati. I pulsanti del sito portano ancora ai contatti finché `DEMO_ONLINE` in `src/data/piani.ts` è `false`. Aggiornate privacy e pagine interne.
+- **Demo temporanee**: pagina `/demo` (modulo, informativa e consenso facoltativo al ricontatto) e server delle demo in `php/demo/`: `demo123456.gesthallsuite.it` pronta in pochi secondi, bloccata dopo 60 minuti e cancellata con tutti i dati. Aggiornate privacy e pagine interne.
 - Guida e Sicurezza: Quadra risponde dentro l'app, l'AI esterna è facoltativa e la configura la sala.
 - Guida: menu senza «Personale» e «Ufficio» (Email, Chat e Turni in cima, Documenti e Contatti in Sala).
 - Guida e pagine interne: nuovo menu della suite (Conti, Sala, Personale, Ufficio) con Report, Macchine e Clienti a schede. Changelog: voce 4.36.0.
