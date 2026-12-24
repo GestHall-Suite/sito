@@ -1,5 +1,5 @@
 ---
-import { PROVA_GIORNI } from '../data/piani';
+import { PROVA_GIORNI, DEMO } from '../data/piani';
 interface Props { title?: string; text?: string }
 const {
   title = 'Vedila al lavoro sui numeri della tua sala.',
@@ -14,7 +14,7 @@ const {
         <p>{text}</p>
       </div>
       <div class="actions">
-        <a href="/contatti?motivo=demo" class="btn btn-light btn-lg">Richiedi una demo</a>
+        <a href={DEMO.url} class="btn btn-light btn-lg">{DEMO.testo}</a>
         <a href="/prezzi" class="btn btn-outline-light btn-lg">Vedi i prezzi</a>
       </div>
     </div>

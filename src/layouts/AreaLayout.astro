@@ -1,4 +1,5 @@
 ---
+import { DEMO } from '../data/piani';
 import Layout from './Layout.astro';
 import Shot from '../components/Shot.astro';
 import Cta from '../components/Cta.astro';
@@ -17,7 +18,7 @@ const altre = aree.filter(x => x.slug !== slug);
       <h1>{a.titolo}</h1>
       <p class="lead">{a.sintesi}</p>
       <div class="actions">
-        <a href="/contatti?motivo=demo" class="btn btn-primary btn-lg">Richiedi una demo</a>
+        <a href={DEMO.url} class="btn btn-primary btn-lg">{DEMO.testo}</a>
         <a href="/prezzi" class="btn btn-ghost btn-lg">Prezzi</a>
         {piano && <span class="badge badge-accent">{piano}</span>}
       </div>

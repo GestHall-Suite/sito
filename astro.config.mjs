@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { DEMO_ONLINE } from './src/data/piani.ts';
 
 // Vecchi indirizzi delle pagine «funzionalità» → nuove pagine prodotto
 const vecchie = {
@@ -16,7 +17,7 @@ redirects['/funzionalita/sicurezza-aggiornamenti'] = '/sicurezza';
 
 export default defineConfig({
   site: 'https://gesthallsuite.it',
-  integrations: [sitemap({ filter: (p) => !p.includes('/funzionalita') && !p.includes('/interno') })],
+  integrations: [sitemap({ filter: (p) => !p.includes('/funzionalita') && !p.includes('/interno') && (DEMO_ONLINE || !p.endsWith('/demo/')) })],
   trailingSlash: 'ignore',
   redirects,
 });

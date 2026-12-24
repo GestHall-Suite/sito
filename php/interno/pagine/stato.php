@@ -362,7 +362,7 @@ $h = fn(mixed $v) => htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8');
             <tr><td>Hub (<code>hub/</code>)</td><td><span class="badge badge-green">✓ Pronto</span></td><td>Licenze, prova 14 giorni con promemoria, rivenditori, richieste piano, rilasci da GitHub, accesso ghost</td></tr>
             <tr><td>Hub in produzione</td><td><span class="badge badge-blue">~ Da mettere online</span></td><td>Mittente email (promemoria) e token GitHub (rilasci) da configurare</td></tr>
             <tr><td>Sito (<code>sito/</code>)</td><td><span class="badge badge-green">✓ Online</span></td><td>Astro, schermate reali, guida, changelog; <code>/cliente/</code> e <code>/interno/</code></td></tr>
-            <tr><td>Server demo</td><td><span class="badge badge-blue">~ Pronto</span></td><td><code>suite/tools/demo/</code>: VPS dedicata da installare (vedi <a href="/interno/?p=vendita#demo">Vendita e legale</a>)</td></tr>
+            <tr><td>Server demo</td><td><span class="badge badge-blue">~ Pronto</span></td><td><code>sito/php/demo/</code>: demo di 60 minuti su SiteGround, da configurare (vedi <a href="/interno/?p=vendita#demo">Vendita e legale</a>)</td></tr>
             <tr><td>Pagamenti</td><td><span class="badge badge-amber">⏳ Da decidere</span></td><td>Oggi manuale (bonifico + scadenza nell'hub); automatico dopo la scelta del fornitore</td></tr>
             <tr><td>Contratti e GDPR</td><td><span class="badge badge-amber">⏳ Da fare</span></td><td>Dati societari, modulo d'ordine, DPA, kit privacy per la sala</td></tr>
           </tbody>

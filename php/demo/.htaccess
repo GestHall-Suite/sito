@@ -1,0 +1,17 @@
+# Demo temporanee (README.md nel repository): si entra solo dai sottodomini demo123456, riscritti dal .htaccess del sito
+Options -Indexes
+<IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex, nofollow"
+</IfModule>
+RewriteEngine On
+# Richieste dirette a /demo-server/…: solo l'API dell'hub
+RewriteCond %{ENV:REDIRECT_STATUS} ^$
+RewriteRule !^api\.php$ - [F]
+RewriteRule ^(lib|avvio|pulisci|config\.esempio)\.php$ - [F]
+# Demo cancellata o mai esistita
+RewriteCond %{DOCUMENT_ROOT}/demo-server/istanze/$1 !-d
+RewriteRule ^istanze/(\d{6})(/.*)?$ fine.php [L]
+# Dentro una demo: niente file di sistema, caricamenti solo attraverso l'app
+RewriteRule ^istanze/\d{6}/(install|includes)/ - [F]
+RewriteRule ^istanze/\d{6}/account/uploads/(?!(profili|sala)/) - [F]
+RewriteRule ^istanze/\d{6}/account/uploads/.*\.(php\d?|phtml|phar)$ - [F,NC]

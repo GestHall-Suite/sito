@@ -266,7 +266,7 @@ p code, li code, td code, .step-desc code { overflow-wrap:anywhere }
     <div class="status-item"><div class="s-dot done"></div><div><div class="s-label">Multi-sala</div><div class="s-note">Un'installazione, più sale</div></div></div>
     <div class="status-item"><div class="s-dot done"></div><div><div class="s-label">Offline</div><div class="s-note">Giornaliero e turni</div></div></div>
     <div class="status-item"><div class="s-dot done"></div><div><div class="s-label">Sito</div><div class="s-note">Astro, schermate reali</div></div></div>
-    <div class="status-item"><div class="s-dot wip"></div><div><div class="s-label">Server demo</div><div class="s-note">Pronto: da installare</div></div></div>
+    <div class="status-item"><div class="s-dot wip"></div><div><div class="s-label">Server demo</div><div class="s-note">Da configurare su SiteGround</div></div></div>
     <div class="status-item"><div class="s-dot wip"></div><div><div class="s-label">Hub in produzione</div><div class="s-note">Serve per prova e rilasci</div></div></div>
     <div class="status-item"><div class="s-dot todo"></div><div><div class="s-label">Pagamenti</div><div class="s-note">Metodo da decidere</div></div></div>
     <div class="status-item"><div class="s-dot todo"></div><div><div class="s-label">Contratti e DPA</div><div class="s-note">Vedi Vendita e legale</div></div></div>
@@ -531,7 +531,7 @@ GET /api/aggiornamento.php?key=CHIAVE&amp;v=3.11.0&amp;ripara=1     stessa versi
   <div class="sec-h2"><span class="sec-num">20</span> Architettura</div>
 <pre><code>gesthallsuite.it          sito statico (Astro) + /cliente/ + /interno/ + /docs/guida/
 hub.gesthallsuite.it      hub (PHP + MySQL): licenze, prove, rivenditori, rilasci
-demo.gesthallsuite.it     server demo (VPS): *.demo.gesthallsuite.it, una demo per sottodominio
+demo123456.gesthallsuite.it  demo temporanee di 60 minuti (sito, php/demo), una per sottodominio
 nomesala.gesthallsuite.it oppure dominio del cliente → una suite, un database
 GitHub                    codice + Actions (controlli, rilasci); l'hub legge le Release</code></pre>
   <div class="tbl-wrap"><table>
@@ -544,7 +544,7 @@ GitHub                    codice + Actions (controlli, rilasci); l'hub legge le 
     <tr><td><code>includes/preferenze.php</code> · <code>avvisi.php</code> · <code>manutenzione.php</code> · <code>accesso.php</code></td><td>Preferenze, avvisi, pulizia, verifica in due passaggi</td></tr>
     <tr><td><code>assets/css/ui.css</code> · <code>assets/js/ui.js</code></td><td>Sistema grafico comune (da riportare anche nell'hub)</td></tr>
     <tr><td><code>install/schema.sql</code></td><td>Unica fonte dello schema</td></tr>
-    <tr><td><code>tools/</code></td><td>Controlli, pacchetto, divisione file, diagnosi, generatore di demo (non va nel pacchetto)</td></tr>
+    <tr><td><code>tools/</code></td><td>Controlli, pacchetto, divisione file, diagnosi, sala dimostrativa in locale (non va nel pacchetto)</td></tr>
   </table></div>
 </div>
 
@@ -564,7 +564,7 @@ GitHub                    codice + Actions (controlli, rilasci); l'hub legge le 
   <div class="tbl-wrap"><table>
     <tr><th>Quando</th><th>Cosa</th><th>Stato</th></tr>
     <tr><td>Ora</td><td>Hub in produzione con email e GitHub collegati; prima sala in prova</td><td><span class="badge wip">in corso</span></td></tr>
-    <tr><td>Ora</td><td>Server demo online + «Prova subito» sul sito</td><td><span class="badge wip">pronto</span></td></tr>
+    <tr><td>Ora</td><td>Demo online + «Prova la demo» sul sito</td><td><span class="badge wip">da configurare</span></td></tr>
     <tr><td>Ora</td><td>Dati societari, modulo d'ordine, DPA, kit privacy per la sala</td><td><span class="badge todo">da fare</span></td></tr>
     <tr><td>Dopo la scelta</td><td>Pagamenti: incasso e rinnovo automatico collegati all'hub, portale clienti «Paga / rinnova»</td><td><span class="badge todo">da decidere</span></td></tr>
     <tr><td>Poi</td><td>Creazione automatica di un'installazione dall'hub sui nostri sottodomini</td><td><span class="badge todo">idea</span></td></tr>

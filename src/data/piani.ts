@@ -16,6 +16,11 @@ export interface Piano {
 }
 
 export const PROVA_GIORNI = 14;
+/** Demo temporanee (/demo): stessa durata di GD_DURATA in php/demo/lib.php. Con DEMO_ONLINE i pulsanti «Richiedi una demo» aprono /demo:
+    accenderlo solo dopo i passi di php/demo/README.md. */
+export const DEMO_MINUTI = 60;
+export const DEMO_ONLINE = false;
+export const DEMO = DEMO_ONLINE ? { url: '/demo', testo: 'Prova la demo' } : { url: '/contatti?motivo=demo', testo: 'Richiedi una demo' };
 export const SALA_EXTRA = 49;
 /** Spazio per documenti, foto e allegati (GB per sala) e pacchetto extra: allineati a PIANO_SPAZIO_GB (suite) e HUB_SPAZIO_GB (hub) */
 export const SPAZIO_GB: Record<PianoId, number> = { essenziale: 2, pro: 5, suite: 10, multisala: 10 };

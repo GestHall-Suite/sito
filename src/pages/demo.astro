@@ -1,0 +1,114 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { DEMO_MINUTI, DEMO_ONLINE, PROVA_GIORNI } from '../data/piani';
+---
+<Layout page="Prova la demo" noindex={!DEMO_ONLINE} description={`Apri una demo di GestHall Suite con dati di esempio: è pronta in pochi secondi, dura ${DEMO_MINUTI} minuti e si cancella da sola.`}>
+
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span><span>Demo</span></nav>
+    <span class="eyebrow">Demo</span>
+    <h1>Prova GestHall Suite adesso.</h1>
+    <p class="lead">Una sala di esempio tutta tua, con quattro mesi di cassa, turni, macchine e bar. È pronta in pochi secondi e dopo {DEMO_MINUTI} minuti si cancella da sola.</p>
+  </div>
+</section>
+
+<section class="section-tight" style="padding-top:0">
+  <div class="container dm-grid">
+    <div class="card dm-form">
+      <div class="form-msg err" id="dm-err" role="alert" hidden></div>
+      <form class="form" id="dm" method="post" action="https://hub.gesthallsuite.it/api/demo.php" novalidate>
+        <div class="form-row">
+          <div class="field"><label for="dm-nome">Nome e cognome</label><input id="dm-nome" name="nome" autocomplete="name" required maxlength="120"></div>
+          <div class="field"><label for="dm-sala">Nome della sala</label><input id="dm-sala" name="sala" autocomplete="organization" required maxlength="80" placeholder="Es. Sala Aurora"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="dm-email">Email</label><input id="dm-email" name="email" type="email" autocomplete="email" required maxlength="160"></div>
+          <div class="field"><label for="dm-tel">Telefono <span>(facoltativo)</span></label><input id="dm-tel" name="telefono" type="tel" autocomplete="tel" maxlength="40"></div>
+        </div>
+        <div class="hp" aria-hidden="true"><label for="dm-web">Sito web</label><input id="dm-web" name="sito_web" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" name="t" id="dm-t" value="0">
+        <label class="check-line"><input type="checkbox" name="privacy" value="1" required> <span>Ho letto l'<a href="/privacy">informativa privacy</a>.</span></label>
+        <label class="check-line"><input type="checkbox" name="ricontatto" value="1"> <span>Potete ricontattarmi per sapere com'è andata e parlarmi di GestHall Suite (facoltativo).</span></label>
+        <button type="submit" class="btn btn-primary btn-lg" id="dm-btn">Apri la demo</button>
+        <noscript><p class="small">Per aprire la demo serve JavaScript. In alternativa <a class="ilink" href="/contatti?motivo=demo">scrivici</a> e te la mostriamo noi.</p></noscript>
+      </form>
+      <div id="dm-ok" tabindex="-1" hidden>
+        <h2>La tua demo è pronta</h2>
+        <p>Resta aperta fino alle <strong id="dm-ora"></strong>. Scegli da chi cominciare: puoi aprirle anche tutte e tre.</p>
+        <div class="dm-ruoli">
+          <a class="btn btn-primary btn-lg" data-utente="titolare" target="_blank" rel="noopener">Entra come titolare</a>
+          <a class="btn btn-ghost btn-lg" data-utente="operatore" target="_blank" rel="noopener">Entra come operatore</a>
+          <a class="btn btn-ghost btn-lg" data-utente="contabile" target="_blank" rel="noopener">Entra come contabile</a>
+        </div>
+        <p class="small">Per entrare da un altro dispositivo: indirizzo <strong id="dm-url" translate="no"></strong>, password <strong id="dm-pw" translate="no"></strong>. Li trovi anche nell'email che ti abbiamo mandato.</p>
+      </div>
+    </div>
+
+    <aside class="dm-side">
+      <div class="card">
+        <h3>Cosa trovi</h3>
+        <p>Il gestionale completo, da computer o da telefono: chiudi una cassa, sposta un turno, vendi al banco del bar, guarda i report.</p>
+      </div>
+      <div class="card">
+        <h3>Cosa succede dopo {DEMO_MINUTI} minuti</h3>
+        <p>La demo si chiude e viene cancellata con tutto quello che ci hai scritto. Usa dati inventati: dalla demo non parte nessuna email.</p>
+      </div>
+      <div class="card">
+        <h3>Ti serve più tempo?</h3>
+        <p>Installiamo GestHall Suite per la tua sala per {PROVA_GIORNI} giorni di prova, senza carta di credito. <a class="ilink" href="/contatti?motivo=demo">Scrivici</a>.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+</Layout>
+
+<style>
+.dm-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 24px; align-items: start }
+.dm-form { padding: clamp(24px, 4vw, 40px) }
+.dm-form .form-msg { margin-bottom: 16px }
+.dm-form [hidden] { display: none }
+#dm-ok { outline: none }
+#dm-ok h2 { font-size: 26px; margin-bottom: 8px }
+.dm-ruoli { display: grid; gap: 8px; margin: 24px 0 }
+.dm-side { display: grid; gap: 16px }
+.dm-side .card { padding: 24px }
+.dm-side h3 { font-size: 17px; margin-bottom: 8px }
+#dm-btn { justify-self: start }
+@media (max-width: 900px) { .dm-grid { grid-template-columns: 1fr } }
+@media (max-width: 640px) { #dm-btn { justify-self: stretch } }
+</style>
+
+<script>
+  const f = document.getElementById('dm') as HTMLFormElement;
+  const err = document.getElementById('dm-err')!;
+  const btn = document.getElementById('dm-btn') as HTMLButtonElement;
+  const ok = document.getElementById('dm-ok')!;
+  (document.getElementById('dm-t') as HTMLInputElement).value = String(Date.now());
+  const errore = (msg: string) => { err.textContent = msg; err.hidden = false; err.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
+
+  f.addEventListener('submit', async e => {
+    e.preventDefault();
+    err.hidden = true;
+    if (!f.checkValidity()) {
+      const bad = f.querySelector<HTMLInputElement>(':invalid');
+      errore(bad?.name === 'privacy' ? 'Conferma di aver letto l\'informativa privacy.' : bad?.type === 'email' ? 'Controlla l\'indirizzo email.' : 'Compila nome, sala ed email.');
+      bad?.focus(); return;
+    }
+    btn.disabled = true; btn.textContent = 'Prepariamo la tua sala…';
+    try {
+      const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } });
+      const d = await r.json();
+      if (d.ok) {
+        ok.querySelectorAll<HTMLAnchorElement>('[data-utente]').forEach(a => { a.href = `${d.url}/account/login.php#demo=${a.dataset.utente}:${d.password}`; });
+        document.getElementById('dm-ora')!.textContent = new Date(d.scade * 1000).toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
+        document.getElementById('dm-url')!.textContent = d.url.replace('https://', '');
+        document.getElementById('dm-pw')!.textContent = d.password;
+        f.hidden = true; ok.hidden = false; ok.focus();
+      } else errore(d.msg);
+    } catch {
+      errore('Richiesta non riuscita: controlla la connessione oppure scrivi a info@gesthallsuite.it.');
+    }
+    btn.disabled = false; btn.textContent = 'Apri la demo';
+  });
+</script>

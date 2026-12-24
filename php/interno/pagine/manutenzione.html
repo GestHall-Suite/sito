@@ -316,7 +316,7 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
   <div class="sec-h3">Riparare i file (Verifica file)</div>
   <p>Impostazioni → Sistema → <strong>Verifica file</strong> confronta ogni file con <code>install/file_attesi.json</code>. Se trova file mancanti o diversi, <strong>Ripara automaticamente</strong> riscarica dall'hub il pacchetto della <em>stessa</em> versione installata (<code>&amp;ripara=1</code>: funziona anche con la versione ritirata o la licenza scaduta), controlla le impronte e riscrive solo quei file, con la copia di sicurezza come in un aggiornamento. Serve la chiave d'installazione collegata.</p>
   <div class="sec-h3">Demo</div>
-  <p>Le installazioni del server demo (<code>config.php</code> con <code>'demo' =&gt; true</code>) rifiutano aggiornamenti e installazioni da file: si aggiornano solo dal server con <code>php cli.php aggiorna-modello</code> (vedi <a href="/interno/?p=vendita#demo">Vendita e legale → Demo</a> e <code>tools/demo/README.md</code>).</p>
+  <p>Le demo temporanee (<code>config.php</code> con <code>'demo' =&gt; true</code>) rifiutano aggiornamenti e installazioni da file: ogni demo nuova usa l'ultimo rilascio, preso da solo dall'hub (vedi <a href="/interno/?p=vendita#demo">Vendita e legale → Demo</a>).</p>
   <div class="callout warn"><span class="callout-ico">⚠️</span><p>Nessuna migrazione automatica del database: le colonne e le tabelle nuove si creano da sole al primo uso; se una versione richiede query, vanno nelle note del rilascio e nel CHANGELOG.</p></div>
 </div>
 
@@ -422,7 +422,7 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
 6. GitHub → Actions → Rilascio verde; GitHub → Releases mostra lo zip
 7. Hub → Rilasci → Sincronizza ora (oppure attendi 10 minuti)
 8. Una sala di prova: Aggiornamenti → Controlla ora → Aggiorna ora → Verifica file
-9. Server demo: php cli.php aggiorna-modello (e, se serve, aggiorna-istanze)</code></pre>
+9. Hub → Demo → Controlla (le demo prendono da sole il nuovo rilascio)</code></pre>
 </div>
 
 <!-- 12. PROBLEMI -->

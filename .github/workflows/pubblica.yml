@@ -80,6 +80,7 @@ jobs:
             fi
             rsync -rlz --checksum -e "$E" "$3"/ "$4:$2/" \
               && rsync -rlz --checksum --delete $INT_EXCL -e "$E" php/interno/ "$4:$2/interno/" \
+              && { [ "$1" != gesthallsuite.it ] || rsync -rlz --checksum --delete --exclude=istanze/ --exclude=README.md -e "$E" php/demo/ "$4:$2/demo-server/"; } \
               && echo "$1: pubblicato in $2" || { echo "::error::$1: copia non riuscita"; ERR=1; }
             # svuota la cache di SiteGround, altrimenti le pagine già visitate restano quelle di prima
             LISTA=$($E "$4" "site-tools-client domain list" 2>&1 || true)
