@@ -858,5 +858,6 @@
  "Ognuno vede il suo": "Everyone sees their own",
  ": responsabile, revisore e operatore ricevono solo i dati che vedono già nelle pagine.": ": managers, auditors and operators only get the data they already see on their pages.",
  "La chat di Quadra sul telefono: incasso VLT del mese con il confronto e le VLT che incassano di più": "Quadra's chat on the phone: the month's VLT takings with the comparison, and the top-earning VLTs",
- "Quadra, l'assistente: numeri della sala e aiuto sull'app": "Quadra, the assistant: hall figures and help with the app"
+ "Quadra, l'assistente: numeri della sala e aiuto sull'app": "Quadra, the assistant: hall figures and help with the app",
+ ", calcola i numeri della sala dentro l'app. Un'AI esterna è facoltativa e spenta di base: riceve solo domande sull'uso dell'app, mai quelle riconosciute come domande sui dati della sala.": ", works out the hall's figures inside the app. An external AI is optional and off by default: it only receives questions about using the app, never those recognised as questions about the hall's data."
 }
