@@ -152,7 +152,7 @@ pre code { background:none;border:none;padding:0;font-size:13px;line-height:1.6 
   <span class="tb-sep">/</span>
   <span class="tb-title">Guida all'uso</span>
   <div class="tb-spacer"></div>
-  <span class="tb-badge">v4.35 · Dicembre 2026</span>
+  <span class="tb-badge">v4.36 · Dicembre 2026</span>
   <button class="theme-btn" onclick="toggleTheme()" aria-label="Cambia tema">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
   </button>
@@ -242,13 +242,13 @@ pre code { background:none;border:none;padding:0;font-size:13px;line-height:1.6 
   <div class="sec-h3">Il menu</div>
   <div class="tbl-wrap"><table>
     <tr><th>Gruppo</th><th>Pagine</th></tr>
-    <tr><td><strong>Sala</strong></td><td>Cassa, Chiusure, Versamenti, Email, Chat, Turni, Documenti, Contatti</td></tr>
-    <tr><td><strong>Macchine</strong></td><td>Elenco macchine, Refill AWP, Assistenze, Mappa</td></tr>
-    <tr><td><strong>Bar</strong></td><td>Banco, Spese, Ordini, Fornitori, Magazzino, Menu, Report</td></tr>
-    <tr><td><strong>Clienti</strong></td><td>Anagrafica, Prestiti</td></tr>
-    <tr><td><strong>Statistiche</strong></td><td>Settimanale, Mensile, Annuale, Confronto, Bet/Win, Borderò</td></tr>
-    <tr><td><strong>Admin</strong></td><td>Utenti, Macchine, Buste paga, Impostazioni, Backup, Aggiornamenti</td></tr>
+    <tr><td><strong>Conti</strong></td><td>Cassa, Chiusure, Versamenti, Report</td></tr>
+    <tr><td><strong>Sala</strong></td><td>Macchine, Assistenze, Bar, Clienti, SONOS</td></tr>
+    <tr><td><strong>Personale</strong></td><td>Turni, Chat, Utenti, buste paga per il revisore</td></tr>
+    <tr><td><strong>Ufficio</strong></td><td>Email, Documenti, Contatti</td></tr>
+    <tr><td><strong>Impostazioni</strong></td><td>In fondo al menu, con Backup, Aggiornamenti e Registro attività</td></tr>
   </table></div>
+  <p>Report, Macchine, Bar e Clienti raccolgono più pagine: le cambi con le schede in alto. «Cerca» le trova tutte per nome.</p>
   <p>Vedi solo le voci del tuo ruolo, del piano della sala e dei moduli accesi.</p>
   <div class="callout info"><p>Assistenza: <strong>info@gesthallsuite.it</strong>. Risposta entro 24–48 ore (piano Suite: 8 ore lavorative).</p></div>
 </div>
@@ -269,8 +269,8 @@ pre code { background:none;border:none;padding:0;font-size:13px;line-height:1.6 
     <li><strong>Computer</strong> con Chrome o Edge: icona di installazione nella barra degli indirizzi.</li>
   </ul>
   <div class="sec-h3">Chiedere aiuto dentro l'app</div>
-  <p>Il pulsante <strong>«?»</strong> spiega la pagina in cui sei e ne fa fare il giro; sul telefono è nel Menu, «Aiuto su questa pagina». <strong>Cerca</strong> (Ctrl K, su Mac ⌘ K) trova pagine e azioni. Scrivi lì la domanda e scegli <strong>«Chiedi a Quadra»</strong>, o usa il riquadro Quadra della dashboard.</p>
-  <p><strong>Quadra</strong> spiega come si usa l'app e mostra in una scheda i numeri della sala: incasso VLT con il confronto, piattaforme, macchine, giorni della settimana, quadratura della cassa, contanti, bar, turni e cose da guardare. Puoi indicare il periodo («Come è andata la settimana scorsa?»). Ognuno riceve solo i dati che vede già nelle pagine. I numeri li calcola l'app e non vengono inviati all'AI, a cui arriva il testo della domanda: per questo non scrivere nomi o importi. La conversazione è solo tua e si cancella uscendo.</p>
+  <p>Il pulsante <strong>«?»</strong> spiega la pagina in cui sei e ne fa fare il giro; sul telefono è nel Menu, «Aiuto su questa pagina». <strong>Cerca</strong> (Ctrl K, su Mac ⌘ K) trova pagine e azioni. Scrivi lì la domanda e scegli <strong>«Chiedi a Quadra»</strong>, premi il pulsante di Quadra sotto «Cerca» o il tasto Q.</p>
+  <p><strong>Quadra</strong> spiega come si usa l'app e mostra in una scheda i numeri della sala: incasso VLT con il confronto, piattaforme, macchine, giorni della settimana, quadratura della cassa, contanti, bar, turni e cose da guardare. Puoi indicare il periodo («Come è andata la settimana scorsa?»). Scrive anche il report di un periodo e dice quale giornata è andata peggio e cosa ha pesato. Ognuno riceve solo i dati che vede già nelle pagine. I numeri li calcola l'app e non vengono inviati all'AI, a cui arriva il testo della domanda: per questo non scrivere nomi o importi. La conversazione è solo tua e si cancella uscendo.</p>
 </div>
 
 <div class="section" id="swipe">
@@ -292,7 +292,7 @@ pre code { background:none;border:none;padding:0;font-size:13px;line-height:1.6 
 
 <div class="section" id="cassa">
   <h2 class="sec-h2">Cassa giornaliera</h2>
-  <p class="sec-lead">Una scheda per ogni turno del giorno. <strong>Sala → Cassa</strong>.</p>
+  <p class="sec-lead">Una scheda per ogni turno del giorno. <strong>Conti → Cassa</strong>.</p>
 
   <div class="sec-h3">Compilare il turno</div>
   <div class="steps">
@@ -339,7 +339,7 @@ Esito          = contanti in sala − atteso in sala</code></pre>
 
 <div class="section" id="chiusure">
   <h2 class="sec-h2">Chiusure</h2>
-  <p class="sec-lead">Un solo posto per chiudere cassa e bar. <strong>Sala → Chiusure</strong>, o <strong>Chiudi</strong> dalla cassa.</p>
+  <p class="sec-lead">Un solo posto per chiudere cassa e bar. <strong>Conti → Chiusure</strong>, o <strong>Chiudi</strong> dalla cassa.</p>
 
   <div class="steps">
     <div class="step"><div class="step-n">1</div><div><div class="step-t">Controlla la giornata</div><div class="step-d">In cima le giornate da chiudere, ognuna con l'esito, i numeri della sala e quelli del bar. Vale il <strong>turno di chiusura</strong>, cioè l'ultimo: i turni non si sommano.</div></div></div>
@@ -357,7 +357,7 @@ Esito          = contanti in sala − atteso in sala</code></pre>
 
 <div class="section" id="versamenti">
   <h2 class="sec-h2">Versamenti</h2>
-  <p class="sec-lead">Chi versa registra, chi controlla conferma. <strong>Sala → Versamenti</strong>.</p>
+  <p class="sec-lead">Chi versa registra, chi controlla conferma. <strong>Conti → Versamenti</strong>.</p>
 
   <div class="steps">
     <div class="step"><div class="step-n">1</div><div><div class="step-t">Guarda quanto si può versare</div><div class="step-d">In alto i contanti della sala e del bar, quanto è stato versato nel mese e quanto è in attesa.</div></div></div>
@@ -387,7 +387,7 @@ Esito          = contanti in sala − atteso in sala</code></pre>
 
 <div class="section" id="report">
   <h2 class="sec-h2">Report</h2>
-  <p class="sec-lead">Gruppo <strong>Statistiche</strong>. L'incasso è quello scassettato nel turno di chiusura, non il dichiarato dei fornitori.</p>
+  <p class="sec-lead"><strong>Conti → Report</strong>, una scheda per ogni report. L'incasso è quello scassettato nel turno di chiusura, non il dichiarato dei fornitori.</p>
 
   <div class="tbl-wrap"><table>
     <tr><th>Report</th><th>Contenuto</th><th>Export</th></tr>
@@ -404,7 +404,7 @@ Esito          = contanti in sala − atteso in sala</code></pre>
 
 <div class="section" id="turni">
   <h2 class="sec-h2">Turni</h2>
-  <p class="sec-lead">Chi lavora e quando. <strong>Sala → Turni</strong>.</p>
+  <p class="sec-lead">Chi lavora e quando. <strong>Personale → Turni</strong>.</p>
 
   <p>In alto il turno in corso, il tuo prossimo turno e quelli da coprire. Sotto, <strong>Calendario</strong> (giorno, settimana, mese o anno), <strong>Lista</strong> e <strong>Riepilogo</strong> con turni e ore per persona.</p>
   <div class="sec-h3">Inizia e termina il turno</div>
@@ -424,7 +424,7 @@ Esito          = contanti in sala − atteso in sala</code></pre>
 
 <div class="section" id="email">
   <h2 class="sec-h2">Email della sala</h2>
-  <p class="sec-lead">La casella della sala dentro l'app. <strong>Sala → Email</strong> (Pro).</p>
+  <p class="sec-lead">La casella della sala dentro l'app. <strong>Ufficio → Email</strong> (Pro).</p>
 
   <div class="steps">
     <div class="step"><div class="step-n">1</div><div><div class="step-t">Collega la casella</div><div class="step-d">Lo fa il responsabile, una volta: sceglie il fornitore (Gmail, Aruba, PEC, Libero, iCloud) o scrive i dati del server, poi <strong>Prova e salva</strong>. Alcuni fornitori, come Gmail e iCloud, chiedono una password per le app.</div></div></div>
@@ -436,7 +436,7 @@ Esito          = contanti in sala − atteso in sala</code></pre>
 
 <div class="section" id="chat">
   <h2 class="sec-h2">Chat</h2>
-  <p class="sec-lead">Messaggi tra chi lavora in sala. <strong>Sala → Chat</strong> (Suite).</p>
+  <p class="sec-lead">Messaggi tra chi lavora in sala. <strong>Personale → Chat</strong> (Suite).</p>
 
   <ul>
     <li><strong>Conversazioni</strong>: quella della sala con tutti, i messaggi diretti e i gruppi.</li>
@@ -448,7 +448,7 @@ Esito          = contanti in sala − atteso in sala</code></pre>
 
 <div class="section" id="documenti">
   <h2 class="sec-h2">Documenti e contatti</h2>
-  <p class="sec-lead"><strong>Sala → Documenti</strong> e <strong>Sala → Contatti</strong> (Pro).</p>
+  <p class="sec-lead"><strong>Ufficio → Documenti</strong> e <strong>Ufficio → Contatti</strong> (Pro).</p>
 
   <ul>
     <li><strong>+ Carica</strong>: PDF, Word, Excel e immagini fino a 20 MB, in cartelle e sottocartelle. Carica ed elimina il responsabile, tutti consultano.</li>
@@ -461,7 +461,7 @@ Esito          = contanti in sala − atteso in sala</code></pre>
 
 <div class="section" id="macchine">
   <h2 class="sec-h2">Macchine e mappa</h2>
-  <p class="sec-lead"><strong>Admin → Macchine</strong> per gestirle, <strong>Macchine</strong> per consultarle.</p>
+  <p class="sec-lead"><strong>Sala → Macchine</strong>, con le schede Elenco, Refill AWP e Mappa.</p>
 
   <ul>
     <li><strong>+ Aggiungi macchina</strong>: codice, VLT o AWP, fornitore, seriale e ordine. Compare subito nella cassa.</li>
@@ -474,7 +474,7 @@ Esito          = contanti in sala − atteso in sala</code></pre>
 
 <div class="section" id="ticket">
   <h2 class="sec-h2">Assistenze</h2>
-  <p class="sec-lead">Guasti e interventi. <strong>Macchine → Assistenze</strong> (Pro).</p>
+  <p class="sec-lead">Guasti e interventi. <strong>Sala → Assistenze</strong> (Pro).</p>
 
   <div class="steps">
     <div class="step"><div class="step-n">1</div><div><div class="step-t">Premi «+ Apri ticket»</div><div class="step-d">Oppure inquadra il QR sulla macchina. Scegli la macchina, descrivi il problema, aggiungi una foto.</div></div></div>
@@ -509,7 +509,7 @@ Esito          = contanti in sala − atteso in sala</code></pre>
 
 <div class="section" id="anagrafica">
   <h2 class="sec-h2">Clienti e prestiti</h2>
-  <p class="sec-lead"><strong>Clienti → Anagrafica</strong> e <strong>Clienti → Prestiti</strong> (Pro).</p>
+  <p class="sec-lead"><strong>Sala → Clienti</strong>, con le schede Anagrafica e Prestiti (Pro).</p>
 
   <p><strong>+ Nuovo cliente</strong>: nome, contatti, data di nascita e note. Con la pistola leggi il codice fiscale dalla tessera sanitaria, o le righe in fondo al documento, e la scheda si compila da sola. Nella sala giochi non si registrano minorenni.</p>
   <span id="prestiti"></span>
@@ -561,7 +561,7 @@ Esito          = contanti in sala − atteso in sala</code></pre>
     <tr><td><strong>Moduli, Piano, Sicurezza, Sistema</strong></td><td>Solo l'amministratore</td></tr>
   </table></div>
   <div class="sec-h3">Utenti</div>
-  <p><strong>Admin → Utenti</strong>. Creando un utente con l'email riceve il collegamento per scegliere la password. Dal menu ⋯: permessi, ruolo, gestore del bar, sale, lingua, «Azzera verifica in due passaggi» se ha perso il telefono. Il piano Essenziale arriva a 4 utenti attivi.</p>
+  <p><strong>Personale → Utenti</strong>. Creando un utente con l'email riceve il collegamento per scegliere la password. Dal menu ⋯: permessi, ruolo, gestore del bar, sale, lingua, «Azzera verifica in due passaggi» se ha perso il telefono. Il piano Essenziale arriva a 4 utenti attivi.</p>
   <div class="sec-h3">Buste paga (Suite)</div>
   <p>Carica il PDF del LUL: l'app riconosce i codici fiscali, divide le buste e le invia a ciascuno. Il codice fiscale si scrive in Utenti. Lo storico mostra chi ha preso visione e quando.</p>
   <div class="sec-h3">Più sale</div>
@@ -588,10 +588,10 @@ Esito          = contanti in sala − atteso in sala</code></pre>
     <tr><td><strong>Accessi attivi</strong></td><td>Nel Profilo vedi i dispositivi collegati e li scolleghi, uno o tutti</td></tr>
     <tr><td><strong>Tentativi sbagliati</strong></td><td>Dopo 5 errori dalla stessa rete, o 10 sullo stesso utente, l'accesso si ferma per 15 minuti</td></tr>
     <tr><td><strong>Registro attività</strong></td><td>Chi ha fatto cosa e quando</td></tr>
-    <tr><td><strong>Backup</strong></td><td>Copia del database ogni settimana, da sola; Admin → Backup per farne una, scaricarla o ripristinarla. I file caricati non sono nel backup</td></tr>
+    <tr><td><strong>Backup</strong></td><td>Copia del database ogni settimana, da sola; Impostazioni → Backup per farne una, scaricarla o ripristinarla. I file caricati non sono nel backup</td></tr>
   </table></div>
   <div class="sec-h3">Aggiornare l'app</div>
-  <p>Lo fa l'amministratore da <strong>Admin → Aggiornamenti</strong> con <strong>Aggiorna ora</strong>: prima salva database e file, poi installa e controlla. Se qualcosa non va, «Ripristina» riporta la versione precedente.</p>
+  <p>Lo fa l'amministratore da <strong>Impostazioni → Aggiornamenti</strong> con <strong>Aggiorna ora</strong>: prima salva database e file, poi installa e controlla. Se qualcosa non va, «Ripristina» riporta la versione precedente.</p>
 </div>
 
 <div class="section" id="problemi">
@@ -615,7 +615,7 @@ Esito          = contanti in sala − atteso in sala</code></pre>
 </div>
 
 <div class="doc-footer">
-  GestHall Suite &nbsp;·&nbsp; Guida utente · versione 4.35 · Dicembre 2026<br>
+  GestHall Suite &nbsp;·&nbsp; Guida utente · versione 4.36 · Dicembre 2026<br>
   <a href="/">gesthallsuite.it</a>
 </div>
 
