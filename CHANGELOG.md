@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-24
 
+- Guida e Sicurezza: Quadra risponde dentro l'app, l'AI esterna è facoltativa e la configura la sala. Da pubblicare con la prossima versione della suite.
 - Guida: menu senza «Personale» e «Ufficio» (Email, Chat e Turni in cima, Documenti e Contatti in Sala). Da pubblicare con la prossima versione della suite.
 - Guida e pagine interne: nuovo menu della suite (Conti, Sala, Personale, Ufficio) con Report, Macchine e Clienti a schede. Changelog: voce 4.36.0.
 - Telefono: nuova barra in basso (Menu con la foto, Quadra, azione principale sopra la barra) in home e guida; tutte le schermate del telefono rifatte, `m-menu` al posto di `m-azioni`.
