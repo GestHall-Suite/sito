@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "releases": [
+  {
+   "version": "4.38.0",
+   "date": "2026-12-25",
+   "title": "Guida nell'app riscritta",
+   "highlights": [
+    "La guida nell'app è riscritta passo per passo sulle funzioni di oggi",
+    "Ogni ruolo ha la sua scheda, e una è dedicata alla chiusura della sala",
+    "Chiusure, versamenti, cassaforte e Quadra spiegati in breve",
+    "Guida disponibile anche in inglese"
+   ],
+   "groups": [
+    {
+     "type": "change",
+     "items": [
+      "Schede separate per operatore, responsabile e revisore, con il collegamento alla pagina di cui parlano",
+      "Il revisore vede solo la propria scheda, senza quella dell'operatore",
+      "Se la sala ha scritto i propri passi di chiusura, la guida mostra quelli"
+     ]
+    }
+   ],
+   "en": {
+    "title": "In-app guide rewritten",
+    "highlights": [
+     "The in-app guide is rewritten step by step around today's features",
+     "Each role has its own tab, and one is dedicated to closing the hall",
+     "Closings, deposits, safe and Quadra explained briefly",
+     "The guide is available in English too"
+    ],
+    "groups": [
+     {
+      "type": "change",
+      "items": [
+       "Separate tabs for operator, manager and auditor, with a link to the page they describe",
+       "The auditor sees only their own tab, without the operator's",
+       "If the hall has written its own closing steps, the guide shows those"
+      ]
+     }
+    ]
+   }
+  },
   {
    "version": "4.37.0",
    "date": "2026-12-24",

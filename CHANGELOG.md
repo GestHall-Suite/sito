@@ -2,6 +2,10 @@
 
 Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/changelog.json`).
 
+## 2026-12-25
+
+- Changelog: voce 4.38.0; guida e area interna alla versione 4.38.
+
 ## 2026-12-24
 
 - Novità del prodotto raccolte in tappe: ogni versione del changelog è un tema, con dentro le versioni intermedie (i vecchi collegamenti funzionano ancora).
