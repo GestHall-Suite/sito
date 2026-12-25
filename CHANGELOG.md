@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-25
 
+- Guida: Quadra risponde a tutte le domande sui dati della sala, scritte come si parla. Da pubblicare con la prossima versione della suite.
 - Changelog: voce 4.38.0; guida e area interna alla versione 4.38.
 
 ## 2026-12-24
