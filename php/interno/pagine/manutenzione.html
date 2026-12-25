@@ -225,9 +225,9 @@ p code, li code, td code, .step-desc code { overflow-wrap:anywhere }
 <div class="section-hero">
   <div class="sh-eyebrow">Documentazione interna</div>
   <h1 class="sh-h1">Aggiornamenti, backup e manutenzione</h1>
-  <p class="sh-sub">Come nasce una versione, come arriva alle sale, come si installa da sola, come vengono salvati i dati e dove finisce ogni file. Aggiornata alla suite 4.37.</p>
+  <p class="sh-sub">Come nasce una versione, come arriva alle sale, come si installa da sola, come vengono salvati i dati e dove finisce ogni file. Aggiornata alla suite 4.38.</p>
   <div class="sh-chips">
-    <span class="sh-chip">Suite 4.37</span>
+    <span class="sh-chip">Suite 4.38</span>
     <span class="sh-chip">GitHub Releases → Hub</span>
     <span class="sh-chip">Nessun cron, nessun FTP</span>
     <span class="sh-chip">Dicembre 2026</span>
@@ -329,7 +329,7 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
     <li>L'app si collega al proprio database con le credenziali di <code>install/config.php</code> (le stesse che usa sempre).</li>
     <li>Legge l'elenco delle tabelle (<code>SHOW FULL TABLES</code>) e, per ognuna, la struttura (<code>SHOW CREATE TABLE</code>) e tutte le righe (<code>SELECT *</code>, lette una alla volta per non riempire la memoria).</li>
     <li>Scrive un file SQL compresso: per ogni tabella <code>DROP TABLE IF EXISTS</code>, <code>CREATE TABLE …</code> e le righe in blocchi di <code>INSERT</code> (massimo 200 righe o 1 MB per istruzione). <strong>Ogni istruzione occupa una sola riga</strong>: è il formato che rende possibile il ripristino affidabile.</li>
-    <li>Prima riga fissa (<code>-- GestHall Suite 4.37.0 — backup del database …</code>) e ultima riga fissa (<code>-- fine backup</code>): servono a riconoscere un file completo. Il file si scrive come <code>.tmp</code> e prende il nome definitivo solo alla fine.</li>
+    <li>Prima riga fissa (<code>-- GestHall Suite 4.38.0 — backup del database …</code>) e ultima riga fissa (<code>-- fine backup</code>): servono a riconoscere un file completo. Il file si scrive come <code>.tmp</code> e prende il nome definitivo solo alla fine.</li>
   </ol>
   <div class="sec-h3">Quando</div>
   <div class="tbl-wrap"><table>
