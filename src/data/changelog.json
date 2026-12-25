@@ -2,6 +2,70 @@
  "updated": "2026-12-25",
  "releases": [
   {
+   "version": "4.40.0",
+   "date": "2026-12-25",
+   "title": "Un'app più pulita",
+   "highlights": [
+    "Meno cose sullo schermo: riquadri più semplici, testi più corti, il colore solo su ciò che si tocca",
+    "«Personalizza» è un solo pannello con tre schede: Aspetto, Menu e Tu",
+    "Date come si dicono: Oggi, Ieri, Gio 24 dic",
+    "Sul telefono, mentre scrivi, il campo e il pulsante di conferma restano in vista",
+    "Nuova icona dell'app con il marchio GestHall"
+   ],
+   "groups": [
+    {
+     "type": "change",
+     "items": [
+      "La personalizzazione si apre da Il mio spazio, dal menu o con i tasti G S, sempre nello stesso pannello",
+      "La copertina è una fascia nel tuo colore o la tua foto, con il testo sempre sotto",
+      "Non ci sono più temi pronti, sfondi, motivi, sfumature, forme degli angoli, stili della barra laterale ed emoji sulla foto: al loro posto un aspetto unico e più leggibile",
+      "Impostazioni in quattro gruppi: La sala, Servizi, Persone, Sistema",
+      "La pagina di accesso ha lo sfondo neutro, nel colore della sala o con una foto",
+      "Per vedere l'icona nuova sul telefono, togli l'app dalla schermata Home e aggiungila di nuovo"
+     ]
+    },
+    {
+     "type": "fix",
+     "items": [
+      "Nomi e testi lunghi vanno su due righe e non escono più dai riquadri",
+      "Bet/Win sul telefono: i campi non si tagliano più",
+      "Mensile sul telefono: l'ultima colonna resta dentro lo schermo"
+     ]
+    }
+   ],
+   "en": {
+    "title": "A cleaner app",
+    "highlights": [
+     "Less on the screen: simpler cards, shorter texts, colour only on what you can tap",
+     "“Customize” is a single panel with three tabs: Look, Menu and You",
+     "Dates the way you say them: Today, Yesterday, Thu 24 Dec",
+     "On the phone, the field and the confirm button stay in view while you type",
+     "New app icon with the GestHall mark"
+    ],
+    "groups": [
+     {
+      "type": "change",
+      "items": [
+       "Customization opens from My space, from the menu or with the keys G S, always in the same panel",
+       "The cover is a strip in your colour or your photo, with the text always below it",
+       "Ready-made themes, backgrounds, patterns, gradients, corner shapes, sidebar styles and emoji on the photo are gone: in their place, one clearer look",
+       "Settings in four groups: The hall, Services, People, System",
+       "The sign-in page has a neutral background, the hall colour or a photo",
+       "To see the new icon on the phone, remove the app from the Home screen and add it again"
+      ]
+     },
+     {
+      "type": "fix",
+      "items": [
+       "Long names and texts wrap onto two lines and no longer spill out of cards",
+       "Bet/Win on the phone: fields are no longer cut off",
+       "Monthly report on the phone: the last column stays within the screen"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.39.0",
    "date": "2026-12-25",
    "title": "Quadra capisce le domande come le fai",
