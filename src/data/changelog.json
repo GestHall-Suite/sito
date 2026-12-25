@@ -2,6 +2,82 @@
  "updated": "2026-12-25",
  "releases": [
   {
+   "version": "4.39.0",
+   "date": "2026-12-25",
+   "title": "Quadra capisce le domande come le fai",
+   "highlights": [
+    "Scrivi a Quadra come parli: «com'è andato il bar la settimana scorsa?», poi «e ieri?»",
+    "«Analizza» nei Report apre l'analisi del periodo che stai guardando",
+    "Quadra confronta due periodi e stima quanto si farà a fine mese",
+    "Chiusure a step: le foto caricate insieme diventano un solo PDF",
+    "Accessi e file caricati ancora più protetti"
+   ],
+   "groups": [
+    {
+     "type": "add",
+     "items": [
+      "Quadra risponde anche su ticket pagati, pagamenti elettronici, operatori, versamenti, guasti, prestiti, prodotti, scorte e spese del bar, sempre secondo il tuo ruolo",
+      "Report della settimana, del mese, del trimestre e dell'anno, per la sala e per il bar",
+      "Andamento per giorno, settimana o mese, anche di una sola macchina o piattaforma",
+      "Sotto ogni analisi trovi le domande successive già pronte"
+     ]
+    },
+    {
+     "type": "change",
+     "items": [
+      "Le schede dei Report restano sempre nello stesso punto, in cima alla pagina",
+      "Dieci codici di verifica sbagliati in 15 minuti fermano l'accesso di quell'utente, da qualunque rete",
+      "Le password nuove hanno un limite di 72 caratteri; quelle già in uso continuano a funzionare",
+      "I nomi utente con caratteri invisibili o speciali sono riconosciuti come lo stesso nome"
+     ]
+    },
+    {
+     "type": "fix",
+     "items": [
+      "Le foto scelte insieme in uno step della chiusura restavano file separati",
+      "Email, documenti e file Excel costruiti apposta non possono più rallentare l'app"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Quadra understands questions the way you ask them",
+    "highlights": [
+     "Write to Quadra the way you talk: “how did the bar do last week?”, then “and yesterday?”",
+     "“Analyse” in Reports opens the analysis of the period you are looking at",
+     "Quadra compares two periods and estimates how the month will end",
+     "Step-by-step closings: photos uploaded together become a single PDF",
+     "Sign-in and uploaded files are better protected"
+    ],
+    "groups": [
+     {
+      "type": "add",
+      "items": [
+       "Quadra also answers about paid tickets, electronic payments, operators, deposits, faults, loans, and bar products, stock and expenses, always according to your role",
+       "Weekly, monthly, quarterly and yearly reports, for the hall and for the bar",
+       "Trends by day, week or month, even for a single machine or platform",
+       "Under each analysis you find the next questions ready to ask"
+      ]
+     },
+     {
+      "type": "change",
+      "items": [
+       "The Reports tabs always stay in the same place, at the top of the page",
+       "Ten wrong verification codes in 15 minutes block that user's sign-in, from any network",
+       "New passwords have a 72-character limit; those already in use keep working",
+       "Usernames with invisible or special characters are recognised as the same name"
+      ]
+     },
+     {
+      "type": "fix",
+      "items": [
+       "Photos chosen together in a closing step were left as separate files",
+       "Specially crafted emails, documents and Excel files can no longer slow the app down"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.38.0",
    "date": "2026-12-25",
    "title": "Guida nell'app riscritta",
