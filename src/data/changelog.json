@@ -2,6 +2,74 @@
  "updated": "2026-12-25",
  "releases": [
   {
+   "version": "4.41.0",
+   "date": "2026-12-25",
+   "title": "Documenti tutti insieme",
+   "highlights": [
+    "Trascina file e cartelle intere sulla pagina Documenti: si caricano tutti insieme",
+    "Scegli più documenti per scaricarli in un solo zip, inviarli in chat, spostarli o eliminarli",
+    "Copertina di Il mio spazio con sfumature e mesh ricavate dal tuo colore (Suite e Multi-sala)",
+    "Report e Turni: sugli schermi grandi periodo, filtri e azioni su una riga sola",
+    "Turni: Inizia turno, turni di oggi e turni da coprire insieme nella colonna di destra"
+   ],
+   "groups": [
+    {
+     "type": "add",
+     "items": [
+      "Caricando una cartella intera le sottocartelle restano come sono; se la cartella c'è già, i file si aggiungono lì",
+      "Una sola barra mostra l'avanzamento di tutto il gruppo e dice quali file sono rimasti fuori",
+      "Quattro modelli di copertina: Sfumatura, Riflesso, Mesh e Mesh scura, in Personalizza → Aspetto"
+     ]
+    },
+    {
+     "type": "change",
+     "items": [
+      "Nel Confronto le date stanno nell'intestazione; nell'Annuale l'anno si cambia con le frecce",
+      "Turni sul computer: niente più riquadro «Adesso» in alto, che ripeteva la colonna di destra, ora presente anche in Lista e Riepilogo"
+     ]
+    },
+    {
+     "type": "fix",
+     "items": [
+      "Togliendo la foto di copertina, Personalizza indica subito la copertina giusta"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Documents all together",
+    "highlights": [
+     "Drag files and whole folders onto the Documents page: they upload all together",
+     "Select several documents to download them in one zip, send them in chat, move or delete them",
+     "My space cover with gradients and meshes made from your own colour (Suite and Multi-hall)",
+     "Reports and Shifts: on large screens period, filters and actions sit on one line",
+     "Shifts: Start shift, today's shifts and shifts to cover together in the right column"
+    ],
+    "groups": [
+     {
+      "type": "add",
+      "items": [
+       "When you upload a whole folder its subfolders stay as they are; if the folder already exists, the files are added there",
+       "A single bar shows the progress of the whole group and tells you which files were left out",
+       "Four cover styles: Gradient, Glow, Mesh and Dark mesh, in Customize → Look"
+      ]
+     },
+     {
+      "type": "change",
+      "items": [
+       "In Compare the dates are in the header; in the Yearly report you change year with the arrows",
+       "Shifts on the computer: no more “Now” card at the top, which repeated the right column, now also shown in List and Summary"
+      ]
+     },
+     {
+      "type": "fix",
+      "items": [
+       "When you remove the cover photo, Customize shows the right cover straight away"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "version": "4.40.0",
    "date": "2026-12-25",
    "title": "Un'app più pulita",

@@ -99,7 +99,7 @@ export const confronto: Gruppo[] = [
     { voce: 'Clienti e prestiti', v: [false, true, true, true] },
     { voce: 'Documenti e contatti', v: [false, true, true, true] },
     { voce: 'Email della sala (Gmail, Aruba, PEC…)', v: [false, true, true, true] },
-    { voce: 'Documenti da scrivere, visore PDF e stampa veloce', v: [false, true, true, true] },
+    { voce: 'Documenti: cartelle intere, più file insieme, testi da scrivere e visore PDF', v: [false, true, true, true] },
     { voce: 'Web Radio e SONOS', v: [false, false, true, true] },
   ]},
   { titolo: 'Sistema', righe: [
@@ -110,7 +110,7 @@ export const confronto: Gruppo[] = [
     { voce: 'Verifica in due passaggi e registro attività', v: [true, true, true, true] },
     { voce: 'Notifiche push e avvisi automatici', v: [false, true, true, true] },
     { voce: 'Logo e colori della sala', v: [false, false, true, true] },
-    { voce: 'Colore, carattere e foto di copertina scelti da ogni persona', v: [false, false, true, true] },
+    { voce: 'Colore, carattere e copertina (sfumature, mesh o foto) scelti da ogni persona', v: [false, false, true, true] },
     { voce: 'Stile della sala e pagina di accesso personalizzata', v: [false, false, true, true] },
     { voce: 'Più sale con un solo accesso', v: [false, false, false, true] },
     { voce: 'Supporto prioritario', v: [false, false, true, true] },
