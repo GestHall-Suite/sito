@@ -68,13 +68,23 @@ function interno_totp_ok(string $segreto, string $codice): bool {
     foreach (str_split($bits, 8) as $g) if (strlen($g) === 8) $k .= chr(bindec($g));
     $t = intdiv(time(), 30);
     for ($d = -1; $d <= 1; $d++) {
-        if (($_SESSION['totp_ultimo'] ?? 0) >= $t + $d) continue;
         $hm = hash_hmac('sha1', pack('J', $t + $d), $k, true);
         $o = ord($hm[19]) & 15;
         $n = ((ord($hm[$o]) & 0x7f) << 24) | (ord($hm[$o + 1]) << 16) | (ord($hm[$o + 2]) << 8) | ord($hm[$o + 3]);
-        if (hash_equals(str_pad((string)($n % 1000000), 6, '0', STR_PAD_LEFT), $codice)) return true;
+        if (hash_equals(str_pad((string)($n % 1000000), 6, '0', STR_PAD_LEFT), $codice)) return interno_totp_usa($t + $d);
     }
     return false;
+}
+
+/* Ogni codice vale una volta sola, da qualsiasi browser: l'ultimo intervallo usato resta sul server */
+function interno_totp_usa(int $intervallo): bool {
+    $fp = @fopen(__DIR__ . '/dati/totp_ultimo', 'c+');
+    if (!$fp) return true; // shortcut: senza dati/ scrivibile il codice si può riusare per 90 s, ma non si resta chiusi fuori
+    flock($fp, LOCK_EX);
+    $nuovo = $intervallo > (int)stream_get_contents($fp);
+    if ($nuovo) { ftruncate($fp, 0); rewind($fp); fwrite($fp, (string)$intervallo); }
+    flock($fp, LOCK_UN); fclose($fp);
+    return $nuovo;
 }
 
 /* Uscita */
@@ -103,7 +113,7 @@ if (empty($_SESSION['ok']) && ($_SERVER['REQUEST_METHOD'] ?? '') === 'POST') {
     } elseif ($cfgErrore === '' && password_verify((string)($_POST['password'] ?? ''), $hashPw)
               && ($totp === '' || interno_totp_ok($totp, (string)($_POST['codice'] ?? '')))) {
         session_regenerate_id(true);
-        $_SESSION = ['ok' => true, 'dal' => time(), 'ultimo' => time(), 'csrf' => bin2hex(random_bytes(16)), 'totp_ultimo' => intdiv(time(), 30) + 1];
+        $_SESSION = ['ok' => true, 'dal' => time(), 'ultimo' => time(), 'csrf' => bin2hex(random_bytes(16))];
         interno_log('accesso');
         header('Location: /interno/');
         exit;

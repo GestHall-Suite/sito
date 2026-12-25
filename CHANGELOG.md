@@ -4,6 +4,7 @@ Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/ch
 
 ## 2026-12-25
 
+- Area interna: il codice dell'app di autenticazione vale una volta sola da qualsiasi browser (ultimo intervallo usato in `dati/totp_ultimo`); prima il controllo stava nella sessione e lo stesso codice si poteva riusare altrove per circa un minuto.
 - Changelog: voce 4.38.0; guida e area interna alla versione 4.38.
 
 ## 2026-12-24
