@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "releases": [
+  {
+   "version": "4.42.0",
+   "date": "2026-12-26",
+   "title": "Documenti di ognuno, da condividere",
+   "highlights": [
+    "Ogni persona ha il proprio spazio nei Documenti: lo vede solo lei, finché non condivide",
+    "Condividi file e cartelle con persone, ruoli o sale, in sola lettura o in modifica",
+    "Sotto ogni documento vedi chi l'ha caricato",
+    "Cartella «Chiusure»: scarichi in un colpo solo i documenti di una giornata o di un mese",
+    "Foto e scansioni delle chiusure occupano meno spazio, da sole"
+   ],
+   "groups": [
+    {
+     "type": "add",
+     "items": [
+      "Un documento della sala può essere riservato ai responsabili e a chi scelgono",
+      "Chi riceve un documento condiviso ha una notifica e lo trova in «Condivisi con me»",
+      "Con Multi-sala un documento si condivide con un'altra sala o con tutte",
+      "«Riduci spazio» alleggerisce i documenti delle chiusure già caricati"
+     ]
+    },
+    {
+     "type": "change",
+     "items": [
+      "I documenti già presenti restano della sala, visibili come prima",
+      "Un proprio documento inviato in chat si può aprire da chi riceve il messaggio",
+      "Anche i revisori possono tenere i propri file"
+     ]
+    }
+   ],
+   "en": {
+    "title": "Everyone's documents, ready to share",
+    "highlights": [
+     "Everyone has their own space in Documents: only they can see it, until they share",
+     "Share files and folders with people, roles or halls, view only or with editing",
+     "Under each document you see who uploaded it",
+     "“Closings” folder: download a day's or a month's documents in one go",
+     "Closing photos and scans take up less space, automatically"
+    ],
+    "groups": [
+     {
+      "type": "add",
+      "items": [
+       "A hall document can be restricted to managers and the people they choose",
+       "Whoever receives a shared document gets a notification and finds it in “Shared with me”",
+       "With Multi-hall a document can be shared with another hall or with all of them",
+       "“Save space” makes closing documents already uploaded lighter"
+      ]
+     },
+     {
+      "type": "change",
+      "items": [
+       "Existing documents stay with the hall, visible as before",
+       "Your own document sent in chat can be opened by whoever receives the message",
+       "Auditors can keep their own files too"
+      ]
+     }
+    ]
+   }
+  },
   {
    "version": "4.41.0",
    "date": "2026-12-25",

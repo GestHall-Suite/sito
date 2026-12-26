@@ -891,5 +891,20 @@
  "Compila nome, sala ed email.": "Fill in name, hall and email.",
  "Prepariamo la tua sala…": "Preparing your hall…",
  "Richiesta non riuscita: controlla la connessione oppure scrivi a info@gesthallsuite.it.": "Request failed: check your connection or write to info@gesthallsuite.it.",
- ", calcola i numeri della sala dentro l'app. Un'AI esterna è facoltativa e spenta di base: riceve solo domande sull'uso dell'app, mai quelle riconosciute come domande sui dati della sala.": ", works out the hall's figures inside the app. An external AI is optional and off by default: it only receives questions about using the app, never those recognised as questions about the hall's data."
+ ", calcola i numeri della sala dentro l'app. Un'AI esterna è facoltativa e spenta di base: riceve solo domande sull'uso dell'app, mai quelle riconosciute come domande sui dati della sala.": ", works out the hall's figures inside the app. An external AI is optional and off by default: it only receives questions about using the app, never those recognised as questions about the hall's data.",
+ "(documenti, borderò, buste paga, foto) si aprono solo da utenti autenticati: la cartella non è raggiungibile dall'esterno. Nei Documenti i file personali si aprono solo a chi li ha caricati e a chi li riceve in condivisione, e quelli riservati solo ai responsabili e a chi scelgono.": "(documents, statements, payslips, photos) open only for signed-in users: the folder can't be reached from outside. In Documents, personal files open only for whoever uploaded them and whoever they're shared with, and restricted ones only for managers and the people they choose.",
+ ": contratti e carte delicate li vedono solo i responsabili e chi scelgono.": ": contracts and sensitive papers are visible only to managers and the people they choose.",
+ ": i documenti di ogni giornata in una cartella, da scaricare insieme. Foto e scansioni si alleggeriscono da sole.": ": each day's documents in one folder, to download together. Photos and scans get lighter automatically.",
+ "Condividi": "Share",
+ "Documenti condivisi tra sale": "Documents shared between halls",
+ "Documenti della sala e di ogni persona, con condivisione": "Hall and personal documents, with sharing",
+ "Documenti tra sale": "Documents between halls",
+ "Documenti: spazio personale, condivisione con persone e ruoli, documenti riservati": "Documents: personal space, sharing with people and roles, restricted documents",
+ "I documenti della sala da una parte, i file di ogni persona dall'altra: quelli li vede solo lei, finché non li condivide. Di ogni file si sa chi l'ha caricato.": "The hall's documents on one side, each person's files on the other: only they can see those, until they share them. You always know who uploaded a file.",
+ "Ognuno i suoi file, condivisi con chi serve.": "Everyone's own files, shared with who needs them.",
+ "Riservato": "Restricted",
+ "Scrivi e carica · Pro": "Write and upload · Pro",
+ "Un documento condiviso con due colleghi e con un'altra sala, ognuno con il suo permesso": "A document shared with two colleagues and another hall, each with their own permission",
+ "Un regolamento o un modulo si condivide con un'altra sala, con un solo ruolo o con tutte le sale: si carica una volta e si aggiorna in un posto solo.": "A set of rules or a form can be shared with another hall, a single role or every hall: upload it once and update it in one place.",
+ "un file o una cartella con persone, ruoli o tutta la sala, in sola lettura o in modifica.": "a file or folder with people, roles or the whole hall, view only or with editing."
 }

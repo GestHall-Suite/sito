@@ -37,7 +37,7 @@ export const piani: Piano[] = [
     id: 'pro', nome: 'Pro', mese: 69, anno: 690, evidenza: true,
     per: 'La sala con bar, clienti abituali e più operatori.',
     nota: 'Utenti illimitati',
-    include: ['Tutto Essenziale', 'Firma digitale del ritiro', 'Bar: banco, magazzino, ordini e report', 'Menu del bar da stampare e online con QR', 'Assistenze macchine con foto e solleciti', 'Clienti e prestiti', 'Documenti della sala: scrivi, apri e stampa', 'Contatti della sala', 'Email della sala nell\'app', 'Notifiche push e avvisi automatici', 'Confronto tra periodi'],
+    include: ['Tutto Essenziale', 'Firma digitale del ritiro', 'Bar: banco, magazzino, ordini e report', 'Menu del bar da stampare e online con QR', 'Assistenze macchine con foto e solleciti', 'Clienti e prestiti', 'Documenti della sala e di ogni persona, con condivisione', 'Contatti della sala', 'Email della sala nell\'app', 'Notifiche push e avvisi automatici', 'Confronto tra periodi'],
   },
   {
     id: 'suite', nome: 'Suite', mese: 99, anno: 990,
@@ -99,6 +99,8 @@ export const confronto: Gruppo[] = [
     { voce: 'Clienti e prestiti', v: [false, true, true, true] },
     { voce: 'Documenti e contatti', v: [false, true, true, true] },
     { voce: 'Email della sala (Gmail, Aruba, PEC…)', v: [false, true, true, true] },
+    { voce: 'Documenti: spazio personale, condivisione con persone e ruoli, documenti riservati', v: [false, true, true, true] },
+    { voce: 'Documenti condivisi tra sale', v: [false, false, false, true] },
     { voce: 'Documenti: cartelle intere, più file insieme, testi da scrivere e visore PDF', v: [false, true, true, true] },
     { voce: 'Web Radio e SONOS', v: [false, false, true, true] },
   ]},
