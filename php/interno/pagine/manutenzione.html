@@ -225,9 +225,9 @@ p code, li code, td code, .step-desc code { overflow-wrap:anywhere }
 <div class="section-hero">
   <div class="sh-eyebrow">Documentazione interna</div>
   <h1 class="sh-h1">Aggiornamenti, backup e manutenzione</h1>
-  <p class="sh-sub">Come nasce una versione, come arriva alle sale, come si installa da sola, come vengono salvati i dati e dove finisce ogni file. Aggiornata alla suite 4.41.</p>
+  <p class="sh-sub">Come nasce una versione, come arriva alle sale, come si installa da sola, come vengono salvati i dati e dove finisce ogni file. Aggiornata alla suite 4.42.</p>
   <div class="sh-chips">
-    <span class="sh-chip">Suite 4.41</span>
+    <span class="sh-chip">Suite 4.42</span>
     <span class="sh-chip">GitHub Releases → Hub</span>
     <span class="sh-chip">Nessun cron, nessun FTP</span>
     <span class="sh-chip">Dicembre 2026</span>
@@ -261,9 +261,9 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
   <div class="sec-h2"><span class="sec-num">02</span> Pubblicare una versione</div>
   <p class="sec-lead">Tutto parte da un push su <code>main</code>: si fa in una sessione di sviluppo (con Claude) o dal proprio computer.</p>
   <div class="steps">
-    <div class="step"><div class="step-num">1</div><div class="step-content"><div class="step-title">Versione e changelog</div><div class="step-desc">In <code>includes/lib.php</code> e <code>includes/novita.php</code> si aggiorna <code>GH_VERSION</code> (es. <code>4.41.0</code>); in <code>docs/CHANGELOG.md</code> si apre la sezione <code>## [4.41.0]</code> (diventa la nota della release); il testo per i clienti va nel <code>changelog.json</code> del sito. <strong>GH_VERSION si alza solo quando la versione è pronta</strong>: è quello che fa partire il rilascio.</div></div></div>
+    <div class="step"><div class="step-num">1</div><div class="step-content"><div class="step-title">Versione e changelog</div><div class="step-desc">In <code>includes/lib.php</code> e <code>includes/novita.php</code> si aggiorna <code>GH_VERSION</code> (es. <code>4.42.0</code>); in <code>docs/CHANGELOG.md</code> si apre la sezione <code>## [4.42.0]</code> (diventa la nota della release); il testo per i clienti va nel <code>changelog.json</code> del sito. <strong>GH_VERSION si alza solo quando la versione è pronta</strong>: è quello che fa partire il rilascio.</div></div></div>
     <div class="step"><div class="step-num">2</div><div class="step-content"><div class="step-title">Unione su <code>main</code></div><div class="step-desc">Al push GitHub Actions esegue due workflow: <strong>Controlli</strong> (sintassi, file sotto 30 KB, versione coerente, test) e <strong>Rilascio</strong>, che controlla se per <code>GH_VERSION</code> esiste già una release.</div></div></div>
-    <div class="step"><div class="step-num">3</div><div class="step-content"><div class="step-title">Rilascio automatico</div><div class="step-desc">Se la release non esiste: test con un database di prova, <code>tools/pacchetto.php</code> (controlli, manifest <code>install/file_attesi.json</code> con dimensione e impronta di ogni file, zip e file <code>.sha256</code>), creazione del tag <code>v4.41.0</code> e della GitHub Release con i due allegati e le note dal CHANGELOG. Dura 1-2 minuti; si segue in GitHub → Actions → Rilascio.</div></div></div>
+    <div class="step"><div class="step-num">3</div><div class="step-content"><div class="step-title">Rilascio automatico</div><div class="step-desc">Se la release non esiste: test con un database di prova, <code>tools/pacchetto.php</code> (controlli, manifest <code>install/file_attesi.json</code> con dimensione e impronta di ogni file, zip e file <code>.sha256</code>), creazione del tag <code>v4.42.0</code> e della GitHub Release con i due allegati e le note dal CHANGELOG. Dura 1-2 minuti; si segue in GitHub → Actions → Rilascio.</div></div></div>
   </div>
   <p>In alternativa il rilascio parte con un tag <code>vX.Y.Z</code> uguale a <code>GH_VERSION</code> o a mano da Actions → Rilascio → <em>Run workflow</em>. Se i test o i controlli falliscono la release non viene creata.</p>
   <div class="callout warn"><span class="callout-ico">⚠️</span><p>Il pacchetto non contiene mai <code>install/config.php</code> (credenziali del database della sala) né il <code>.htaccess</code> principale. Il manifest <code>install/file_attesi.json</code> non è nel repository: esiste solo nel pacchetto e sui server. <code>php tools/pacchetto.php</code> crea lo stesso zip in locale (cartella <code>dist/</code>), utile per prova o per un'installazione a mano.</p></div>
@@ -329,7 +329,7 @@ SUITE della sala (Impostazioni → Sistema → Aggiornamenti)
     <li>L'app si collega al proprio database con le credenziali di <code>install/config.php</code> (le stesse che usa sempre).</li>
     <li>Legge l'elenco delle tabelle (<code>SHOW FULL TABLES</code>) e, per ognuna, la struttura (<code>SHOW CREATE TABLE</code>) e tutte le righe (<code>SELECT *</code>, lette una alla volta per non riempire la memoria).</li>
     <li>Scrive un file SQL compresso: per ogni tabella <code>DROP TABLE IF EXISTS</code>, <code>CREATE TABLE …</code> e le righe in blocchi di <code>INSERT</code> (massimo 200 righe o 1 MB per istruzione). <strong>Ogni istruzione occupa una sola riga</strong>: è il formato che rende possibile il ripristino affidabile.</li>
-    <li>Prima riga fissa (<code>-- GestHall Suite 4.41.0 — backup del database …</code>) e ultima riga fissa (<code>-- fine backup</code>): servono a riconoscere un file completo. Il file si scrive come <code>.tmp</code> e prende il nome definitivo solo alla fine.</li>
+    <li>Prima riga fissa (<code>-- GestHall Suite 4.42.0 — backup del database …</code>) e ultima riga fissa (<code>-- fine backup</code>): servono a riconoscere un file completo. Il file si scrive come <code>.tmp</code> e prende il nome definitivo solo alla fine.</li>
   </ol>
   <div class="sec-h3">Quando</div>
   <div class="tbl-wrap"><table>

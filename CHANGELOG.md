@@ -2,6 +2,10 @@
 
 Modifiche al sito gesthallsuite.it (le novità del prodotto sono in `src/data/changelog.json`).
 
+## 2026-12-26
+
+- Changelog: voce 4.42.0; guida e area interna alla versione 4.42. Documenti personali, condivisione e cartella Chiusure in guida, piani, pagine Sala, Multi-sala e Sicurezza, con una schermata nuova.
+
 ## 2026-12-25
 
 - Changelog: voce 4.41.0; guida e area interna alla versione 4.41. Documenti a gruppi e copertina con sfumature in guida, piani e pagina Sala. Schermate di Turni e Mensile rifatte.
